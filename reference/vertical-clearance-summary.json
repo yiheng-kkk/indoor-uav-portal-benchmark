@@ -1,0 +1,81 @@
+{
+  "pair_counts_by_layout": {
+    "shallow": 8,
+    "staggered": 8,
+    "crosslinked": 8
+  },
+  "n_horizontal_only_contacts": 24,
+  "n_horizontal_and_vertical_completions": 24,
+  "sill_upper_surface_m": 0.63,
+  "lintel_lower_surface_m": 0.97,
+  "time_to_lintel_contact_s": [
+    0.5166666666666657,
+    0.5166666666666657,
+    0.5166666666666799
+  ],
+  "plotted_sample": {
+    "layout": "shallow",
+    "seed": 0,
+    "prefix_equal": true,
+    "attempt": {
+      "time_s": 54.733333333333334,
+      "origin_xy_m": [
+        7.5,
+        6.0
+      ],
+      "from_z_m": 0.8,
+      "candidate_z_m": 1.12,
+      "vertical_check_clear": false,
+      "adjustment_allowed": true
+    },
+    "contact": {
+      "time_s": 55.25,
+      "body_xyz_m": [
+        7.513482031463206,
+        5.999932070584251,
+        0.9206133765728486
+      ],
+      "orientation_xyzw": [
+        1.0153511617837525e-05,
+        -0.013454290375330538,
+        -2.2888910800054882e-07,
+        0.9999094868873633
+      ],
+      "bodies": [
+        {
+          "aabb_m": [
+            [
+              7.25,
+              5.75,
+              0.9699999999999999
+            ],
+            [
+              7.75,
+              6.25,
+              2.7
+            ]
+          ],
+          "point_on_obstacle_m": [
+            7.675764727337863,
+            6.000051564493752,
+            0.9699999999999999
+          ]
+        }
+      ]
+    },
+    "resume": {
+      "time_s": 56.38333333333333,
+      "origin_xy_m": [
+        7.0,
+        6.0
+      ],
+      "from_z_m": 0.8,
+      "candidate_z_m": 1.12,
+      "vertical_check_clear": true,
+      "adjustment_allowed": true
+    },
+    "time_to_contact_s": 0.5166666666666657,
+    "time_to_resume_s": 1.6499999999999986,
+    "completion_s": 157.6
+  }
+}

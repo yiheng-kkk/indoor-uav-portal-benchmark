@@ -59,3 +59,17 @@ conditions and 24 paired maps; 24 fixed-height ablations; and 48
 disturbance-observer-off ablations. The disturbance observer estimates
 uncommanded horizontal acceleration from velocity observations, not from the
 wind driver. The independent Gazebo/PX4 archives are a separate dataset.
+
+### Paired ablation of vertical clearance enforcement
+
+```bash
+OPENBLAS_NUM_THREADS=1 python3 window_clearance_ablation.py --seeds 8 --workers 8 --out results-vertical
+```
+
+Each of the 24 pairs uses the same map, start, entry policy and horizontal
+height-selection logic. In the control, a blocked vertical scan is recorded
+but does not stop the requested height change. In the intervention, the
+planner enforces that result. The output saves both decision sequences and
+the Bullet contact bodies. The flight prefixes match until the first blocked
+height change. On all maps the control contacted a window lintel, and the
+intervention completed the five-room mission and touchdown.
