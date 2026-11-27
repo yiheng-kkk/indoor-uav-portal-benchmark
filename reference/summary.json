@@ -1,0 +1,481 @@
+{
+  "nominal": {
+    "crosslinked/gain": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 81.25,
+      "first_all_rooms_s": {
+        "mean": 102.95,
+        "sd": 15.991691921942337
+      },
+      "explore_s": {
+        "mean": 140.05,
+        "sd": 14.816331671858805
+      },
+      "cycle_s": {
+        "mean": 174.9,
+        "sd": 16.70644376155185
+      }
+    },
+    "crosslinked/gain_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 99.2,
+      "first_all_rooms_s": {
+        "mean": 105.35,
+        "sd": 14.305961216073161
+      },
+      "explore_s": {
+        "mean": 174.35,
+        "sd": 17.637504895743287
+      },
+      "cycle_s": {
+        "mean": 210.8,
+        "sd": 19.869044953606124
+      }
+    },
+    "crosslinked/near": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 84.35,
+      "first_all_rooms_s": {
+        "mean": 104.15,
+        "sd": 19.274403533675105
+      },
+      "explore_s": {
+        "mean": 146.15,
+        "sd": 15.898609671090243
+      },
+      "cycle_s": {
+        "mean": 181.1,
+        "sd": 16.749234075182756
+      }
+    },
+    "crosslinked/near_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 78.8,
+      "first_all_rooms_s": {
+        "mean": 105.45,
+        "sd": 11.673068419048587
+      },
+      "explore_s": {
+        "mean": 140.95,
+        "sd": 15.955447840454799
+      },
+      "cycle_s": {
+        "mean": 170.0,
+        "sd": 17.515106261979145
+      }
+    },
+    "shallow/gain": {
+      "n": 20,
+      "landed": 20,
+      "success": 7,
+      "complete_room_count": 7,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 61.85,
+      "first_all_rooms_s": {
+        "mean": 113.28571428571429,
+        "sd": 12.4058358003305
+      },
+      "explore_s": {
+        "mean": 119.0,
+        "sd": 12.675435561221029
+      },
+      "cycle_s": {
+        "mean": 153.82857142857142,
+        "sd": 18.063380477798564
+      }
+    },
+    "shallow/gain_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 50.25,
+      "first_all_rooms_s": {
+        "mean": 68.4,
+        "sd": 5.184998604273273
+      },
+      "explore_s": {
+        "mean": 75.15,
+        "sd": 8.71341977701788
+      },
+      "cycle_s": {
+        "mean": 112.9,
+        "sd": 10.07080198552126
+      }
+    },
+    "shallow/near": {
+      "n": 20,
+      "landed": 20,
+      "success": 0,
+      "complete_room_count": 0,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 49.0,
+      "first_all_rooms_s": null,
+      "explore_s": null,
+      "cycle_s": null
+    },
+    "shallow/near_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 46.35,
+      "first_all_rooms_s": {
+        "mean": 68.7,
+        "sd": 7.349185418520169
+      },
+      "explore_s": {
+        "mean": 71.05,
+        "sd": 6.8169679940262995
+      },
+      "cycle_s": {
+        "mean": 105.10000000000001,
+        "sd": 6.39983552420233
+      }
+    },
+    "staggered/gain": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 84.95,
+      "first_all_rooms_s": {
+        "mean": 139.7,
+        "sd": 8.31675544023218
+      },
+      "explore_s": {
+        "mean": 151.2,
+        "sd": 8.871005401988281
+      },
+      "cycle_s": {
+        "mean": 182.3,
+        "sd": 13.603018240933073
+      }
+    },
+    "staggered/gain_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 97.25,
+      "first_all_rooms_s": {
+        "mean": 138.8,
+        "sd": 14.144368416254464
+      },
+      "explore_s": {
+        "mean": 168.8,
+        "sd": 14.479022938829743
+      },
+      "cycle_s": {
+        "mean": 206.9,
+        "sd": 13.484884325167862
+      }
+    },
+    "staggered/near": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 85.1,
+      "first_all_rooms_s": {
+        "mean": 142.85,
+        "sd": 10.698130677833394
+      },
+      "explore_s": {
+        "mean": 150.8,
+        "sd": 10.748806543298803
+      },
+      "cycle_s": {
+        "mean": 182.6,
+        "sd": 10.25773135891065
+      }
+    },
+    "staggered/near_entry": {
+      "n": 20,
+      "landed": 20,
+      "success": 20,
+      "complete_room_count": 20,
+      "coverage_mean_pct": 100.0,
+      "distance_mean_m": 78.0,
+      "first_all_rooms_s": {
+        "mean": 127.65,
+        "sd": 4.987088592714085
+      },
+      "explore_s": {
+        "mean": 136.05,
+        "sd": 6.0652157509245415
+      },
+      "cycle_s": {
+        "mean": 168.4,
+        "sd": 7.398435111918139
+      }
+    }
+  },
+  "sensitivity": {
+    "6": {
+      "crosslinked/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 97.65,
+        "first_all_rooms_s": {
+          "mean": 128.7,
+          "sd": 21.356867501431108
+        },
+        "explore_s": {
+          "mean": 170.55,
+          "sd": 19.5164572928377
+        },
+        "cycle_s": {
+          "mean": 207.70000000000002,
+          "sd": 19.142402643016588
+        }
+      },
+      "crosslinked/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 103.15,
+        "first_all_rooms_s": {
+          "mean": 126.55,
+          "sd": 23.031957203667666
+        },
+        "explore_s": {
+          "mean": 186.3,
+          "sd": 16.99566508198333
+        },
+        "cycle_s": {
+          "mean": 218.70000000000002,
+          "sd": 18.561703642318587
+        }
+      },
+      "shallow/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 8,
+        "complete_room_count": 8,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 77.2,
+        "first_all_rooms_s": {
+          "mean": 135.0,
+          "sd": 16.84382040139011
+        },
+        "explore_s": {
+          "mean": 140.625,
+          "sd": 17.679184693547704
+        },
+        "cycle_s": {
+          "mean": 174.15,
+          "sd": 19.579508238389003
+        }
+      },
+      "shallow/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 69.35,
+        "first_all_rooms_s": {
+          "mean": 106.4,
+          "sd": 9.571888665857902
+        },
+        "explore_s": {
+          "mean": 121.2,
+          "sd": 13.926876704302444
+        },
+        "cycle_s": {
+          "mean": 151.1,
+          "sd": 17.654878556424716
+        }
+      },
+      "staggered/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 96.0,
+        "first_all_rooms_s": {
+          "mean": 167.55,
+          "sd": 16.090124463880255
+        },
+        "explore_s": {
+          "mean": 174.8,
+          "sd": 15.800066622111373
+        },
+        "cycle_s": {
+          "mean": 204.4,
+          "sd": 18.005847003564966
+        }
+      },
+      "staggered/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 92.65,
+        "first_all_rooms_s": {
+          "mean": 149.95,
+          "sd": 9.087151137153695
+        },
+        "explore_s": {
+          "mean": 164.15,
+          "sd": 16.352289393875484
+        },
+        "cycle_s": {
+          "mean": 197.70000000000002,
+          "sd": 15.937707686985274
+        }
+      }
+    },
+    "12": {
+      "crosslinked/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 80.6,
+        "first_all_rooms_s": {
+          "mean": 107.85,
+          "sd": 27.446167405726392
+        },
+        "explore_s": {
+          "mean": 139.25,
+          "sd": 18.822928347601692
+        },
+        "cycle_s": {
+          "mean": 173.6,
+          "sd": 20.513410247932935
+        }
+      },
+      "crosslinked/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 91.15,
+        "first_all_rooms_s": {
+          "mean": 107.1,
+          "sd": 17.03834684345564
+        },
+        "explore_s": {
+          "mean": 159.15,
+          "sd": 19.802378910785336
+        },
+        "cycle_s": {
+          "mean": 194.70000000000002,
+          "sd": 20.9789368051311
+        }
+      },
+      "shallow/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 1,
+        "complete_room_count": 1,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 48.1,
+        "first_all_rooms_s": {
+          "mean": 100.0,
+          "sd": null
+        },
+        "explore_s": {
+          "mean": 103.0,
+          "sd": null
+        },
+        "cycle_s": {
+          "mean": 138.4,
+          "sd": null
+        }
+      },
+      "shallow/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 45.95,
+        "first_all_rooms_s": {
+          "mean": 67.85,
+          "sd": 3.4682772911664737
+        },
+        "explore_s": {
+          "mean": 67.85,
+          "sd": 3.4682772911664737
+        },
+        "cycle_s": {
+          "mean": 104.30000000000001,
+          "sd": 5.74822627104726
+        }
+      },
+      "staggered/gain": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 88.45,
+        "first_all_rooms_s": {
+          "mean": 140.05,
+          "sd": 11.109384368750213
+        },
+        "explore_s": {
+          "mean": 155.15,
+          "sd": 14.914757792200314
+        },
+        "cycle_s": {
+          "mean": 189.3,
+          "sd": 18.97893569197177
+        }
+      },
+      "staggered/gain_entry": {
+        "n": 20,
+        "landed": 20,
+        "success": 20,
+        "complete_room_count": 20,
+        "coverage_mean_pct": 100.0,
+        "distance_mean_m": 99.0,
+        "first_all_rooms_s": {
+          "mean": 130.55,
+          "sd": 17.783715200030322
+        },
+        "explore_s": {
+          "mean": 172.65,
+          "sd": 15.455453815128786
+        },
+        "cycle_s": {
+          "mean": 210.4,
+          "sd": 14.465930937714893
+        }
+      }
+    }
+  }
+}
