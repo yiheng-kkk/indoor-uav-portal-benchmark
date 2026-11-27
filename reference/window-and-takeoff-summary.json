@@ -1,0 +1,145 @@
+{
+  "total_executions": 558,
+  "profiles": [
+    {
+      "opening": "nominal",
+      "sill_m": 0.63,
+      "lintel_m": 0.97,
+      "still_horizontal": {
+        "obstacle_contact": 18
+      },
+      "still_double": {
+        "completed": 18
+      },
+      "wind_horizontal": {
+        "obstacle_contact": 12,
+        "takeoff_abort": 6
+      },
+      "wind_double": {
+        "completed": 12,
+        "takeoff_abort": 6
+      },
+      "wind_joint": {
+        "completed": 18
+      }
+    },
+    {
+      "opening": "lowered",
+      "sill_m": 0.48,
+      "lintel_m": 0.925,
+      "still_horizontal": {
+        "obstacle_contact": 18
+      },
+      "still_double": {
+        "completed": 18
+      },
+      "wind_horizontal": {
+        "obstacle_contact": 12,
+        "takeoff_abort": 6
+      },
+      "wind_double": {
+        "completed": 12,
+        "takeoff_abort": 6
+      },
+      "wind_joint": {
+        "completed": 18
+      }
+    },
+    {
+      "opening": "raised",
+      "sill_m": 0.73,
+      "lintel_m": 1.09,
+      "still_horizontal": {
+        "obstacle_contact": 18
+      },
+      "still_double": {
+        "completed": 18
+      },
+      "wind_horizontal": {
+        "obstacle_contact": 12,
+        "takeoff_abort": 6
+      },
+      "wind_double": {
+        "completed": 12,
+        "takeoff_abort": 6
+      },
+      "wind_joint": {
+        "completed": 18
+      }
+    },
+    {
+      "opening": "narrow",
+      "sill_m": 0.69,
+      "lintel_m": 0.91,
+      "still_horizontal": {
+        "obstacle_contact": 18
+      },
+      "still_double": {
+        "completed": 18
+      },
+      "wind_horizontal": {
+        "obstacle_contact": 12,
+        "takeoff_abort": 6
+      },
+      "wind_double": {
+        "completed": 12,
+        "takeoff_abort": 6
+      },
+      "wind_joint": {
+        "completed": 18
+      }
+    },
+    {
+      "opening": "blocked",
+      "sill_m": 0.765,
+      "lintel_m": 0.84,
+      "still_horizontal": {
+        "clearance_refusal": 18
+      },
+      "still_double": {
+        "clearance_refusal": 18
+      },
+      "wind_horizontal": {
+        "clearance_refusal": 12,
+        "takeoff_abort": 6
+      },
+      "wind_double": {
+        "clearance_refusal": 12,
+        "takeoff_abort": 6
+      },
+      "wind_joint": {
+        "clearance_refusal": 18
+      }
+    }
+  ],
+  "takeoff": [
+    {
+      "name": "diagnostic",
+      "pairs": 18,
+      "without": {
+        "completed": 12,
+        "takeoff_abort": 6
+      },
+      "with": {
+        "completed": 18
+      },
+      "p50_error_without_m": 0.05522626377584593,
+      "p50_error_with_m": 0.014827497658682475,
+      "p50_paired_error_change_m": -0.039550297748656746
+    },
+    {
+      "name": "holdout",
+      "pairs": 36,
+      "without": {
+        "completed": 30,
+        "takeoff_abort": 6
+      },
+      "with": {
+        "completed": 36
+      },
+      "p50_error_without_m": 0.05296059777342092,
+      "p50_error_with_m": 0.015573862920775743,
+      "p50_paired_error_change_m": -0.03667659058523219
+    }
+  ]
+}

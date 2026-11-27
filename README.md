@@ -73,3 +73,20 @@ planner enforces that result. The output saves both decision sequences and
 the Bullet contact bodies. The flight prefixes match until the first blocked
 height change. On all maps the control contacted a window lintel, and the
 intervention completed the five-room mission and touchdown.
+
+### Window profiles and startup compensation
+
+```bash
+OPENBLAS_NUM_THREADS=1 python3 window_robustness.py --first-seed 8 --seeds 6 --workers 8 --out results-window
+OPENBLAS_NUM_THREADS=1 python3 takeoff_start_ablation.py --workers 8 --out results-takeoff
+OPENBLAS_NUM_THREADS=1 python3 verify_joint_window_profile.py --workers 8 --out results-joint
+```
+
+The 360-run factorial varies sill and lintel geometry, lateral force, and
+enforcement of the vertical clearance decision. The baseline engine
+estimates disturbance during takeoff but uses feedback compensation
+after takeoff. The 108-run check only enables the same feedback during
+takeoff. Seeds 8–13 repeat the diagnostic cases and seeds 14–25 are held
+out. The last 90 runs exercise the full mission with both checks enabled.
+Closed-aperture cases are scored as controlled refusals. A refusal has no
+touchdown claim. The native Gazebo/PX4 flight archive is separate.

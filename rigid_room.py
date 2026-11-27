@@ -42,7 +42,7 @@ class InvalidFlight(RuntimeError):
 
 class QuadrotorPlant:
     def __init__(self, scenario, seed: int, windy: bool, constrained: bool,
-                 strict_walls: bool = True, compensate: bool = True):
+                 strict_walls: bool = True, compensate: bool = True, compensate_takeoff: bool = False):
         self.client = pb.connect(pb.DIRECT)
         self.api = self.client
         self.scenario = scenario
@@ -54,6 +54,7 @@ class QuadrotorPlant:
         self.phase = float(np.random.default_rng(seed).uniform(-math.pi, math.pi))
         self.constrained = constrained
         self.compensate = compensate
+        self.compensate_takeoff = compensate_takeoff
         self.disturbance_a = np.zeros(2)
         self.trace = []
         self.collision = False
@@ -117,7 +118,8 @@ class QuadrotorPlant:
         error=target-pos
         if not disarmed:
             a=np.array((3.6,3.6,6.0))*error + np.array((3.3,3.3,4.5))*(tv-vel)+ta
-            if self.compensate and mode in ("explore","return","home"):
+            can_compensate = mode in ("explore", "return", "home") or (mode == "takeoff" and self.compensate_takeoff)
+            if self.compensate and can_compensate:
                 a[:2] -= self.disturbance_a
             a[:2]=np.clip(a[:2],-2.75,2.75)
             a[2]=np.clip(a[2],-6.,4.5)
