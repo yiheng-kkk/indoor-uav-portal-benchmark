@@ -1,0 +1,182 @@
+{
+  "plot_sample": {
+    "layout": "shallow",
+    "seed": 0,
+    "method": "near_entry",
+    "touchdown": {
+      "ground_contact": true,
+      "landed_t": 157.6,
+      "duration_s": 4.133333333333326,
+      "home_dwell_s": 3.0,
+      "home_dwell_max_error_m": 0.01752143440167897,
+      "land_error_m": 0.0008993493480838118,
+      "height_m": 0.04498917955638579,
+      "post_contact_motor_max_n": 7.369518698562884e-08
+    },
+    "negative_contact_time_s": 52.46666666666667
+  },
+  "groups": {
+    "shallow/near/False/True/True": {
+      "n": 8,
+      "five": 0,
+      "land": 8,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "shallow/near_entry/False/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 164.20416666666665,
+      "max_dwell_error_m": 0.017521434401684743
+    },
+    "shallow/near/True/True/True": {
+      "n": 8,
+      "five": 0,
+      "land": 8,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "shallow/near_entry/True/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 164.71666666666667,
+      "max_dwell_error_m": 0.029299776340432356
+    },
+    "shallow/near_entry/False/False/True": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 8,
+      "other": 0,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "shallow/near_entry/True/True/False": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 0,
+      "other": 8,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "staggered/near/False/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 291.25,
+      "max_dwell_error_m": 0.01752143440167897
+    },
+    "staggered/near_entry/False/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 273.10416666666663,
+      "max_dwell_error_m": 0.017521434401679192
+    },
+    "staggered/near/True/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 291.39166666666665,
+      "max_dwell_error_m": 0.028779315590942493
+    },
+    "staggered/near_entry/True/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 273.22916666666663,
+      "max_dwell_error_m": 0.035376163346039075
+    },
+    "staggered/near_entry/False/False/True": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 8,
+      "other": 0,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "staggered/near_entry/True/True/False": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 3,
+      "other": 5,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "crosslinked/near/False/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 299.71666666666664,
+      "max_dwell_error_m": 0.01752143440167897
+    },
+    "crosslinked/near_entry/False/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 260.83333333333337,
+      "max_dwell_error_m": 0.017521434401679192
+    },
+    "crosslinked/near/True/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 300.19166666666666,
+      "max_dwell_error_m": 0.03101221784350633
+    },
+    "crosslinked/near_entry/True/True/True": {
+      "n": 8,
+      "five": 8,
+      "land": 0,
+      "contact": 0,
+      "other": 0,
+      "duration_median_s": 261.3125,
+      "max_dwell_error_m": 0.03280412545585867
+    },
+    "crosslinked/near_entry/False/False/True": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 8,
+      "other": 0,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    },
+    "crosslinked/near_entry/True/True/False": {
+      "n": 8,
+      "five": 0,
+      "land": 0,
+      "contact": 6,
+      "other": 2,
+      "duration_median_s": null,
+      "max_dwell_error_m": null
+    }
+  }
+}

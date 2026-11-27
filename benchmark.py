@@ -251,7 +251,7 @@ def vertical_phase(initial: float, target: float):
     raise RuntimeError("vertical stage failed to settle")
 
 
-def execute(kind, seed, method, radius=9, depth=3, budget=800, *, sensor=None):
+def execute(kind, seed, method, radius=9, depth=3, budget=800, *, sensor=None, plant=None):
     scenario = sensor.scenario if sensor is not None else create_layout(kind, seed)
     sensor = sensor or Sensor(scenario, radius)
     gain, visit = METHODS[method]
@@ -275,6 +275,8 @@ def execute(kind, seed, method, radius=9, depth=3, budget=800, *, sensor=None):
         nonlocal cur, entry_at, visited_edge_steps
         if move not in scenario.cells or sum(abs(u-v) for u,v in zip(cur, move)) != 1:
             raise ValueError("executor received a blocked or nonadjacent command")
+        if plant is not None:
+            plant.move(cur, move, exploring)
         edge = tuple(sorted((cur, move)))
         if edge in edges:
             visited_edge_steps += 1
@@ -295,7 +297,7 @@ def execute(kind, seed, method, radius=9, depth=3, budget=800, *, sensor=None):
     explore_steps = 0
     explore_observed = len(free)
     touchdown = None
-    takeoff = vertical_phase(0.0, FLIGHT_HEIGHT_M)
+    takeoff = vertical_phase(0.0, FLIGHT_HEIGHT_M) if plant is None else plant.takeoff()
     while len(path) - 1 < budget:
         prev, distances = search(cur, free)
         waypoint = frontiers(cur, free, walls, distances, gain)
@@ -316,7 +318,7 @@ def execute(kind, seed, method, radius=9, depth=3, budget=800, *, sensor=None):
                 sample(step, exploring=False)
             if cur != scenario.home:
                 raise RuntimeError("return endpoint differs from start")
-            touchdown = vertical_phase(takeoff["height_m"], 0.0)
+            touchdown = vertical_phase(takeoff["height_m"], 0.0) if plant is None else plant.land()
             status = "landed"
             break
         for step in planned[1:]:

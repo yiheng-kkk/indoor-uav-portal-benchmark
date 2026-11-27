@@ -34,3 +34,28 @@ policies, rather than presented as results of FUEL, FALCON, or a hardware test.
 
 The batch's reproducible aggregate and execution hashes are included under
 `reference/`. Rounding follows the emitted JSON.
+
+## Three-dimensional rigid-body extension
+
+Install the pinned PyBullet client and NumPy into a dedicated Python environment:
+
+```bash
+python3 -m pip install -r requirements-3d.txt
+OPENBLAS_NUM_THREADS=1 python3 rigid_room.py --preflight --workers 4 --out probe
+OPENBLAS_NUM_THREADS=1 python3 rigid_room.py --seeds 8 --workers 8 --out results-3d
+```
+
+The physical runner connects the existing exploration policy to the Bullet
+rigid-body simulation. Its six-degree-of-freedom plant includes four thrust
+inputs, rotor lag and geometry contact. Motion edges are committed only
+after the tracking controller reaches the target. At the start cell, an
+independent contact check verifies the 3-second dwell and touchdown. Plane
+occupancy sensing uses the benchmark's planar ray model. Height selection
+uses geometry rays in the Bullet scene. The runner records true simulated
+poses, collision, contact, termination reason and observer settings.
+
+The complete suite contains 96 combinations of two policies, two disturbance
+conditions and 24 paired maps; 24 fixed-height ablations; and 48
+disturbance-observer-off ablations. The disturbance observer estimates
+uncommanded horizontal acceleration from velocity observations, not from the
+wind driver. The independent Gazebo/PX4 archives are a separate dataset.
