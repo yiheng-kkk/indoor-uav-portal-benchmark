@@ -1,0 +1,136 @@
+{
+  "source_sha256": "1900b79219a3f562e05775a90f5aa9f306dcc2c292a321cb8b3baa00106a2b0e",
+  "inference_unit": "One of 24 held-out plans; exact conditional binomial interval among discordant plans.",
+  "exposure_and_geometry": "Descriptive post-run checks on all assigned records. Summaries of complete footprint queries count each mission once.",
+  "comparisons": {
+    "primary_nearest_vs_immediate": {
+      "gains": [
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        76,
+        77,
+        79,
+        80,
+        82,
+        83,
+        84
+      ],
+      "losses": [],
+      "conditional_gain": {
+        "discordant_plans": 20,
+        "wins": 20,
+        "estimate": 1.0,
+        "exact_95_ci": [
+          0.8315665290169145,
+          1.0
+        ],
+        "two_sided_p": 1.9073486328125e-06
+      },
+      "gains_with_additional_regions": [
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        76,
+        77,
+        79,
+        80,
+        82,
+        83,
+        84
+      ],
+      "losses_despite_five_in_both": []
+    },
+    "secondary_nearest_vs_snake": {
+      "gains": [
+        61,
+        63,
+        72,
+        81
+      ],
+      "losses": [],
+      "conditional_gain": {
+        "discordant_plans": 4,
+        "wins": 4,
+        "estimate": 1.0,
+        "exact_95_ci": [
+          0.3976353643835142,
+          1.0
+        ],
+        "two_sided_p": 0.125
+      },
+      "gains_with_additional_regions": [],
+      "losses_despite_five_in_both": []
+    }
+  },
+  "arm_counts": {
+    "immediate_return": {
+      "started": 23,
+      "unique_start": 21,
+      "entered_other_four": 1,
+      "reentered_start": 9,
+      "occupied_five": 1,
+      "full_observed": 23,
+      "full_observed_missed_region": 22,
+      "reached_exhaustion": 23,
+      "proved_five_at_cutoff": 1,
+      "geometry_supports_five_at_cutoff": 11,
+      "region_records_certified": 58,
+      "region_records_physically_occupied": 72
+    },
+    "nearest": {
+      "started": 23,
+      "unique_start": 21,
+      "entered_other_four": 20,
+      "reentered_start": 21,
+      "occupied_five": 21,
+      "full_observed": 23,
+      "full_observed_missed_region": 2,
+      "reached_exhaustion": 23,
+      "declared_no_missing_centers": 23,
+      "no_missing_centers_and_five_occupied_by_query": 21,
+      "no_missing_centers_but_missed_at_query": 2,
+      "proved_five_at_cutoff": 11,
+      "geometry_supports_five_at_cutoff": 11,
+      "region_records_certified": 95,
+      "region_records_physically_occupied": 113
+    },
+    "snake": {
+      "started": 23,
+      "unique_start": 21,
+      "entered_other_four": 20,
+      "reentered_start": 21,
+      "occupied_five": 21,
+      "full_observed": 23,
+      "full_observed_missed_region": 2,
+      "reached_exhaustion": 23,
+      "proved_five_at_cutoff": 11,
+      "geometry_supports_five_at_cutoff": 11,
+      "region_records_certified": 95,
+      "region_records_physically_occupied": 113,
+      "declared_no_missing_centers": 19,
+      "no_missing_centers_and_five_occupied_by_query": 17,
+      "no_missing_centers_but_missed_at_query": 2
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T20:59:56.467000+00:00",
+  "checked_baseline_only": [
+    {
+      "rank": 61,
+      "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+      "eligible": true
+    }
+  ],
+  "opened_treatment_records": 0,
+  "example": {
+    "rank": 61,
+    "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+    "empty_core_step": 55473,
+    "empty_core_s": 462.275,
+    "arrival_rooms_before_return": 3,
+    "uncovered_known_safe_centers": 692,
+    "reachable_known_safe_centers": 1224,
+    "baseline_footprint_sha256": "83753898a6581aca11680a5e77395a7979f4c9b49005b38241395da75af846b1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-01T21:23:36.794986+00:00",
+  "selection_rule": "lowest frozen rank whose baseline reaches genuine native exhaustion and has missed rooms",
+  "only_baseline_accessed_by_scorer_before_selection": true,
+  "example": {
+    "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+    "rank": 61,
+    "baseline_exhausted_step": 55473,
+    "baseline_rooms_seen": 3,
+    "baseline_footprint_log_sha256": "83753898a6581aca11680a5e77395a7979f4c9b49005b38241395da75af846b1"
+  }
+}

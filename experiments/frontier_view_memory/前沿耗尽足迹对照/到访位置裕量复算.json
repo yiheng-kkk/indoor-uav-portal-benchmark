@@ -1,0 +1,52 @@
+{
+  "method": "Post hoc geometry sensitivity. Bounds apply to horizontal position error plus independent rigid translations of the scoring rectangles. Layouts were not perturbed or reflown.",
+  "arm": "nearest",
+  "matched_plan_ranks": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84
+  ],
+  "groups": {
+    "first_exhausted": {
+      "house_region_records": 115,
+      "certified_by_extra_error_m": {
+        "0.0": 58,
+        "0.1": 53,
+        "0.25": 41,
+        "0.5": 31
+      }
+    },
+    "complete": {
+      "house_region_records": 115,
+      "certified_by_extra_error_m": {
+        "0.0": 95,
+        "0.1": 94,
+        "0.25": 84,
+        "0.5": 56
+      }
+    }
+  },
+  "all_query_region_rows": 230,
+  "assigned_plans": 24,
+  "scores_sha256": "1900b79219a3f562e05775a90f5aa9f306dcc2c292a321cb8b3baa00106a2b0e"
+}

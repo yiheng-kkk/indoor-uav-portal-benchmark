@@ -1,0 +1,1064 @@
+{
+  "example": {
+    "rank": 61,
+    "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+    "empty_core_step": 55473,
+    "empty_core_s": 462.275,
+    "arrival_rooms_before_return": 3,
+    "uncovered_known_safe_centers": 692,
+    "reachable_known_safe_centers": 1224,
+    "baseline_footprint_sha256": "83753898a6581aca11680a5e77395a7979f4c9b49005b38241395da75af846b1"
+  },
+  "fixed_before_treatment_access": true,
+  "room_annotation_file_sha256": "1e8b699230dafd8497f80d530f77285c5caa5c8d00c1328873233a10b9d998d6",
+  "arms": {
+    "immediate_return": {
+      "raw_source_available": true,
+      "raw_folder": "逐架/immediate_return/111f4ca0f9220f7ff00718b2e7f4a902__frontier_return",
+      "phase_return_begin_s": 462.275,
+      "score": {
+        "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+        "arm": "frontier_return",
+        "terminal": "landed_motors_stopped",
+        "full_mission": false,
+        "exploration_begin_s": 3.5749999999999997,
+        "explore_end_s": 462.275,
+        "controls_end_s": 548.1666666666666,
+        "path_3d_m": 98.17772960476982,
+        "explore_path_m": 81.77904427419134,
+        "additional_path_m": 0.0,
+        "frontier_end_s": 462.275,
+        "frontier_pose_prefix_sha256": "ab7676d7271c529a464873f387af3e950e472381e687468ffbbce1cc05a3a67e",
+        "frontier_scan_prefix_sha256": "f8057040d2f1c299b485ff0de8881fcb66ffb5c3c08debbc33ce6ec45e8f95d3",
+        "dwell_s": 3.0,
+        "dwell_completed_s": 544.475,
+        "first_landing_floor_contact_s": 546.8166666666666,
+        "grounded_stopped_final_s": 548.1666666666666,
+        "final_h_error_m": 0.0011617151899017727,
+        "final_grounded_off": true,
+        "final_max_rotor_newtons": 7.369646650066896e-08,
+        "obstacle_contact_steps": 0,
+        "additional_rooms_first_seen_on_return": 0,
+        "full_without_60s_stall": false,
+        "exploration_progress": {
+          "max_s": 32.5,
+          "over_30_s": [
+            [
+              425.575,
+              458.075
+            ]
+          ],
+          "over_60_s": []
+        },
+        "home_progress": {
+          "max_s": 4.725000000000023,
+          "over_30_s": [],
+          "over_60_s": []
+        },
+        "sources": {
+          "summary": "829c22bf8f4db70ef5f201904dbfddea478b9db27e39f528fea134c438bd0881",
+          "decisions": "13d155961f47bc5c26b856b6a809dad9f969be285c2ce213fa62ed1375885e66",
+          "poses": "d900fed1a4bc757c3a0611e023b36e8a90b8b82547f969f87a37e2762baba140",
+          "scans": "b9b953421707b0c33d7ceca9c244e091e75798852bc55d0f8c0faa5a22fc7e25",
+          "contacts": "14b018b6e65b1306715abd1fec70c3c7a042fe9c4dff493ff717570fd2c8bf6f"
+        },
+        "starting_rooms": [
+          1
+        ],
+        "rooms_seen": 3,
+        "rooms_entered_from_outside": 3,
+        "other_rooms_entered": 2,
+        "first_entries": [
+          {
+            "region": 1,
+            "first_occupancy_s": 3.5749999999999997,
+            "first_outside_to_inside_s": 26.008333333333333
+          },
+          {
+            "region": 2,
+            "first_occupancy_s": null,
+            "first_outside_to_inside_s": null
+          },
+          {
+            "region": 3,
+            "first_occupancy_s": 60.18333333333333,
+            "first_outside_to_inside_s": 60.18333333333333
+          },
+          {
+            "region": 4,
+            "first_occupancy_s": 118.14999999999999,
+            "first_outside_to_inside_s": 118.14999999999999
+          },
+          {
+            "region": 5,
+            "first_occupancy_s": null,
+            "first_outside_to_inside_s": null
+          }
+        ],
+        "reentered_start": true,
+        "free_observed": 1224,
+        "free_denominator": 1224
+      },
+      "footprint": {
+        "first_exhausted": {
+          "step": 55473,
+          "sim_s": 462.275,
+          "current": [
+            33,
+            31
+          ],
+          "known_reachable": 1224,
+          "covered": 532,
+          "uncovered": 692,
+          "no_uncovered_on_current_map": false,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 3,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 52,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 0,
+                "witness": null
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 160,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 47,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 0,
+                "witness": null
+              }
+            ]
+          }
+        },
+        "complete": null,
+        "cutoff": {
+          "step": 55473,
+          "sim_s": 462.275,
+          "current": [
+            33,
+            31
+          ],
+          "known_reachable": 1224,
+          "covered": 532,
+          "uncovered": 692,
+          "no_uncovered_on_current_map": false,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 3,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 52,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 0,
+                "witness": null
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 160,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 47,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 0,
+                "witness": null
+              }
+            ]
+          }
+        },
+        "accepted_nav_samples": 4666,
+        "supplement_dispatches": 0,
+        "return_to_original_core": 0,
+        "adaptation_limited": 0
+      },
+      "source_first_core_and_footprint": {
+        "footprint.jsonl.gz": "83753898a6581aca11680a5e77395a7979f4c9b49005b38241395da75af846b1",
+        "native_plans.jsonl.gz": "51efd8f4ec0dedf51aacf40219964bf407c9b8e72ddbb2380503ff12b40b719d"
+      }
+    },
+    "nearest": {
+      "raw_source_available": true,
+      "raw_folder": "逐架/nearest/111f4ca0f9220f7ff00718b2e7f4a902__frontier_return",
+      "phase_return_begin_s": 993.575,
+      "score": {
+        "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+        "arm": "frontier_return",
+        "terminal": "landed_motors_stopped",
+        "full_mission": true,
+        "exploration_begin_s": 3.5749999999999997,
+        "explore_end_s": 993.5749999999999,
+        "controls_end_s": 1069.5666666666666,
+        "path_3d_m": 191.6516492520617,
+        "explore_path_m": 177.04560937614005,
+        "additional_path_m": 0.0,
+        "frontier_end_s": 993.5749999999999,
+        "frontier_pose_prefix_sha256": "f854570afd8d5a948f0bd5240797f6c144ed8e74a927f056823855e207bb8ffa",
+        "frontier_scan_prefix_sha256": "f8057040d2f1c299b485ff0de8881fcb66ffb5c3c08debbc33ce6ec45e8f95d3",
+        "dwell_s": 3.0,
+        "dwell_completed_s": 1065.875,
+        "first_landing_floor_contact_s": 1068.2166666666667,
+        "grounded_stopped_final_s": 1069.5666666666666,
+        "final_h_error_m": 0.001025652354326829,
+        "final_grounded_off": true,
+        "final_max_rotor_newtons": 7.369724243814421e-08,
+        "obstacle_contact_steps": 0,
+        "additional_rooms_first_seen_on_return": 0,
+        "full_without_60s_stall": true,
+        "exploration_progress": {
+          "max_s": 32.5,
+          "over_30_s": [
+            [
+              425.575,
+              458.075
+            ]
+          ],
+          "over_60_s": []
+        },
+        "home_progress": {
+          "max_s": 7.75,
+          "over_30_s": [],
+          "over_60_s": []
+        },
+        "sources": {
+          "summary": "8741a02539871a624726967b6dea1c6ea90e2f5d918504be74c9ed94f15334a5",
+          "decisions": "83c24170442e867a75143956d3f4b4906176e698272c99d5b95599ea808a66c0",
+          "poses": "6511417c8990d765b502c94a82b55bfa5c098e4bb3d53d9320e370fb6d07510a",
+          "scans": "b9b953421707b0c33d7ceca9c244e091e75798852bc55d0f8c0faa5a22fc7e25",
+          "contacts": "eaa8a8bf26682b237807d8df8b1b0b3e47c6f7293feefb5478fb055fc55a3c7d"
+        },
+        "starting_rooms": [
+          1
+        ],
+        "rooms_seen": 5,
+        "rooms_entered_from_outside": 5,
+        "other_rooms_entered": 4,
+        "first_entries": [
+          {
+            "region": 1,
+            "first_occupancy_s": 3.5749999999999997,
+            "first_outside_to_inside_s": 26.008333333333333
+          },
+          {
+            "region": 2,
+            "first_occupancy_s": 875.525,
+            "first_outside_to_inside_s": 875.525
+          },
+          {
+            "region": 3,
+            "first_occupancy_s": 60.18333333333333,
+            "first_outside_to_inside_s": 60.18333333333333
+          },
+          {
+            "region": 4,
+            "first_occupancy_s": 118.14999999999999,
+            "first_outside_to_inside_s": 118.14999999999999
+          },
+          {
+            "region": 5,
+            "first_occupancy_s": 554.4833333333333,
+            "first_outside_to_inside_s": 554.4833333333333
+          }
+        ],
+        "reentered_start": true,
+        "free_observed": 1224,
+        "free_denominator": 1224
+      },
+      "footprint": {
+        "first_exhausted": {
+          "step": 55473,
+          "sim_s": 462.275,
+          "current": [
+            33,
+            31
+          ],
+          "known_reachable": 1224,
+          "covered": 532,
+          "uncovered": 692,
+          "no_uncovered_on_current_map": false,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 3,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 52,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 0,
+                "witness": null
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 160,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 47,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 0,
+                "witness": null
+              }
+            ]
+          }
+        },
+        "complete": {
+          "step": 119229,
+          "sim_s": 993.5749999999999,
+          "current": [
+            23,
+            35
+          ],
+          "known_reachable": 1224,
+          "covered": 1224,
+          "uncovered": 0,
+          "no_uncovered_on_current_map": true,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 5,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 70,
+                "witness": {
+                  "cell": [
+                    13,
+                    29
+                  ],
+                  "witness_step": 105132,
+                  "witness_s": 876.1,
+                  "sample_xyz": [
+                    3.233812576053257,
+                    6.50557349398724,
+                    1.1198198228611942
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 875.525
+                }
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 165,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 161,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    40,
+                    9
+                  ],
+                  "witness_step": 67296,
+                  "witness_s": 560.8,
+                  "sample_xyz": [
+                    9.251144043546674,
+                    2.2293937978940694,
+                    1.1195067737848874
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 554.4833333333333
+                }
+              }
+            ]
+          }
+        },
+        "cutoff": {
+          "step": 119229,
+          "sim_s": 993.5749999999999,
+          "current": [
+            23,
+            35
+          ],
+          "known_reachable": 1224,
+          "covered": 1224,
+          "uncovered": 0,
+          "no_uncovered_on_current_map": true,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 5,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 70,
+                "witness": {
+                  "cell": [
+                    13,
+                    29
+                  ],
+                  "witness_step": 105132,
+                  "witness_s": 876.1,
+                  "sample_xyz": [
+                    3.233812576053257,
+                    6.50557349398724,
+                    1.1198198228611942
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 875.525
+                }
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 165,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 161,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    40,
+                    9
+                  ],
+                  "witness_step": 67296,
+                  "witness_s": 560.8,
+                  "sample_xyz": [
+                    9.251144043546674,
+                    2.2293937978940694,
+                    1.1195067737848874
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 554.4833333333333
+                }
+              }
+            ]
+          }
+        },
+        "accepted_nav_samples": 10050,
+        "supplement_dispatches": 71,
+        "return_to_original_core": 0,
+        "adaptation_limited": 0
+      },
+      "source_first_core_and_footprint": {
+        "footprint.jsonl.gz": "c0a90602587efb26b7b4a984d871f4ba4efddcff4c53f95f3ae7e92e7eed04b7",
+        "native_plans.jsonl.gz": "4ba634859d1802a20e77ce96c0c46455505fc302777140be769c11b480f0ecc0"
+      }
+    },
+    "snake": {
+      "raw_source_available": true,
+      "raw_folder": "逐架/snake/111f4ca0f9220f7ff00718b2e7f4a902__frontier_return",
+      "phase_return_begin_s": null,
+      "score": {
+        "house_id": "111f4ca0f9220f7ff00718b2e7f4a902",
+        "arm": "frontier_return",
+        "terminal": "mission_budget_reached",
+        "full_mission": false,
+        "exploration_begin_s": 3.5749999999999997,
+        "explore_end_s": 1800.0,
+        "controls_end_s": 1800.0,
+        "path_3d_m": 320.52480037712854,
+        "explore_path_m": 319.40414556842626,
+        "additional_path_m": null,
+        "frontier_end_s": null,
+        "frontier_pose_prefix_sha256": "878f26406c5dedb9f59fff298f707de15db02372bb693277eb7421e44a62d3af",
+        "frontier_scan_prefix_sha256": "f8057040d2f1c299b485ff0de8881fcb66ffb5c3c08debbc33ce6ec45e8f95d3",
+        "dwell_s": 0.0,
+        "dwell_completed_s": null,
+        "first_landing_floor_contact_s": null,
+        "grounded_stopped_final_s": null,
+        "final_h_error_m": 6.259048236617176,
+        "final_grounded_off": false,
+        "final_max_rotor_newtons": 1.2883558977526122,
+        "obstacle_contact_steps": 0,
+        "additional_rooms_first_seen_on_return": null,
+        "full_without_60s_stall": false,
+        "exploration_progress": {
+          "max_s": 84.39999999999986,
+          "over_30_s": [
+            [
+              425.575,
+              458.075
+            ],
+            [
+              462.275,
+              530.575
+            ],
+            [
+              552.375,
+              595.275
+            ],
+            [
+              728.775,
+              769.875
+            ],
+            [
+              775.775,
+              806.775
+            ],
+            [
+              874.275,
+              922.475
+            ],
+            [
+              1085.275,
+              1126.275
+            ],
+            [
+              1135.475,
+              1188.875
+            ],
+            [
+              1213.025,
+              1258.375
+            ],
+            [
+              1295.525,
+              1362.675
+            ],
+            [
+              1382.975,
+              1439.775
+            ],
+            [
+              1471.575,
+              1534.475
+            ],
+            [
+              1554.575,
+              1638.975
+            ],
+            [
+              1690.675,
+              1728.875
+            ]
+          ],
+          "over_60_s": [
+            [
+              462.275,
+              530.575
+            ],
+            [
+              1295.525,
+              1362.675
+            ],
+            [
+              1471.575,
+              1534.475
+            ],
+            [
+              1554.575,
+              1638.975
+            ]
+          ]
+        },
+        "home_progress": null,
+        "sources": {
+          "summary": "82b36930edd28f0ff40d86700fa9a4c58f49afde17d39bc8effdd91d0de1d60e",
+          "decisions": "c298d74fa8729007eb03c9e6add9ed333f313fa1d98680133e7b8635f6396f45",
+          "poses": "c4be198c1228bbd1b3931e88437ef8e6ce893a06e4d686db87705333d04515dc",
+          "scans": "b9b953421707b0c33d7ceca9c244e091e75798852bc55d0f8c0faa5a22fc7e25",
+          "contacts": "f581cb386ccfc6d816f4e7558bb84a1c45dac7ab27db7f86edc1869c47854338"
+        },
+        "starting_rooms": [
+          1
+        ],
+        "rooms_seen": 5,
+        "rooms_entered_from_outside": 5,
+        "other_rooms_entered": 4,
+        "first_entries": [
+          {
+            "region": 1,
+            "first_occupancy_s": 3.5749999999999997,
+            "first_outside_to_inside_s": 26.008333333333333
+          },
+          {
+            "region": 2,
+            "first_occupancy_s": 958.05,
+            "first_outside_to_inside_s": 958.05
+          },
+          {
+            "region": 3,
+            "first_occupancy_s": 60.18333333333333,
+            "first_outside_to_inside_s": 60.18333333333333
+          },
+          {
+            "region": 4,
+            "first_occupancy_s": 118.14999999999999,
+            "first_outside_to_inside_s": 118.14999999999999
+          },
+          {
+            "region": 5,
+            "first_occupancy_s": 603.95,
+            "first_outside_to_inside_s": 603.95
+          }
+        ],
+        "reentered_start": true,
+        "free_observed": 1224,
+        "free_denominator": 1224
+      },
+      "footprint": {
+        "first_exhausted": {
+          "step": 55473,
+          "sim_s": 462.275,
+          "current": [
+            33,
+            31
+          ],
+          "known_reachable": 1224,
+          "covered": 532,
+          "uncovered": 692,
+          "no_uncovered_on_current_map": false,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 3,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 52,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 0,
+                "witness": null
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 160,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 47,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 0,
+                "witness": null
+              }
+            ]
+          }
+        },
+        "complete": null,
+        "cutoff": {
+          "step": 216000,
+          "sim_s": 1800.0,
+          "current": [
+            28,
+            23
+          ],
+          "known_reachable": 1224,
+          "covered": 1167,
+          "uncovered": 57,
+          "no_uncovered_on_current_map": false,
+          "room_certificate": {
+            "regions_with_geometric_support": 5,
+            "proved_regions": 5,
+            "regions": [
+              {
+                "region": 1,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    8,
+                    8
+                  ],
+                  "witness_step": 429,
+                  "witness_s": 3.5749999999999997,
+                  "sample_xyz": [
+                    2.051833751749307,
+                    2.0176147462811085,
+                    1.1180830483820603
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 3.5749999999999997
+                }
+              },
+              {
+                "region": 2,
+                "deep_supported_cells": 70,
+                "covered_deep_cells": 70,
+                "witness": {
+                  "cell": [
+                    13,
+                    29
+                  ],
+                  "witness_step": 115032,
+                  "witness_s": 958.6,
+                  "sample_xyz": [
+                    3.2385770228049906,
+                    6.504156046119935,
+                    1.1193108630341957
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 958.05
+                }
+              },
+              {
+                "region": 3,
+                "deep_supported_cells": 165,
+                "covered_deep_cells": 165,
+                "witness": {
+                  "cell": [
+                    21,
+                    13
+                  ],
+                  "witness_step": 7320,
+                  "witness_s": 61.0,
+                  "sample_xyz": [
+                    4.511495528667496,
+                    3.2493142573849134,
+                    1.1192639938516986
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 60.18333333333333
+                }
+              },
+              {
+                "region": 4,
+                "deep_supported_cells": 161,
+                "covered_deep_cells": 133,
+                "witness": {
+                  "cell": [
+                    30,
+                    29
+                  ],
+                  "witness_step": 14244,
+                  "witness_s": 118.7,
+                  "sample_xyz": [
+                    7.49203474349418,
+                    6.504926120958812,
+                    1.1197513888491533
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 118.14999999999999
+                }
+              },
+              {
+                "region": 5,
+                "deep_supported_cells": 65,
+                "covered_deep_cells": 65,
+                "witness": {
+                  "cell": [
+                    40,
+                    8
+                  ],
+                  "witness_step": 72840,
+                  "witness_s": 607.0,
+                  "sample_xyz": [
+                    9.460004008333657,
+                    1.5070404437097797,
+                    1.119036627172532
+                  ],
+                  "earliest_independently_scored_occupancy_in_prefix_s": 603.95
+                }
+              }
+            ]
+          }
+        },
+        "accepted_nav_samples": 18086,
+        "supplement_dispatches": 43,
+        "return_to_original_core": 0,
+        "adaptation_limited": 0
+      },
+      "source_first_core_and_footprint": {
+        "footprint.jsonl.gz": "082cd0a5776cab25f02b4d3bbed67e0b825a75ce2420d0913dfb8169071699d6",
+        "native_plans.jsonl.gz": "4fe329b81408aae947cdaa7c0158c74bb9ee71fbd3f4aa320801cee2d31db2b0"
+      }
+    }
+  }
+}

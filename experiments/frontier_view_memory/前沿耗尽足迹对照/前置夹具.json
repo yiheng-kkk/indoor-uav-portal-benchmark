@@ -1,0 +1,55 @@
+{
+  "zero_new_physical_flights": true,
+  "visible_from_outside": {
+    "actual_ideal_scan_pose_outside_labeled_region": [
+      8,
+      9
+    ],
+    "room_truth_fixture_only_bounds_m": [
+      3.375,
+      1.125,
+      6.125,
+      3.375
+    ],
+    "known_free_room_cells": 99,
+    "sample_inside_room": false,
+    "native_clusters": 0,
+    "policy": {
+      "immediate_return": {
+        "first_target": null,
+        "first_snapshot_uncovered": 136,
+        "known_safe_centers": 165,
+        "complete_after_already_visited": true,
+        "grid_feedback_decisions": 0,
+        "grid_feedback_path_enters_room": false
+      },
+      "nearest": {
+        "first_target": [
+          5,
+          8
+        ],
+        "first_snapshot_uncovered": 136,
+        "known_safe_centers": 165,
+        "complete_after_already_visited": true,
+        "grid_feedback_decisions": 15,
+        "grid_feedback_path_enters_room": true
+      },
+      "snake": {
+        "first_target": [
+          5,
+          4
+        ],
+        "first_snapshot_uncovered": 136,
+        "known_safe_centers": 165,
+        "complete_after_already_visited": true,
+        "grid_feedback_decisions": 12,
+        "grid_feedback_path_enters_room": true
+      }
+    }
+  },
+  "wall_and_unreachable": {
+    "inside_radius_wall_crossing_credit": false,
+    "corner_only_touch_credit": false,
+    "opposite_safe_center_reachable": false
+  }
+}

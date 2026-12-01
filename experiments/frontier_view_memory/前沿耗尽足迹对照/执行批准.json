@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T20:58:26.167305+00:00",
+  "registration_sha256": "06f469c88a22a8b3b09afdf33a3c169cd1aea6c86993b061fdfa6bb57bc2e2de",
+  "selection_sha256": "5e3406de9a03bb2f1c678fe09954e95126bc6d74c74eee99138ef95fda6ee3c8",
+  "authorized_runs": 72,
+  "workers": 1,
+  "approved_modes": [
+    "immediate_return",
+    "nearest",
+    "snake"
+  ],
+  "ranks": [
+    61,
+    84
+  ],
+  "scope": "24 new plans, one frozen run per arm and plan",
+  "independent_review": "五房独立复审_20261201/跨规划器第61至84户访问足迹盲审",
+  "reviewer_prelaunch_files_verified": 64,
+  "outcome_data_available_at_approval": false,
+  "primary": "nearest minus immediate full closure, two-sided paired exact test"
+}
