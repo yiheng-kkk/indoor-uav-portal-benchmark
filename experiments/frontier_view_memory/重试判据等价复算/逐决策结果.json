@@ -1,0 +1,1386 @@
+{
+  "input_manifest_sha256": "ba1f3c5507db517ba8c3d28b131285d482c5e6509e3fadd7098b56017031cee1",
+  "replayed_archives": 36,
+  "effective_exploration_trajectories": 33,
+  "physically_started_new_flights": 0,
+  "identical_outputs": 15216,
+  "total": {
+    "scan_events": 24263,
+    "scan_with_new_observations": 10814,
+    "new_free": 56584,
+    "new_wall": 7232,
+    "no_gain_goal_arrival": 4372,
+    "frontier_target": 15156,
+    "no_frontier_target": 30,
+    "fixed_return_goal": 30
+  },
+  "counterexample": {
+    "fixed_ray": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "failure_map": [
+      "known_free",
+      "unknown"
+    ],
+    "later_map": [
+      "unknown",
+      "unknown"
+    ],
+    "stored_first_unknown": [
+      [
+        1,
+        0
+      ]
+    ],
+    "current_first_unknown": [
+      [
+        0,
+        0
+      ]
+    ],
+    "old_rule_changed": true,
+    "stored_member_now_known": false,
+    "current_sees_unknown": true
+  },
+  "rows": [
+    {
+      "rank": 13,
+      "house_id": "564583316b15bcc319fa3b8b45acb3ad",
+      "input_sha256": {
+        "decisions.jsonl": "7a822e44c7c2d3ef67d726db1167e2352b511e0d76b6b654c781ac3e2c5316e4",
+        "observations.json": "6f742bae9b67c0523c718c1f88cddbad9ef740a845039c4d2b9ae947012d1d0a",
+        "summary.json": "deebd9ebbce76a2643bd4f93311df79047b4010eac1209358733b1966fbde011"
+      },
+      "counts": {
+        "scan_events": 599,
+        "scan_with_new_observations": 181,
+        "new_free": 1202,
+        "new_wall": 198,
+        "no_gain_goal_arrival": 155,
+        "frontier_target": 335,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 36.586507863,
+      "total_wall_s": 36.68506618399988,
+      "operations": [
+        {
+          "update_cpu_s": 0.04602629799998714,
+          "select_cpu_s": 16.810075585,
+          "record_failure_cpu_s": 1.5871991959999792,
+          "route_cpu_s": 0.26138541700001394
+        },
+        {
+          "update_cpu_s": 0.07904824900001561,
+          "select_cpu_s": 15.721646773999995,
+          "record_failure_cpu_s": 1.607181587000024,
+          "route_cpu_s": 0.24603858499999326
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "house_id": "4b334a31c332cd55de583ad329e4d921",
+      "input_sha256": {
+        "decisions.jsonl": "d7ce1f5a82b6be1912cd1a924f1aff6b8eb16eba15f7f5a82a710cbc1ceb3cb5",
+        "observations.json": "4209fb3536a537ce66818cfb2949072eb7ee0eba1da3292f6f47d072fe473480",
+        "summary.json": "d81d56185f1120a949b09cdd44b35139bf9acf90e1b860cc1613367a72b67cb2"
+      },
+      "counts": {
+        "scan_events": 573,
+        "scan_with_new_observations": 196,
+        "new_free": 1556,
+        "new_wall": 253,
+        "no_gain_goal_arrival": 110,
+        "frontier_target": 305,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 49.266387442,
+      "total_wall_s": 49.49385277300007,
+      "operations": [
+        {
+          "update_cpu_s": 0.06026066999996976,
+          "select_cpu_s": 23.003934205999983,
+          "record_failure_cpu_s": 1.2735589029999965,
+          "route_cpu_s": 0.3751510359999991
+        },
+        {
+          "update_cpu_s": 0.049066584000008406,
+          "select_cpu_s": 22.686162987999978,
+          "record_failure_cpu_s": 1.2647724120000006,
+          "route_cpu_s": 0.3343496149999732
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "house_id": "71494fb6ff9e25034e927c43d4a9e176",
+      "input_sha256": {
+        "decisions.jsonl": "9404c791bc1a4a1fe0df5697e76a44ee36e0ee5ba8099dbf571a117e4c9bb337",
+        "observations.json": "0c1e672350d8bcedcf7777c318da44a030a4876987e3e1eea14594807e9c1e85",
+        "summary.json": "4b0a12c7f97fc6e9fc3634101fa8fad054f34658c799c908b659ff01498c3c4b"
+      },
+      "counts": {
+        "scan_events": 637,
+        "scan_with_new_observations": 210,
+        "new_free": 1365,
+        "new_wall": 209,
+        "no_gain_goal_arrival": 139,
+        "frontier_target": 348,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 49.662440986,
+      "total_wall_s": 49.99208502400052,
+      "operations": [
+        {
+          "update_cpu_s": 0.04899242399990905,
+          "select_cpu_s": 23.577067294,
+          "record_failure_cpu_s": 1.5937674189999973,
+          "route_cpu_s": 0.3258639939999923
+        },
+        {
+          "update_cpu_s": 0.048163758999999084,
+          "select_cpu_s": 21.739294669000017,
+          "record_failure_cpu_s": 1.6805924520000095,
+          "route_cpu_s": 0.30347672099998485
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "house_id": "4fa80ccccaf91f8bfacfdf9dc78cfd67",
+      "input_sha256": {
+        "decisions.jsonl": "01ec57b0daf14a2af1ef1fdd87a65c4a3350b906728a266fb8adc0124d967644",
+        "observations.json": "f99a75a0fdc52aa2456f7fd9d789954036f271e198f2aca0b72c8b4eeb9f1f25",
+        "summary.json": "6927f0de857f7ea24d1718656b2ecbb806be29577f5a3945dacec6d993593858"
+      },
+      "counts": {
+        "scan_events": 245,
+        "scan_with_new_observations": 55,
+        "new_free": 614,
+        "new_wall": 106,
+        "no_gain_goal_arrival": 60,
+        "frontier_target": 114,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 21.427679305999998,
+      "total_wall_s": 21.519911176999813,
+      "operations": [
+        {
+          "update_cpu_s": 0.03620004700000792,
+          "select_cpu_s": 9.979643181999993,
+          "record_failure_cpu_s": 0.7033994140000097,
+          "route_cpu_s": 0.08380621200000185
+        },
+        {
+          "update_cpu_s": 0.011713301999997622,
+          "select_cpu_s": 9.745611294000007,
+          "record_failure_cpu_s": 0.7010192100000021,
+          "route_cpu_s": 0.07041749499999991
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "house_id": "7a33c836f2a64987be50a374e2074a29",
+      "input_sha256": {
+        "decisions.jsonl": "50bbccb3a062673dd87f01206d9648a3c95ed0ed6f710d16c18a5b3944f98d7e",
+        "observations.json": "7bef279641e91ecda1bef382aa912cac046fa22a3cf8f3da78e5b2619049f689",
+        "summary.json": "4b2e1907beb359c1d2e89142915c10dd3b8fced31092cfc95841c30b38277ea2"
+      },
+      "counts": {
+        "scan_events": 845,
+        "scan_with_new_observations": 226,
+        "new_free": 1378,
+        "new_wall": 239,
+        "no_gain_goal_arrival": 195,
+        "frontier_target": 420,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 53.72412012699999,
+      "total_wall_s": 53.75817448399994,
+      "operations": [
+        {
+          "update_cpu_s": 0.05751978899997212,
+          "select_cpu_s": 25.145523662999967,
+          "record_failure_cpu_s": 2.2155110729999308,
+          "route_cpu_s": 0.45046803599990426
+        },
+        {
+          "update_cpu_s": 0.04651459899996979,
+          "select_cpu_s": 22.71442881900002,
+          "record_failure_cpu_s": 2.2765934959999257,
+          "route_cpu_s": 0.3938370850000119
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "house_id": "133a19bf7ff26e4503f069f477f9ea1f",
+      "input_sha256": {
+        "decisions.jsonl": "b6d89df5f0935b76430c82479fff120e1230465ed05abf54c9f58a42a207d481",
+        "observations.json": "4afc6dcd820a439367f45c19c74f2569364c97dfbc5a0fe9660416f696ed8f1c",
+        "summary.json": "ad499ef89ff2c5005fd2d27a9bf83587d741824670975659a12309eba2f51525"
+      },
+      "counts": {
+        "scan_events": 483,
+        "scan_with_new_observations": 120,
+        "new_free": 1185,
+        "new_wall": 174,
+        "no_gain_goal_arrival": 106,
+        "frontier_target": 225,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 32.173161711,
+      "total_wall_s": 32.20006009899953,
+      "operations": [
+        {
+          "update_cpu_s": 0.03973020800001592,
+          "select_cpu_s": 14.437775948999928,
+          "record_failure_cpu_s": 1.2207109889999685,
+          "route_cpu_s": 0.8824100330000064
+        },
+        {
+          "update_cpu_s": 0.02584416399993472,
+          "select_cpu_s": 14.00551719300006,
+          "record_failure_cpu_s": 1.231165161999975,
+          "route_cpu_s": 0.21435321600006318
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "house_id": "32ea0b5828e545a5efdb18e53b3d6573",
+      "input_sha256": {
+        "decisions.jsonl": "969adb301bd5df50f40a140d1472920ee36b97f97e56ef58e1ac60095053e5e9",
+        "observations.json": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "summary.json": "8d35db822fac2f2f1164835b19e61e0327c1835fb4e976ccd02aee9bd67357fe"
+      },
+      "counts": {
+        "scan_events": 0,
+        "scan_with_new_observations": 0,
+        "new_free": 0,
+        "new_wall": 0,
+        "no_gain_goal_arrival": 0,
+        "frontier_target": 0,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": false,
+        "terminal": "waypoint_not_reached"
+      },
+      "total_process_cpu_s": 8.166999997172297e-06,
+      "total_wall_s": 1.487500048824586e-05,
+      "operations": [
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        },
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "house_id": "54d559f079b630698e5f6107c4158b30",
+      "input_sha256": {
+        "decisions.jsonl": "4891e4e233e772dd48b60aa89443cf4d9af06797fd008580a2a94434e3c6ff4b",
+        "observations.json": "49ea49d5e24fdd4d8341fe23bdad4fc22869b322b7e0bbd45b46c345915e32b1",
+        "summary.json": "62ec1c078e49cc69a293a40071a3128b4bd8caa12254056418de0d0706b575a9"
+      },
+      "counts": {
+        "scan_events": 649,
+        "scan_with_new_observations": 201,
+        "new_free": 1054,
+        "new_wall": 189,
+        "no_gain_goal_arrival": 113,
+        "frontier_target": 313,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 35.997182945,
+      "total_wall_s": 36.0613047249999,
+      "operations": [
+        {
+          "update_cpu_s": 0.032587127000020644,
+          "select_cpu_s": 16.92395643699998,
+          "record_failure_cpu_s": 1.2305547510000352,
+          "route_cpu_s": 0.19847417599998352
+        },
+        {
+          "update_cpu_s": 0.030873879999923304,
+          "select_cpu_s": 15.902305716000107,
+          "record_failure_cpu_s": 1.2507268710000403,
+          "route_cpu_s": 0.194279386999888
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "house_id": "9f564a918020a5272e29b9c087ecc22b",
+      "input_sha256": {
+        "decisions.jsonl": "f17247072a8fc731652551ba206b502b5108f646b761dcd3108ec207f74057c9",
+        "observations.json": "49215a8b3af44cbca48c1ea6b1d7581019cd42a231d012c28f7429eaf4a5794f",
+        "summary.json": "5b72570e877f116d193d5a54fa417e01e9427a1103111d9f9ddd5e1588154321"
+      },
+      "counts": {
+        "scan_events": 1090,
+        "scan_with_new_observations": 858,
+        "new_free": 3168,
+        "new_wall": 266,
+        "no_gain_goal_arrival": 98,
+        "frontier_target": 956,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": true,
+        "terminal": "mission_budget_reached"
+      },
+      "total_process_cpu_s": 109.825828205,
+      "total_wall_s": 110.88861901100063,
+      "operations": [
+        {
+          "update_cpu_s": 0.13976123499995907,
+          "select_cpu_s": 51.91098799000011,
+          "record_failure_cpu_s": 1.1576463729999915,
+          "route_cpu_s": 2.411743291999997
+        },
+        {
+          "update_cpu_s": 0.08647973800015762,
+          "select_cpu_s": 50.387437403999805,
+          "record_failure_cpu_s": 1.1564827450000763,
+          "route_cpu_s": 2.071690577999995
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "house_id": "548f73a94fe472799a03433f917342d7",
+      "input_sha256": {
+        "decisions.jsonl": "dac65cc4d6186191e1dc92c0ff825d90da1c7388b11065763bd342e67843a5bd",
+        "observations.json": "a957e9b83affa6f6bc913e0ac568c66545cdd6fe9c9d204ce4f44a47eacdf0ff",
+        "summary.json": "a62187d146fa0bef24c08624a2fa7f12e3fb91ee1b55ecd2ca9a9845975d5d64"
+      },
+      "counts": {
+        "scan_events": 989,
+        "scan_with_new_observations": 400,
+        "new_free": 2258,
+        "new_wall": 314,
+        "no_gain_goal_arrival": 172,
+        "frontier_target": 571,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 116.48445997,
+      "total_wall_s": 116.90392076399985,
+      "operations": [
+        {
+          "update_cpu_s": 0.10741133100009392,
+          "select_cpu_s": 57.35379040399992,
+          "record_failure_cpu_s": 1.830913412000072,
+          "route_cpu_s": 0.7427436370001317
+        },
+        {
+          "update_cpu_s": 0.07371557299997278,
+          "select_cpu_s": 53.09771453699983,
+          "record_failure_cpu_s": 1.867729404000059,
+          "route_cpu_s": 0.7941826249999338
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "house_id": "75519092342f095516b70fa03544fa69",
+      "input_sha256": {
+        "decisions.jsonl": "b04abd8a767ab49c31dd9b1a9398fc7a6aa64c44d66949b6b27ebed913deb6bf",
+        "observations.json": "a90e06bc7a40198b1035cdf39b92206ad6f9a4f4928aa724b56695260f9623eb",
+        "summary.json": "2826e79635030e4eb42436a69ee95efbc03ca3d31c1deb9620006ca69ab25284"
+      },
+      "counts": {
+        "scan_events": 781,
+        "scan_with_new_observations": 280,
+        "new_free": 1913,
+        "new_wall": 301,
+        "no_gain_goal_arrival": 139,
+        "frontier_target": 418,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 76.193745413,
+      "total_wall_s": 76.48934003700015,
+      "operations": [
+        {
+          "update_cpu_s": 0.07591728500000272,
+          "select_cpu_s": 36.543413187,
+          "record_failure_cpu_s": 1.3497650350001322,
+          "route_cpu_s": 0.5016701320001999
+        },
+        {
+          "update_cpu_s": 0.044314918999972974,
+          "select_cpu_s": 35.39943510999994,
+          "record_failure_cpu_s": 1.3865399550000745,
+          "route_cpu_s": 0.53448325400025
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "house_id": "1ded2ecae869c7616f4ec0daba5d5483",
+      "input_sha256": {
+        "decisions.jsonl": "ac516bfe2a3c195cc86cd22886f8233d0a69daff92634d52f4813e0debc84798",
+        "observations.json": "9161e7695aab787e1b3dd785944a9199d15dde2683338b7b68684f3e25dd504f",
+        "summary.json": "e5b84e1b041ed41f86e38fd4d41f42632b97ecd6385c169cb25c6c4269598d2a"
+      },
+      "counts": {
+        "scan_events": 1047,
+        "scan_with_new_observations": 496,
+        "new_free": 2069,
+        "new_wall": 225,
+        "no_gain_goal_arrival": 176,
+        "frontier_target": 671,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 102.28501618400001,
+      "total_wall_s": 102.61734000700017,
+      "operations": [
+        {
+          "update_cpu_s": 0.09735636299990347,
+          "select_cpu_s": 48.65695290199963,
+          "record_failure_cpu_s": 1.9556194890000853,
+          "route_cpu_s": 0.8983443340001713
+        },
+        {
+          "update_cpu_s": 0.06899121800049102,
+          "select_cpu_s": 47.069004692999926,
+          "record_failure_cpu_s": 1.9736366960001277,
+          "route_cpu_s": 0.9442884560001374
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "house_id": "46e56b0b899a2f66b67f774311a6ff2a",
+      "input_sha256": {
+        "decisions.jsonl": "1c88f9f2680c1cd2b3273bafef23853e74c2d3c8311bbb2992171e4471dadf6f",
+        "observations.json": "aca3d21fb86e8878444ce56c5db1d966f837a0a3c214632d1db188c70f7d8e55",
+        "summary.json": "29fdba74bcb76fa8f77c3a98ffc365ea2d7f396efcf545ed740d26b3768f4ee7"
+      },
+      "counts": {
+        "scan_events": 847,
+        "scan_with_new_observations": 261,
+        "new_free": 2176,
+        "new_wall": 258,
+        "no_gain_goal_arrival": 191,
+        "frontier_target": 451,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 65.83668170499999,
+      "total_wall_s": 66.47220090700011,
+      "operations": [
+        {
+          "update_cpu_s": 0.08291733799973144,
+          "select_cpu_s": 30.927262597000464,
+          "record_failure_cpu_s": 1.9726008220002313,
+          "route_cpu_s": 0.5366787909997868
+        },
+        {
+          "update_cpu_s": 0.055618861999960245,
+          "select_cpu_s": 29.121293921000216,
+          "record_failure_cpu_s": 1.9552575350001007,
+          "route_cpu_s": 0.5371593399997607
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "house_id": "7d0a9fca10d553dcded6e6b3ecf90c17",
+      "input_sha256": {
+        "decisions.jsonl": "b82f43762f6ebfcdbb03d3a5d108e097c84c69fe2f5aefd232041edaabf12486",
+        "observations.json": "e47a21bd048438f889fb00d1e2856441f3c0ba6f97f1ab088ab596c0b6d91500",
+        "summary.json": "acaf30ea7c284f3069589273bdc39d2b1fd3847d8a027ab49ca1bd011306f6ae"
+      },
+      "counts": {
+        "scan_events": 957,
+        "scan_with_new_observations": 466,
+        "new_free": 2014,
+        "new_wall": 283,
+        "no_gain_goal_arrival": 172,
+        "frontier_target": 637,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 90.036380156,
+      "total_wall_s": 90.67455154300023,
+      "operations": [
+        {
+          "update_cpu_s": 0.12337688199971808,
+          "select_cpu_s": 43.206507244999386,
+          "record_failure_cpu_s": 1.4651312489998247,
+          "route_cpu_s": 0.6800287429995251
+        },
+        {
+          "update_cpu_s": 0.16621617199982097,
+          "select_cpu_s": 41.09085859199965,
+          "record_failure_cpu_s": 1.4748591610000972,
+          "route_cpu_s": 0.654298037000558
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "house_id": "92d9a8ce472dfc8a2a514206bc07877d",
+      "input_sha256": {
+        "decisions.jsonl": "4f602bf024ad78edfc658ee38379c946ca5625b7245d9b002b8189fe3fafacc3",
+        "observations.json": "ad9a638396dc18db9eb5a07e5b52c97960ff369119e456eee44c69315fcade2d",
+        "summary.json": "4cbff4ea98ad4367f1d5648e87bc3a4e6e2f8cfab422bfbef9679d641bcad70a"
+      },
+      "counts": {
+        "scan_events": 1090,
+        "scan_with_new_observations": 921,
+        "new_free": 3032,
+        "new_wall": 267,
+        "no_gain_goal_arrival": 74,
+        "frontier_target": 995,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": true,
+        "terminal": "mission_budget_reached"
+      },
+      "total_process_cpu_s": 76.80054746299999,
+      "total_wall_s": 77.8041618289999,
+      "operations": [
+        {
+          "update_cpu_s": 0.11070780099962008,
+          "select_cpu_s": 35.6888330930002,
+          "record_failure_cpu_s": 0.7369287019998296,
+          "route_cpu_s": 1.6086314239996398
+        },
+        {
+          "update_cpu_s": 0.14809900299968604,
+          "select_cpu_s": 35.389277807999775,
+          "record_failure_cpu_s": 0.7371744979999448,
+          "route_cpu_s": 1.6429610459995558
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "house_id": "5d1b792fbb83be8f7b20ec1b1f5e7ceb",
+      "input_sha256": {
+        "decisions.jsonl": "b6a8b47d0d4aa67f71efbda709f6dd566117bb6c820ab8fd0a5a0b28f167dd91",
+        "observations.json": "8936fdd99192a7743bf49044664805609c56eb33fa2cbf5384705d6a08fa8222",
+        "summary.json": "7be96b5371be5cc179383575db02c3138807a1418822333478ce5814fcc2e372"
+      },
+      "counts": {
+        "scan_events": 585,
+        "scan_with_new_observations": 167,
+        "new_free": 1172,
+        "new_wall": 175,
+        "no_gain_goal_arrival": 134,
+        "frontier_target": 300,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 34.398156537999995,
+      "total_wall_s": 34.981787433000136,
+      "operations": [
+        {
+          "update_cpu_s": 0.045874921000063296,
+          "select_cpu_s": 15.96220760100013,
+          "record_failure_cpu_s": 1.4985706640000842,
+          "route_cpu_s": 0.21404778999982454
+        },
+        {
+          "update_cpu_s": 0.022324246000323456,
+          "select_cpu_s": 14.88263711700003,
+          "record_failure_cpu_s": 1.3138479060000918,
+          "route_cpu_s": 0.20378688599973316
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "house_id": "e4e1f27aca8f2c09f451bec4315a607a",
+      "input_sha256": {
+        "decisions.jsonl": "2b50cee7a44747d7b4503dbecf82e9e527e546b65bd78d168e5bd2ec68f5d275",
+        "observations.json": "0f14c277be845b8b1970da3ec25029f76dd1a907b4953b58c68aba5921da63fd",
+        "summary.json": "c12468b84b4c0b37155d299765f15e37c3606f055d06d1c1596a576a67ad63d3"
+      },
+      "counts": {
+        "scan_events": 627,
+        "scan_with_new_observations": 234,
+        "new_free": 1489,
+        "new_wall": 210,
+        "no_gain_goal_arrival": 133,
+        "frontier_target": 366,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 33.34505050199999,
+      "total_wall_s": 33.64880055699996,
+      "operations": [
+        {
+          "update_cpu_s": 0.03215291299957812,
+          "select_cpu_s": 15.492398678000086,
+          "record_failure_cpu_s": 1.0651012469998875,
+          "route_cpu_s": 0.2286698599999113
+        },
+        {
+          "update_cpu_s": 0.030247615999797972,
+          "select_cpu_s": 14.891733950999765,
+          "record_failure_cpu_s": 1.0962539119999235,
+          "route_cpu_s": 0.21410832199984497
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "house_id": "fe7bcc6a266b4aff2c1deebd53d79bcd",
+      "input_sha256": {
+        "decisions.jsonl": "89527e4e60a59b11451bf285ab589b9ee438bcd114f46ade8207ffa7d87f5ef9",
+        "observations.json": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "summary.json": "02b6b985f3250da436c5074b731bec1c72f0fe440d56f73a91edac8bb711ca3a"
+      },
+      "counts": {
+        "scan_events": 0,
+        "scan_with_new_observations": 0,
+        "new_free": 0,
+        "new_wall": 0,
+        "no_gain_goal_arrival": 0,
+        "frontier_target": 0,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": false,
+        "terminal": "waypoint_not_reached"
+      },
+      "total_process_cpu_s": 3.0410000135816517e-06,
+      "total_wall_s": 5.957999746897258e-06,
+      "operations": [
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        },
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "house_id": "ce22c4dd6cadf685f39dac4182bcc7c3",
+      "input_sha256": {
+        "decisions.jsonl": "efba2dc4265894ad60c18a9896b300398b941650bad487669fba148afb59edb5",
+        "observations.json": "9f1fcaee4bb9cf29f67df41a8be5b6941d265ad41e3a39c8ea4eb7b8dce50097",
+        "summary.json": "97e9f40db2173cb09e9f23128625315ecd577947c6f540037a782581ff98f5ba"
+      },
+      "counts": {
+        "scan_events": 465,
+        "scan_with_new_observations": 171,
+        "new_free": 1292,
+        "new_wall": 161,
+        "no_gain_goal_arrival": 98,
+        "frontier_target": 268,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 32.530878290999965,
+      "total_wall_s": 32.77391930700014,
+      "operations": [
+        {
+          "update_cpu_s": 0.01995749700031979,
+          "select_cpu_s": 15.35926363899992,
+          "record_failure_cpu_s": 0.8781057909999106,
+          "route_cpu_s": 0.17863991599992346
+        },
+        {
+          "update_cpu_s": 0.015567373000152429,
+          "select_cpu_s": 14.956029486000034,
+          "record_failure_cpu_s": 0.9140768690001551,
+          "route_cpu_s": 0.18098949899970762
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "house_id": "56018796d38f6561d692cb9fad004454",
+      "input_sha256": {
+        "decisions.jsonl": "316909aa55ad100047625a3b1418903142b033e98a4401411750d5ab9c2ded04",
+        "observations.json": "0f58914aa86ed4f8478c9d7da9f68b2f958abbb49e4547c073a259a07e2ef4d6",
+        "summary.json": "cc68ab92cd3e74934b7cad6eff6d8062094422682dcd687a9bbfa0d0bd03c3a3"
+      },
+      "counts": {
+        "scan_events": 409,
+        "scan_with_new_observations": 165,
+        "new_free": 735,
+        "new_wall": 155,
+        "no_gain_goal_arrival": 82,
+        "frontier_target": 246,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 16.168974306999985,
+      "total_wall_s": 16.28455163200033,
+      "operations": [
+        {
+          "update_cpu_s": 0.013646833000223069,
+          "select_cpu_s": 7.630937888000204,
+          "record_failure_cpu_s": 0.4813336999998228,
+          "route_cpu_s": 0.0735368819998996
+        },
+        {
+          "update_cpu_s": 0.009622965000374961,
+          "select_cpu_s": 7.369699924000031,
+          "record_failure_cpu_s": 0.4965608689998646,
+          "route_cpu_s": 0.0723427490003985
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "input_sha256": {
+        "decisions.jsonl": "0a7b3c554c9f142f670ce9b26177681b521005ad03bf260921610a03e84fcbd8",
+        "observations.json": "4540937c6a1b98308330a29f70e6dcd31c5da9faf6c88751352b9c3488f06cc7",
+        "summary.json": "502ed08f011cdfad946cef11a1a9aceeabf65de8821b13d56c0dbafba0879751"
+      },
+      "counts": {
+        "scan_events": 335,
+        "scan_with_new_observations": 105,
+        "new_free": 707,
+        "new_wall": 115,
+        "no_gain_goal_arrival": 72,
+        "frontier_target": 176,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 19.06902376499997,
+      "total_wall_s": 19.072836551000364,
+      "operations": [
+        {
+          "update_cpu_s": 0.01145242200004759,
+          "select_cpu_s": 9.073931672000157,
+          "record_failure_cpu_s": 0.6479464970000777,
+          "route_cpu_s": 0.06908153800040395
+        },
+        {
+          "update_cpu_s": 0.008510090999322983,
+          "select_cpu_s": 8.53641217900008,
+          "record_failure_cpu_s": 0.6393792090000261,
+          "route_cpu_s": 0.07097049900016827
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "house_id": "ee50aab79c752dc247f0206881650222",
+      "input_sha256": {
+        "decisions.jsonl": "73ffea57bdb02ff8ec17f92d081027f9fa8ca5e2b8e646ba1e8351702e8b2680",
+        "observations.json": "38c0417223ff38b47be35bbae41ea2a6aa097bf18f5442d8223da8614c0fa172",
+        "summary.json": "36a091e42b73af799a7800f9f91e439a7d6abd8823aa2dd3a356122de7830712"
+      },
+      "counts": {
+        "scan_events": 833,
+        "scan_with_new_observations": 212,
+        "new_free": 1918,
+        "new_wall": 265,
+        "no_gain_goal_arrival": 174,
+        "frontier_target": 385,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 44.708885580000015,
+      "total_wall_s": 44.89856968799995,
+      "operations": [
+        {
+          "update_cpu_s": 0.04208488599948623,
+          "select_cpu_s": 20.723486545000526,
+          "record_failure_cpu_s": 1.4028657039994528,
+          "route_cpu_s": 0.33171737100042265
+        },
+        {
+          "update_cpu_s": 0.03858016300154077,
+          "select_cpu_s": 20.383023429000332,
+          "record_failure_cpu_s": 1.3977372329999298,
+          "route_cpu_s": 0.31733095900023045
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "house_id": "88000492d16107bf5d8290d2476c77a9",
+      "input_sha256": {
+        "decisions.jsonl": "c8e12ee24b19b011965594f07d9477c99a89da04fbefcffaf646aa78b5ceed2f",
+        "observations.json": "77cf4fc6e43d509d2e8aba51ff3acbb05de76edfc500db9b2c7f46507f98c4fb",
+        "summary.json": "55af54cd7fbdbd01a6370d8b329df2050cfdcc7b14ecaffe90cf28cc9c67daa2"
+      },
+      "counts": {
+        "scan_events": 415,
+        "scan_with_new_observations": 112,
+        "new_free": 701,
+        "new_wall": 144,
+        "no_gain_goal_arrival": 91,
+        "frontier_target": 202,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 22.071328541000014,
+      "total_wall_s": 22.074735926999892,
+      "operations": [
+        {
+          "update_cpu_s": 0.00945820300091782,
+          "select_cpu_s": 10.870112836999851,
+          "record_failure_cpu_s": 0.6015136159999201,
+          "route_cpu_s": 0.06168341199952465
+        },
+        {
+          "update_cpu_s": 0.007819136999899001,
+          "select_cpu_s": 9.847861470000282,
+          "record_failure_cpu_s": 0.6036127389998001,
+          "route_cpu_s": 0.059484875000237025
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "house_id": "e8e96836851b30fd4ae1e6ae129ca9de",
+      "input_sha256": {
+        "decisions.jsonl": "d68cc34202f7ff33da1358749ef6c4f69af9c9ee438a8815b63b3d2bec2c76e6",
+        "observations.json": "fef7fd71886e8b7d2b3e9d3a53b7bb945457c394d7aef9c6b1797b01b3ffe1c1",
+        "summary.json": "a34796743a73286d3dc91ce06c883c8560e1d57df26479e55047c13983bbbc92"
+      },
+      "counts": {
+        "scan_events": 565,
+        "scan_with_new_observations": 165,
+        "new_free": 1216,
+        "new_wall": 220,
+        "no_gain_goal_arrival": 149,
+        "frontier_target": 313,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 32.393242498000006,
+      "total_wall_s": 32.62270563999937,
+      "operations": [
+        {
+          "update_cpu_s": 0.022654476999946382,
+          "select_cpu_s": 15.403401770999892,
+          "record_failure_cpu_s": 1.025425536999876,
+          "route_cpu_s": 0.14582171199964478
+        },
+        {
+          "update_cpu_s": 0.015512000000285298,
+          "select_cpu_s": 14.52604225100049,
+          "record_failure_cpu_s": 1.0141189070000678,
+          "route_cpu_s": 0.15205523600047854
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "house_id": "a0bfabc1b93391ace7fe24d550f12f2f",
+      "input_sha256": {
+        "decisions.jsonl": "c4555ed8f4238bbb9ede8f74d59e0e615fb8f153d12c35a80cd6a3b8f14a636c",
+        "observations.json": "290f8a213aeb588288b5122f1c46f95bf91254ccb51d456db185ac34db42a665",
+        "summary.json": "9f29c63061ea6868199487c3d097118931179ac7f15c90b904f92781f9770b6e"
+      },
+      "counts": {
+        "scan_events": 1090,
+        "scan_with_new_observations": 387,
+        "new_free": 2266,
+        "new_wall": 295,
+        "no_gain_goal_arrival": 232,
+        "frontier_target": 618,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "mission_budget_reached"
+      },
+      "total_process_cpu_s": 81.21118702199999,
+      "total_wall_s": 81.35095345599984,
+      "operations": [
+        {
+          "update_cpu_s": 0.0939036840009635,
+          "select_cpu_s": 38.80568371899949,
+          "record_failure_cpu_s": 2.1739101920000508,
+          "route_cpu_s": 0.6917181719996393
+        },
+        {
+          "update_cpu_s": 0.0617149319993473,
+          "select_cpu_s": 36.07145831100047,
+          "record_failure_cpu_s": 2.1902993309997782,
+          "route_cpu_s": 0.7130518570002664
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "house_id": "62289b2db447d38d6cdeb5f50b536e4c",
+      "input_sha256": {
+        "decisions.jsonl": "6d3bc33a64c5da2632daf56a41987fd845dfde796d4e356f7f000e5cb2be59ee",
+        "observations.json": "2ceae1f21539ca25adddd16826ae51171963b882a9642f756a43f8b47daa10d0",
+        "summary.json": "4f59d684e01070bfe91b2179995b22fe4e84383e84f0224a5203b84231deba62"
+      },
+      "counts": {
+        "scan_events": 839,
+        "scan_with_new_observations": 420,
+        "new_free": 1991,
+        "new_wall": 209,
+        "no_gain_goal_arrival": 114,
+        "frontier_target": 533,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 92.85129473,
+      "total_wall_s": 92.98266791900005,
+      "operations": [
+        {
+          "update_cpu_s": 0.11443879900065212,
+          "select_cpu_s": 43.9620749639991,
+          "record_failure_cpu_s": 1.521070535999911,
+          "route_cpu_s": 0.9048405030004574
+        },
+        {
+          "update_cpu_s": 0.0583253029997195,
+          "select_cpu_s": 42.90067959499919,
+          "record_failure_cpu_s": 1.5047129930001688,
+          "route_cpu_s": 0.8648244110003134
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "house_id": "549405741bb3b137b8087300531bc3a0",
+      "input_sha256": {
+        "decisions.jsonl": "d1c2bd9c3581ec5fbffb8c79f85f4b803ddde9182beb82662551d31d503f3ad4",
+        "observations.json": "0afb43ca4b7e1674b76fd93dd9de98caa2bcb9d9604ceb44f7d3edb3327ad04d",
+        "summary.json": "8310fe46dda1294567dceb2ce40a6dda4b6c267de5968a67f7831014979533fe"
+      },
+      "counts": {
+        "scan_events": 797,
+        "scan_with_new_observations": 440,
+        "new_free": 2052,
+        "new_wall": 195,
+        "no_gain_goal_arrival": 114,
+        "frontier_target": 553,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 100.594533076,
+      "total_wall_s": 101.49759625700062,
+      "operations": [
+        {
+          "update_cpu_s": 0.1293602860009173,
+          "select_cpu_s": 47.727417131000266,
+          "record_failure_cpu_s": 1.5763431700000865,
+          "route_cpu_s": 0.9076002489994721
+        },
+        {
+          "update_cpu_s": 0.07770415700105104,
+          "select_cpu_s": 46.743205105999834,
+          "record_failure_cpu_s": 1.5720484180000653,
+          "route_cpu_s": 0.9214591610000298
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "house_id": "cf463be1ac40504870932aa571c838de",
+      "input_sha256": {
+        "decisions.jsonl": "94a86865caa6be2bf19a65aa279e7e62f8a59502d2df5c6ac23c129af96fa4f9",
+        "observations.json": "55a2be3ab5583816b505a48bfbd2792de5b26ffef56e009f71073aea965c6821",
+        "summary.json": "f89d80e2062f02cf97b9e5a0c56b8a8d246d3668d0bb0fc4b1e6692c51606ff9"
+      },
+      "counts": {
+        "scan_events": 1090,
+        "scan_with_new_observations": 857,
+        "new_free": 3704,
+        "new_wall": 350,
+        "no_gain_goal_arrival": 69,
+        "frontier_target": 926,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": true,
+        "terminal": "mission_budget_reached"
+      },
+      "total_process_cpu_s": 130.119315964,
+      "total_wall_s": 131.21173156199984,
+      "operations": [
+        {
+          "update_cpu_s": 0.17562912299922573,
+          "select_cpu_s": 60.39667335599921,
+          "record_failure_cpu_s": 0.9394002840001576,
+          "route_cpu_s": 3.342897200000607
+        },
+        {
+          "update_cpu_s": 0.12876342099986005,
+          "select_cpu_s": 60.78775126499829,
+          "record_failure_cpu_s": 0.9698204889997442,
+          "route_cpu_s": 2.309994820000213
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "house_id": "a2472808cb6509c2320ffced0b8e86c2",
+      "input_sha256": {
+        "decisions.jsonl": "ca7bf89955a5c0c7d56df0247530141fa79da7e2a2f3df64ecb0001480a82d73",
+        "observations.json": "d10e3e8a95ced317e9f236f076d794f634a6f394e6110304409721fced2e3006",
+        "summary.json": "b8324ff8f897fee2277e3fa8b4b80580d5113c013fc7f71e1e027318ea06b19d"
+      },
+      "counts": {
+        "scan_events": 1071,
+        "scan_with_new_observations": 528,
+        "new_free": 2244,
+        "new_wall": 215,
+        "no_gain_goal_arrival": 243,
+        "frontier_target": 770,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 125.94738464900001,
+      "total_wall_s": 126.36658185200031,
+      "operations": [
+        {
+          "update_cpu_s": 0.16098568500086685,
+          "select_cpu_s": 60.58492681899952,
+          "record_failure_cpu_s": 3.5181913940003824,
+          "route_cpu_s": 1.324005536000584
+        },
+        {
+          "update_cpu_s": 0.10700732999987395,
+          "select_cpu_s": 53.802174250000064,
+          "record_failure_cpu_s": 3.639404067000328,
+          "route_cpu_s": 1.4200961769994933
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "house_id": "536db71f56a6dd15d446a235a86f525f",
+      "input_sha256": {
+        "decisions.jsonl": "34b77ddb46763f90cb7a8356e310a70f5a9881a359d67fe2046802537f29e402",
+        "observations.json": "af1a446bd68146b49312fdd3c383d95faffa743f84517b69bd3987f886460072",
+        "summary.json": "868967dea7aa88e38cf592f032cb00787c1aa547b015fdf08521cb1ccc129250"
+      },
+      "counts": {
+        "scan_events": 703,
+        "scan_with_new_observations": 234,
+        "new_free": 1684,
+        "new_wall": 198,
+        "no_gain_goal_arrival": 138,
+        "frontier_target": 371,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 66.60556454300001,
+      "total_wall_s": 66.83094844900006,
+      "operations": [
+        {
+          "update_cpu_s": 0.07882368800136419,
+          "select_cpu_s": 30.699709008999662,
+          "record_failure_cpu_s": 1.8022054929998603,
+          "route_cpu_s": 0.5199417199996219
+        },
+        {
+          "update_cpu_s": 0.05046647899905565,
+          "select_cpu_s": 30.402076473000363,
+          "record_failure_cpu_s": 1.8102618690001009,
+          "route_cpu_s": 0.5303799190002678
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "house_id": "3b33d5b6677a12f23e99ffbaac744a91",
+      "input_sha256": {
+        "decisions.jsonl": "497fe3ebb9a27b47fcf1989a233a53a178eb5d8c495c0a62090bbc7feb6eb715",
+        "observations.json": "296c7f3f026c2b1d99007cad2627dbd2c9650b9820263c96fdf7c1d3ff394813",
+        "summary.json": "588e18d0a4844524ac3403b0b2f690349f9d5d8024ec622a5bb32e1f08bddad9"
+      },
+      "counts": {
+        "scan_events": 415,
+        "scan_with_new_observations": 98,
+        "new_free": 978,
+        "new_wall": 172,
+        "no_gain_goal_arrival": 114,
+        "frontier_target": 211,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 31.19910783900002,
+      "total_wall_s": 31.454222389999813,
+      "operations": [
+        {
+          "update_cpu_s": 0.05509729599947377,
+          "select_cpu_s": 14.289794316999746,
+          "record_failure_cpu_s": 1.2980204910000452,
+          "route_cpu_s": 0.17648323700012725
+        },
+        {
+          "update_cpu_s": 0.049768582999263344,
+          "select_cpu_s": 13.334427783000422,
+          "record_failure_cpu_s": 1.3143729109998503,
+          "route_cpu_s": 0.1545638699999472
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "house_id": "ba6335e732bc98f260b8548848d6e5de",
+      "input_sha256": {
+        "decisions.jsonl": "47c30995d387f81c725e8b8afc19d587aead6c4a8cab9becf1762b07acd14a4e",
+        "observations.json": "949d6a8f75c45284cbeaece06becdeccd0b1f1ca958a8cad24f4e7392fc87a3d",
+        "summary.json": "0e5483669ec16d7b3f798fb3bfb905c5f078eaf0420544f7c3756505a334c3bf"
+      },
+      "counts": {
+        "scan_events": 379,
+        "scan_with_new_observations": 122,
+        "new_free": 709,
+        "new_wall": 142,
+        "no_gain_goal_arrival": 99,
+        "frontier_target": 220,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 33.13092841300005,
+      "total_wall_s": 33.22026984900003,
+      "operations": [
+        {
+          "update_cpu_s": 0.032306616998994286,
+          "select_cpu_s": 16.217457771000113,
+          "record_failure_cpu_s": 1.09952361600034,
+          "route_cpu_s": 0.1504080059999069
+        },
+        {
+          "update_cpu_s": 0.023313185000574776,
+          "select_cpu_s": 14.25756490299949,
+          "record_failure_cpu_s": 1.1262407869998583,
+          "route_cpu_s": 0.1212483309997765
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "house_id": "dc1724dab3694aa1c05a67c5d97f0491",
+      "input_sha256": {
+        "decisions.jsonl": "af54476781ebdbab9c050912259ed9d2b18c9708dd74c21ab0d934d5334235d5",
+        "observations.json": "1ac999286850cb4ed48f1ba853fa78871457cac712a3a6d040db1aa829563353",
+        "summary.json": "e1418dff63ac5653712356534e58dc5cabd0818880aa4ab974ade0cdd1cd89be"
+      },
+      "counts": {
+        "scan_events": 963,
+        "scan_with_new_observations": 601,
+        "new_free": 2291,
+        "new_wall": 222,
+        "no_gain_goal_arrival": 104,
+        "frontier_target": 704,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 118.06324192899996,
+      "total_wall_s": 118.39372797299984,
+      "operations": [
+        {
+          "update_cpu_s": 0.1603256469990697,
+          "select_cpu_s": 56.49940894499895,
+          "record_failure_cpu_s": 1.4270619060004037,
+          "route_cpu_s": 1.2818785460000868
+        },
+        {
+          "update_cpu_s": 0.07365457999907221,
+          "select_cpu_s": 55.38559847000022,
+          "record_failure_cpu_s": 1.4133172909999416,
+          "route_cpu_s": 1.2232507850000047
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "house_id": "1a5e3db01e4584b1fdaf91c6e59d6097",
+      "input_sha256": {
+        "decisions.jsonl": "7988a6a0cf4b44ac0e0263374abec9420cc272f43b6c80e3a45f9264789fae0c",
+        "observations.json": "cd3a2e71858ee8addda626b66eea3fff47e27e8e05204c2e44d450ca01c5cbdd",
+        "summary.json": "a660d7c08ac81462d24aa9a93b0f13c7dda2b4707e6dfa8033c41a54470b84a1"
+      },
+      "counts": {
+        "scan_events": 939,
+        "scan_with_new_observations": 492,
+        "new_free": 2194,
+        "new_wall": 220,
+        "no_gain_goal_arrival": 131,
+        "frontier_target": 622,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 116.07103242999995,
+      "total_wall_s": 116.21738588900007,
+      "operations": [
+        {
+          "update_cpu_s": 0.13029512199949522,
+          "select_cpu_s": 54.92298055700036,
+          "record_failure_cpu_s": 1.777534493999326,
+          "route_cpu_s": 1.088260550999621
+        },
+        {
+          "update_cpu_s": 0.06853937100169105,
+          "select_cpu_s": 54.22528312900101,
+          "record_failure_cpu_s": 1.7061585410009457,
+          "route_cpu_s": 1.0985824950004144
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "input_sha256": {
+        "decisions.jsonl": "b1577316483ea0cf67e667532ab88e2a7c07a967d7d966502c6eae33efd5ae5c",
+        "observations.json": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "summary.json": "0e5f483c920484b605280950cf1048434faefbdb81ebe1c08e6eb041cdf9c647"
+      },
+      "counts": {
+        "scan_events": 0,
+        "scan_with_new_observations": 0,
+        "new_free": 0,
+        "new_wall": 0,
+        "no_gain_goal_arrival": 0,
+        "frontier_target": 0,
+        "no_frontier_target": 0,
+        "fixed_return_goal": 0,
+        "exploration_started": false,
+        "terminal": "waypoint_not_reached"
+      },
+      "total_process_cpu_s": 7.917000004908914e-06,
+      "total_wall_s": 1.316700036113616e-05,
+      "operations": [
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        },
+        {
+          "update_cpu_s": 0.0,
+          "select_cpu_s": 0.0,
+          "record_failure_cpu_s": 0.0,
+          "route_cpu_s": 0.0
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "house_id": "bbbff00394a3bef24b456434a7f0ba8d",
+      "input_sha256": {
+        "decisions.jsonl": "1820f038784bb30e49550f10b6244943be8857902a06e2847208e9867fb227ff",
+        "observations.json": "b92aeb66cdd763bef57f77baf01e3a74bf90735d87e5167c09c9c19b395ec76e",
+        "summary.json": "30b830f9c4ecfe1a4aae61c468c7b45b1e129ae887a424f93e89291530d0935e"
+      },
+      "counts": {
+        "scan_events": 911,
+        "scan_with_new_observations": 433,
+        "new_free": 2257,
+        "new_wall": 287,
+        "no_gain_goal_arrival": 181,
+        "frontier_target": 613,
+        "no_frontier_target": 1,
+        "fixed_return_goal": 1,
+        "exploration_started": true,
+        "terminal": "landed_motors_stopped"
+      },
+      "total_process_cpu_s": 115.51797632000006,
+      "total_wall_s": 115.61263476399927,
+      "operations": [
+        {
+          "update_cpu_s": 0.12930028300178265,
+          "select_cpu_s": 58.704301368000245,
+          "record_failure_cpu_s": 2.344569944999705,
+          "route_cpu_s": 0.8239518739994196
+        },
+        {
+          "update_cpu_s": 0.06519049700000323,
+          "select_cpu_s": 49.67083780699949,
+          "record_failure_cpu_s": 2.3763726220000194,
+          "route_cpu_s": 0.879640314999051
+        }
+      ]
+    }
+  ]
+}

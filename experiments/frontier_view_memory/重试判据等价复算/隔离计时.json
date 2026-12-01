@@ -1,0 +1,252 @@
+{
+  "isolated_single_process": true,
+  "ranks": [
+    13,
+    25
+  ],
+  "selected_prefix_per_case": 128,
+  "schedule": [
+    [
+      "frozen",
+      "membership"
+    ],
+    [
+      "membership",
+      "frozen"
+    ],
+    [
+      "frozen",
+      "membership"
+    ]
+  ],
+  "clock_includes_function_call_overhead": true,
+  "decode_cpu_excluded_from_replay_total": true,
+  "raw": {
+    "frozen": [
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.615554273000001,
+        "total_wall_s": 4.61580612600028,
+        "update_cpu_s": 0.015457056999996777,
+        "select_cpu_s": 3.9820406899999945,
+        "record_failure_cpu_s": 0.5261319999999965,
+        "route_cpu_s": 0.08076757999999673
+      },
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.489879272999996,
+        "total_wall_s": 4.4902292529995975,
+        "update_cpu_s": 0.014373792999981205,
+        "select_cpu_s": 3.8772219030000326,
+        "record_failure_cpu_s": 0.512797577000013,
+        "route_cpu_s": 0.07526183199999181
+      },
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.261621983000001,
+        "total_wall_s": 4.261872127000061,
+        "update_cpu_s": 0.013103416999971529,
+        "select_cpu_s": 3.679716240999962,
+        "record_failure_cpu_s": 0.49117787199996954,
+        "route_cpu_s": 0.06817836800004073
+      }
+    ],
+    "membership": [
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.172261901000001,
+        "total_wall_s": 4.172488252000221,
+        "update_cpu_s": 0.015160748999987206,
+        "select_cpu_s": 3.5134499110000013,
+        "record_failure_cpu_s": 0.5288974570000002,
+        "route_cpu_s": 0.07910869599999959
+      },
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.008148402,
+        "total_wall_s": 4.008328251999956,
+        "update_cpu_s": 0.01405087700000962,
+        "select_cpu_s": 3.4126536560000087,
+        "record_failure_cpu_s": 0.49644366500000103,
+        "route_cpu_s": 0.07433265499998853
+      },
+      {
+        "counts": [
+          {
+            "scan_events": 140,
+            "scan_with_new_observations": 87,
+            "new_free": 686,
+            "new_wall": 104,
+            "no_gain_goal_arrival": 41,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          },
+          {
+            "scan_events": 139,
+            "scan_with_new_observations": 95,
+            "new_free": 1034,
+            "new_wall": 106,
+            "no_gain_goal_arrival": 33,
+            "frontier_target": 128,
+            "no_frontier_target": 0,
+            "fixed_return_goal": 0,
+            "exploration_started": true,
+            "terminal": "landed_motors_stopped"
+          }
+        ],
+        "total_process_cpu_s": 4.0087031090000025,
+        "total_wall_s": 4.008958877000623,
+        "update_cpu_s": 0.013356634000000867,
+        "select_cpu_s": 3.407919242000016,
+        "record_failure_cpu_s": 0.5053065380000064,
+        "route_cpu_s": 0.07313979300003126
+      }
+    ]
+  },
+  "medians": {
+    "frozen": {
+      "total_process_cpu_s": 4.489879272999996,
+      "total_wall_s": 4.4902292529995975,
+      "update_cpu_s": 0.014373792999981205,
+      "select_cpu_s": 3.8772219030000326,
+      "record_failure_cpu_s": 0.512797577000013,
+      "route_cpu_s": 0.07526183199999181
+    },
+    "membership": {
+      "total_process_cpu_s": 4.0087031090000025,
+      "total_wall_s": 4.008958877000623,
+      "update_cpu_s": 0.01405087700000962,
+      "select_cpu_s": 3.4126536560000087,
+      "record_failure_cpu_s": 0.5053065380000064,
+      "route_cpu_s": 0.07433265499998853
+    }
+  }
+}

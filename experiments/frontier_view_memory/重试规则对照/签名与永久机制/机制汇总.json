@@ -1,0 +1,550 @@
+{
+  "registered_houses": 24,
+  "paired_originals_evaluable": 24,
+  "whole_pose_identical": 10,
+  "whole_first_observation_identical": 11,
+  "identical_pose_and_first_observation": 10,
+  "first_decision_diverged": 14,
+  "all_divergences_have_common_physics_and_observations": true,
+  "signature_actual_revisits_gained": 4,
+  "signature_actual_revisits_zero": 33,
+  "signature_revisit_actual_new_free": 0,
+  "signature_revisit_actual_new_wall": 4,
+  "registered_primary": {
+    "control_success": 20,
+    "signature_success": 19,
+    "gain": 0,
+    "loss": 1,
+    "both": 19,
+    "neither": 4,
+    "paired_risk_difference": -0.041666666666666664,
+    "exact_two_sided_sign_p": 1.0
+  },
+  "witness_selection": "first frozen rank whose first differing target is reached and yields new measurements; if absent, first frozen differing rank",
+  "illustrative_pair": {
+    "rank": 27,
+    "house_id": "92d9a8ce472dfc8a2a514206bc07877d",
+    "paired_available": true,
+    "whole_pose_sequence_exact": false,
+    "whole_first_observation_sequence_exact": false,
+    "pose_rows": {
+      "permanent": 216001,
+      "view_signature": 216001
+    },
+    "first_pose_difference_step": 685,
+    "first_observation_difference_step": 882,
+    "first_differing_frontier_decision": {
+      "step": 684,
+      "sim_s": 5.7,
+      "prior_equal_pose_rows_including_step": 685,
+      "prior_equal_first_observation_steps": 2,
+      "prior_equal_first_observation_cells": 395,
+      "permanent": {
+        "line": 12,
+        "event": {
+          "event": "target",
+          "t_s": 5.7,
+          "step": 684,
+          "cell": [
+            7,
+            7
+          ],
+          "path_3d_m": 1.6936362751310023,
+          "path_xy_m": 0.6951894841602332,
+          "goal": [
+            6,
+            6
+          ],
+          "route": [
+            [
+              7,
+              7
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        }
+      },
+      "view_signature": {
+        "line": 12,
+        "event": {
+          "event": "target",
+          "t_s": 5.7,
+          "step": 684,
+          "cell": [
+            7,
+            7
+          ],
+          "path_3d_m": 1.6936362751310023,
+          "path_xy_m": 0.6951894841602332,
+          "goal": [
+            7,
+            8
+          ],
+          "route": [
+            [
+              7,
+              7
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        }
+      },
+      "previous_no_gain_scan": {
+        "line": 6,
+        "event": {
+          "event": "scan",
+          "t_s": 4.05,
+          "step": 486,
+          "cell": [
+            7,
+            8
+          ],
+          "path_3d_m": 1.3889872461999657,
+          "path_xy_m": 0.39055548887245056,
+          "new_free": 0,
+          "new_wall": 0,
+          "at_actual_xy": [
+            1.7313643199145945,
+            1.9999750291547556
+          ]
+        }
+      },
+      "actual_retry_followup": {
+        "goal": [
+          7,
+          8
+        ],
+        "target_line": 12,
+        "requested_s": 5.7,
+        "reached_scan_line": 15,
+        "reached_s": 7.35,
+        "actual_xy": [
+          1.743171949747983,
+          2.0196169490038494
+        ],
+        "new_free": 0,
+        "new_wall": 1,
+        "first_observed": [
+          [
+            "wall",
+            4,
+            26
+          ]
+        ],
+        "previous_no_gain_scan_line": 6
+      }
+    },
+    "signature_actual_revisits": [
+      {
+        "goal": [
+          7,
+          8
+        ],
+        "target_line": 12,
+        "requested_s": 5.7,
+        "reached_scan_line": 15,
+        "reached_s": 7.35,
+        "actual_xy": [
+          1.743171949747983,
+          2.0196169490038494
+        ],
+        "new_free": 0,
+        "new_wall": 1,
+        "first_observed": [
+          [
+            "wall",
+            4,
+            26
+          ]
+        ],
+        "previous_no_gain_scan_line": 6
+      }
+    ],
+    "signature_revisits_gained": 1,
+    "signature_revisits_zero": 0,
+    "primary_outcome": {
+      "permanent": false,
+      "view_signature": false
+    }
+  },
+  "cases": [
+    {
+      "rank": 25,
+      "house_id": "46e56b0b899a2f66b67f774311a6ff2a",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 61075,
+      "first_observation_difference_step": 66618,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 2,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 26,
+      "house_id": "7d0a9fca10d553dcded6e6b3ecf90c17",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 131237,
+      "first_observation_difference_step": 131434,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 27,
+      "house_id": "92d9a8ce472dfc8a2a514206bc07877d",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 685,
+      "first_observation_difference_step": 882,
+      "signature_revisits_gained": 1,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": false,
+        "view_signature": false
+      }
+    },
+    {
+      "rank": 28,
+      "house_id": "5d1b792fbb83be8f7b20ec1b1f5e7ceb",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 52957,
+      "first_observation_difference_step": 55926,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 1,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 29,
+      "house_id": "e4e1f27aca8f2c09f451bec4315a607a",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 12565,
+      "first_observation_difference_step": 12762,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 30,
+      "house_id": "fe7bcc6a266b4aff2c1deebd53d79bcd",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": false,
+        "view_signature": false
+      }
+    },
+    {
+      "rank": 31,
+      "house_id": "ce22c4dd6cadf685f39dac4182bcc7c3",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 685,
+      "first_observation_difference_step": 882,
+      "signature_revisits_gained": 1,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 32,
+      "house_id": "56018796d38f6561d692cb9fad004454",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 1768,
+      "first_observation_difference_step": 1965,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 33,
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 34,
+      "house_id": "ee50aab79c752dc247f0206881650222",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 35,
+      "house_id": "88000492d16107bf5d8290d2476c77a9",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 36,
+      "house_id": "e8e96836851b30fd4ae1e6ae129ca9de",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 9283,
+      "first_observation_difference_step": 9480,
+      "signature_revisits_gained": 1,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 37,
+      "house_id": "a0bfabc1b93391ace7fe24d550f12f2f",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 10981,
+      "first_observation_difference_step": 11178,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": false
+      }
+    },
+    {
+      "rank": 38,
+      "house_id": "62289b2db447d38d6cdeb5f50b536e4c",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 39,
+      "house_id": "549405741bb3b137b8087300531bc3a0",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 40,
+      "house_id": "cf463be1ac40504870932aa571c838de",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": false,
+        "view_signature": false
+      }
+    },
+    {
+      "rank": 41,
+      "house_id": "a2472808cb6509c2320ffced0b8e86c2",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 4645,
+      "first_observation_difference_step": 4842,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 6,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 42,
+      "house_id": "536db71f56a6dd15d446a235a86f525f",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 43,
+      "house_id": "3b33d5b6677a12f23e99ffbaac744a91",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 16723,
+      "first_observation_difference_step": 16920,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 2,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 44,
+      "house_id": "ba6335e732bc98f260b8548848d6e5de",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 16723,
+      "first_observation_difference_step": 16920,
+      "signature_revisits_gained": 1,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 45,
+      "house_id": "dc1724dab3694aa1c05a67c5d97f0491",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 46,
+      "house_id": "1a5e3db01e4584b1fdaf91c6e59d6097",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": 126166,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 1,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    },
+    {
+      "rank": 47,
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "paired_available": true,
+      "whole_pose_sequence_exact": true,
+      "whole_first_observation_sequence_exact": true,
+      "first_pose_difference_step": null,
+      "first_observation_difference_step": null,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 0,
+      "primary_outcome": {
+        "permanent": false,
+        "view_signature": false
+      }
+    },
+    {
+      "rank": 48,
+      "house_id": "bbbff00394a3bef24b456434a7f0ba8d",
+      "paired_available": true,
+      "whole_pose_sequence_exact": false,
+      "whole_first_observation_sequence_exact": false,
+      "first_pose_difference_step": 91100,
+      "first_observation_difference_step": 91495,
+      "signature_revisits_gained": 0,
+      "signature_revisits_zero": 3,
+      "primary_outcome": {
+        "permanent": true,
+        "view_signature": true
+      }
+    }
+  ]
+}

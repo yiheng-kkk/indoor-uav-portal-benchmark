@@ -1,0 +1,143 @@
+{
+  "rank": 27,
+  "house_id": "92d9a8ce472dfc8a2a514206bc07877d",
+  "original_raw_inputs": {
+    "permanent": {
+      "decisions.jsonl": "16469d98ff2c649fcf090a63ba6e3ed9302ec70c3599c680a9c975d70da77c4a",
+      "observations.json": "e8be1ea45805f4c6ce17729b0fe1f443d9bc7a2620a15d7c3468bb355df49f0e"
+    },
+    "view_signature": {
+      "decisions.jsonl": "4f602bf024ad78edfc658ee38379c946ca5625b7245d9b002b8189fe3fafacc3",
+      "observations.json": "ad9a638396dc18db9eb5a07e5b52c97960ff369119e456eee44c69315fcade2d"
+    }
+  },
+  "first_no_gain": {
+    "line": 6,
+    "t_s": 4.05,
+    "actual_xy": [
+      1.7313643199145945,
+      1.9999750291547556
+    ],
+    "recorded_signature": [
+      [
+        4,
+        24
+      ],
+      [
+        4,
+        26
+      ]
+    ],
+    "latest_signature": [
+      [
+        4,
+        26
+      ]
+    ]
+  },
+  "changes_after_no_gain": [
+    {
+      "observed_at_line": 10,
+      "observed_at_s": 5.7,
+      "first_new_free_cells": [],
+      "first_new_wall_cells": [
+        [
+          4,
+          24
+        ]
+      ],
+      "signature_after_this_scan": [
+        [
+          4,
+          26
+        ]
+      ]
+    }
+  ],
+  "target_grid_cell": [
+    7,
+    8
+  ],
+  "first_split_s": 5.7,
+  "first_split_logs": {
+    "permanent": [
+      12,
+      {
+        "event": "target",
+        "t_s": 5.7,
+        "step": 684,
+        "cell": [
+          7,
+          7
+        ],
+        "path_3d_m": 1.6936362751310023,
+        "path_xy_m": 0.6951894841602332,
+        "goal": [
+          6,
+          6
+        ],
+        "route": [
+          [
+            7,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "phase": "frontier",
+        "reason": "frontier",
+        "goal_trace_distance_m": null,
+        "eligible_uniform_or_farthest": null
+      }
+    ],
+    "view_signature": [
+      12,
+      {
+        "event": "target",
+        "t_s": 5.7,
+        "step": 684,
+        "cell": [
+          7,
+          7
+        ],
+        "path_3d_m": 1.6936362751310023,
+        "path_xy_m": 0.6951894841602332,
+        "goal": [
+          7,
+          8
+        ],
+        "route": [
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "phase": "frontier",
+        "reason": "frontier",
+        "goal_trace_distance_m": null,
+        "eligible_uniform_or_farthest": null
+      }
+    ]
+  },
+  "replayed_goal_outputs": {
+    "permanent": [
+      6,
+      6
+    ],
+    "view_signature": [
+      7,
+      8
+    ]
+  },
+  "no_new_flight": true
+}

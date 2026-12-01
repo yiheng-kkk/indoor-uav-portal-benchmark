@@ -1,0 +1,2391 @@
+{
+  "rank": 33,
+  "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+  "variants": {
+    "global_reset": {
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "arm": "frontier_return",
+      "terminal": "landed_motors_stopped",
+      "full_mission": true,
+      "exploration_begin_s": 2.4,
+      "explore_end_s": 731.7,
+      "controls_end_s": 744.9916666666667,
+      "path_3d_m": 135.77893510618665,
+      "explore_path_m": 132.3364864949975,
+      "additional_path_m": 0.0,
+      "frontier_end_s": 731.7,
+      "frontier_pose_prefix_sha256": "d8233da92f3676b74e0fdae3ee019be8c856c539c9bf742b2398a286de4b1d3d",
+      "frontier_scan_prefix_sha256": "08d5ce3653ff4e63b1067329c7504b6fac80bf9f7e023459acc31cfa92d856a9",
+      "dwell_s": 3.0,
+      "dwell_completed_s": 741.3,
+      "first_landing_floor_contact_s": 743.6416666666667,
+      "grounded_stopped_final_s": 744.9916666666667,
+      "final_h_error_m": 0.0011874064591076026,
+      "final_grounded_off": true,
+      "final_max_rotor_newtons": 7.369706671702046e-08,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": 0,
+      "full_without_60s_stall": true,
+      "exploration_progress": {
+        "max_s": 35.400000000000006,
+        "over_30_s": [
+          [
+            164.1,
+            199.5
+          ],
+          [
+            641.7,
+            677.0
+          ]
+        ],
+        "over_60_s": []
+      },
+      "home_progress": {
+        "max_s": 3.9249999999999545,
+        "over_30_s": [],
+        "over_60_s": []
+      },
+      "sources": {
+        "summary": "6bd5b3d7399a5a08a963939125d5e53c884e8aa4b8016bad8df794f77595aa35",
+        "decisions": "d7fc77cbd5af0a9518cfb22eeab518eab7b51c29b047e10a42055cdd94fc1fc9",
+        "poses": "da7f784dfaf44924703da27c0205e434096e18291ad0062a1547363d395a3d1f",
+        "scans": "49f4d8a56599e90346f48b653971975a8b266a4bc554efc8ae5d86f5c54246d8",
+        "contacts": "6824d516067168f8d69b607f2589412de07d61642514010ca41e6e96e36f8a3a"
+      },
+      "starting_rooms": [
+        1
+      ],
+      "rooms_seen": 5,
+      "rooms_entered_from_outside": 5,
+      "other_rooms_entered": 4,
+      "first_entries": [
+        {
+          "region": 1,
+          "first_occupancy_s": 2.4,
+          "first_outside_to_inside_s": 240.61666666666667
+        },
+        {
+          "region": 2,
+          "first_occupancy_s": 206.29999999999998,
+          "first_outside_to_inside_s": 206.29999999999998
+        },
+        {
+          "region": 3,
+          "first_occupancy_s": 354.5416666666667,
+          "first_outside_to_inside_s": 354.5416666666667
+        },
+        {
+          "region": 4,
+          "first_occupancy_s": 372.9916666666667,
+          "first_outside_to_inside_s": 372.9916666666667
+        },
+        {
+          "region": 5,
+          "first_occupancy_s": 557.9583333333334,
+          "first_outside_to_inside_s": 557.9583333333334
+        }
+      ],
+      "reentered_start": true,
+      "free_observed": 581,
+      "free_denominator": 581,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 744.9916666666667,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "global_reset",
+        "rank": 33,
+        "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+        "flight_process_cpu_s": 32.91619531499998,
+        "concurrent_wall_s": 33.3269014739999,
+        "operations": {
+          "map_update": {
+            "calls": 447,
+            "process_cpu_s": 0.07718182700045872
+          },
+          "routes": {
+            "calls": 247,
+            "process_cpu_s": 0.19734790899912014
+          },
+          "frontier": {
+            "calls": 246,
+            "process_cpu_s": 16.978336130999992
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 245,
+        "previous_target_preempted": 2,
+        "actual_frontier_arrivals": 243,
+        "retry_gained": 1,
+        "retry_zero_novelty": 68,
+        "all_zero_novelty": 145,
+        "distinct_failed_sites": 77,
+        "actual_revisits": [
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 7.35,
+            "reached_s": 9.0,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 10.65,
+            "reached_s": 12.3,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 13.95,
+            "reached_s": 15.6,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              10
+            ],
+            "requested_s": 30.45,
+            "reached_s": 32.1,
+            "first_free": 0,
+            "first_wall": 1
+          },
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 61.8,
+            "reached_s": 63.449999999999996,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 114.6,
+            "reached_s": 117.89999999999999,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              6
+            ],
+            "requested_s": 117.89999999999999,
+            "reached_s": 121.2,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              10,
+              10
+            ],
+            "requested_s": 167.4,
+            "reached_s": 170.7,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              8
+            ],
+            "requested_s": 174.0,
+            "reached_s": 177.3,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 177.3,
+            "reached_s": 180.6,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              6
+            ],
+            "requested_s": 180.6,
+            "reached_s": 183.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              7
+            ],
+            "requested_s": 215.25,
+            "reached_s": 218.54999999999998,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              15
+            ],
+            "requested_s": 248.25,
+            "reached_s": 249.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 249.9,
+            "reached_s": 251.54999999999998,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 251.54999999999998,
+            "reached_s": 253.2,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              14
+            ],
+            "requested_s": 253.2,
+            "reached_s": 254.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              13
+            ],
+            "requested_s": 254.85,
+            "reached_s": 258.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              15
+            ],
+            "requested_s": 261.45,
+            "reached_s": 263.1,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 263.1,
+            "reached_s": 264.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 264.75,
+            "reached_s": 266.4,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              14
+            ],
+            "requested_s": 266.4,
+            "reached_s": 268.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              13
+            ],
+            "requested_s": 268.05,
+            "reached_s": 271.35,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              12
+            ],
+            "requested_s": 271.35,
+            "reached_s": 274.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              16
+            ],
+            "requested_s": 284.55,
+            "reached_s": 286.2,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              25
+            ],
+            "requested_s": 310.95,
+            "reached_s": 314.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 314.25,
+            "reached_s": 317.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              27
+            ],
+            "requested_s": 317.55,
+            "reached_s": 320.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              26,
+              24
+            ],
+            "requested_s": 418.2,
+            "reached_s": 421.5,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              25,
+              24
+            ],
+            "requested_s": 421.5,
+            "reached_s": 423.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              25,
+              25
+            ],
+            "requested_s": 423.15,
+            "reached_s": 424.8,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              26,
+              25
+            ],
+            "requested_s": 424.8,
+            "reached_s": 426.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              27,
+              26
+            ],
+            "requested_s": 426.45,
+            "reached_s": 429.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              28,
+              27
+            ],
+            "requested_s": 429.75,
+            "reached_s": 433.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              29,
+              28
+            ],
+            "requested_s": 433.05,
+            "reached_s": 436.34999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              30,
+              29
+            ],
+            "requested_s": 436.34999999999997,
+            "reached_s": 439.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              31,
+              30
+            ],
+            "requested_s": 439.65,
+            "reached_s": 442.95,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              30
+            ],
+            "requested_s": 442.95,
+            "reached_s": 461.09999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              29
+            ],
+            "requested_s": 461.09999999999997,
+            "reached_s": 464.4,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              28
+            ],
+            "requested_s": 464.4,
+            "reached_s": 467.7,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              23,
+              27
+            ],
+            "requested_s": 467.7,
+            "reached_s": 471.0,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              24,
+              26
+            ],
+            "requested_s": 471.0,
+            "reached_s": 474.3,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              17
+            ],
+            "requested_s": 500.7,
+            "reached_s": 502.34999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              16
+            ],
+            "requested_s": 502.34999999999997,
+            "reached_s": 504.0,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              15
+            ],
+            "requested_s": 505.65,
+            "reached_s": 510.59999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 510.59999999999997,
+            "reached_s": 512.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 512.25,
+            "reached_s": 513.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              14
+            ],
+            "requested_s": 513.9,
+            "reached_s": 515.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              13
+            ],
+            "requested_s": 515.55,
+            "reached_s": 518.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              12
+            ],
+            "requested_s": 518.85,
+            "reached_s": 522.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              8
+            ],
+            "requested_s": 532.05,
+            "reached_s": 535.35,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              7
+            ],
+            "requested_s": 535.35,
+            "reached_s": 538.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              12,
+              21
+            ],
+            "requested_s": 616.2,
+            "reached_s": 644.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              11,
+              22
+            ],
+            "requested_s": 644.25,
+            "reached_s": 647.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              10,
+              23
+            ],
+            "requested_s": 647.55,
+            "reached_s": 650.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              9,
+              24
+            ],
+            "requested_s": 650.85,
+            "reached_s": 654.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              25
+            ],
+            "requested_s": 654.15,
+            "reached_s": 657.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 657.45,
+            "reached_s": 660.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              27
+            ],
+            "requested_s": 660.75,
+            "reached_s": 664.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              13,
+              20
+            ],
+            "requested_s": 664.05,
+            "reached_s": 687.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              19
+            ],
+            "requested_s": 687.15,
+            "reached_s": 690.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              18
+            ],
+            "requested_s": 690.45,
+            "reached_s": 693.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              13,
+              13
+            ],
+            "requested_s": 703.65,
+            "reached_s": 708.6,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              12,
+              12
+            ],
+            "requested_s": 708.6,
+            "reached_s": 711.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              11,
+              11
+            ],
+            "requested_s": 711.9,
+            "reached_s": 715.2,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              10,
+              10
+            ],
+            "requested_s": 715.2,
+            "reached_s": 718.5,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              9,
+              9
+            ],
+            "requested_s": 718.5,
+            "reached_s": 721.8,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              8
+            ],
+            "requested_s": 721.8,
+            "reached_s": 725.1,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              7
+            ],
+            "requested_s": 725.1,
+            "reached_s": 728.4,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              6
+            ],
+            "requested_s": 728.4,
+            "reached_s": 731.7,
+            "first_free": 0,
+            "first_wall": 0
+          }
+        ]
+      }
+    },
+    "permanent": {
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "arm": "frontier_return",
+      "terminal": "landed_motors_stopped",
+      "full_mission": true,
+      "exploration_begin_s": 2.4,
+      "explore_end_s": 546.9,
+      "controls_end_s": 560.1916666666666,
+      "path_3d_m": 101.46780226562429,
+      "explore_path_m": 98.00689621571445,
+      "additional_path_m": 0.0,
+      "frontier_end_s": 546.9,
+      "frontier_pose_prefix_sha256": "90ae9b7404d704d0cef0009d51f02e4e9f2f9dcf1351e32952945e455a156d83",
+      "frontier_scan_prefix_sha256": "47c879e1a9363baf92afc6abafd6e7c2a9b0fbd692ac3674f6150753ce31720b",
+      "dwell_s": 3.0,
+      "dwell_completed_s": 556.5,
+      "first_landing_floor_contact_s": 558.8416666666667,
+      "grounded_stopped_final_s": 560.1916666666666,
+      "final_h_error_m": 0.0010799701903989455,
+      "final_grounded_off": true,
+      "final_max_rotor_newtons": 7.36968822042683e-08,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": 0,
+      "full_without_60s_stall": true,
+      "exploration_progress": {
+        "max_s": 31.049999999999955,
+        "over_30_s": [
+          [
+            512.25,
+            543.3
+          ]
+        ],
+        "over_60_s": []
+      },
+      "home_progress": {
+        "max_s": 4.083333333333371,
+        "over_30_s": [],
+        "over_60_s": []
+      },
+      "sources": {
+        "summary": "502ed08f011cdfad946cef11a1a9aceeabf65de8821b13d56c0dbafba0879751",
+        "decisions": "0a7b3c554c9f142f670ce9b26177681b521005ad03bf260921610a03e84fcbd8",
+        "poses": "c3e246bc9f6466cb2e9a9a36aa387b775add7c134861c4840ae61d3765e2eaeb",
+        "scans": "4540937c6a1b98308330a29f70e6dcd31c5da9faf6c88751352b9c3488f06cc7",
+        "contacts": "fb4388b4443694c7108f8fd2ba54a0a083c312d75f4a6bb3855ab4550fa85941"
+      },
+      "starting_rooms": [
+        1
+      ],
+      "rooms_seen": 5,
+      "rooms_entered_from_outside": 5,
+      "other_rooms_entered": 4,
+      "first_entries": [
+        {
+          "region": 1,
+          "first_occupancy_s": 2.4,
+          "first_outside_to_inside_s": 164.64166666666665
+        },
+        {
+          "region": 2,
+          "first_occupancy_s": 379.51666666666665,
+          "first_outside_to_inside_s": 379.51666666666665
+        },
+        {
+          "region": 3,
+          "first_occupancy_s": 242.275,
+          "first_outside_to_inside_s": 242.275
+        },
+        {
+          "region": 4,
+          "first_occupancy_s": 264.10833333333335,
+          "first_outside_to_inside_s": 264.10833333333335
+        },
+        {
+          "region": 5,
+          "first_occupancy_s": 406.15,
+          "first_outside_to_inside_s": 406.15
+        }
+      ],
+      "reentered_start": true,
+      "free_observed": 581,
+      "free_denominator": 581,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 560.1916666666666,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "permanent",
+        "rank": 33,
+        "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+        "flight_process_cpu_s": 26.718132526999966,
+        "concurrent_wall_s": 26.97137438799973,
+        "operations": {
+          "map_update": {
+            "calls": 335,
+            "process_cpu_s": 0.0673556580001673
+          },
+          "routes": {
+            "calls": 178,
+            "process_cpu_s": 0.14053816099999494
+          },
+          "frontier": {
+            "calls": 177,
+            "process_cpu_s": 15.404014607999613
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 176,
+        "previous_target_preempted": 1,
+        "actual_frontier_arrivals": 175,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 72,
+        "distinct_failed_sites": 72,
+        "actual_revisits": []
+      }
+    },
+    "radius": {
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "arm": "frontier_return",
+      "terminal": "landed_motors_stopped",
+      "full_mission": true,
+      "exploration_begin_s": 2.4,
+      "explore_end_s": 716.85,
+      "controls_end_s": 797.7916666666666,
+      "path_3d_m": 144.6543297111664,
+      "explore_path_m": 129.2063224415053,
+      "additional_path_m": 0.0,
+      "frontier_end_s": 716.85,
+      "frontier_pose_prefix_sha256": "b06109737f55728e97e6446119993c139b705d359876eaea5da37679143b5cad",
+      "frontier_scan_prefix_sha256": "89e067adc95c546d5d41b41904d7768b5e0c0cc74d3bdf5485daf4182cf68b9b",
+      "dwell_s": 3.0,
+      "dwell_completed_s": 794.1,
+      "first_landing_floor_contact_s": 796.4416666666666,
+      "grounded_stopped_final_s": 797.7916666666666,
+      "final_h_error_m": 0.001154714078813275,
+      "final_grounded_off": true,
+      "final_max_rotor_newtons": 7.369730761854507e-08,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": 0,
+      "full_without_60s_stall": false,
+      "exploration_progress": {
+        "max_s": 125.14999999999998,
+        "over_30_s": [
+          [
+            376.95,
+            502.09999999999997
+          ]
+        ],
+        "over_60_s": [
+          [
+            376.95,
+            502.09999999999997
+          ]
+        ]
+      },
+      "home_progress": {
+        "max_s": 9.899999999999977,
+        "over_30_s": [],
+        "over_60_s": []
+      },
+      "sources": {
+        "summary": "590ee818bdcbfdfb67101b852255038b63a5cfc6ebcf50074e6171fdec8b0891",
+        "decisions": "d76253422c679b7504d06841fe51aefe0b91dd03512af77940cad6e3e9048c34",
+        "poses": "1f0c8ca3e27628ce06a56cf6448dbc814de8b945f1461d73077d765379660b6e",
+        "scans": "829749f467218c9b05c252d5d36f3ba76cb6866c3bf879023146a9beda3b08f6",
+        "contacts": "fe17e284a768a8ca45bf9182b95be340667bce3831364cbb57cffc2541177a44"
+      },
+      "starting_rooms": [
+        1
+      ],
+      "rooms_seen": 5,
+      "rooms_entered_from_outside": 5,
+      "other_rooms_entered": 4,
+      "first_entries": [
+        {
+          "region": 1,
+          "first_occupancy_s": 2.4,
+          "first_outside_to_inside_s": 149.84166666666667
+        },
+        {
+          "region": 2,
+          "first_occupancy_s": 366.3333333333333,
+          "first_outside_to_inside_s": 366.3333333333333
+        },
+        {
+          "region": 3,
+          "first_occupancy_s": 681.1916666666666,
+          "first_outside_to_inside_s": 681.1916666666666
+        },
+        {
+          "region": 4,
+          "first_occupancy_s": 287.1166666666667,
+          "first_outside_to_inside_s": 287.1166666666667
+        },
+        {
+          "region": 5,
+          "first_occupancy_s": 539.4666666666667,
+          "first_outside_to_inside_s": 539.4666666666667
+        }
+      ],
+      "reentered_start": true,
+      "free_observed": 581,
+      "free_denominator": 581,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 797.7916666666666,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "radius",
+        "rank": 33,
+        "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+        "flight_process_cpu_s": 31.499066707999987,
+        "concurrent_wall_s": 31.505676515000232,
+        "operations": {
+          "map_update": {
+            "calls": 479,
+            "process_cpu_s": 0.0916086470002142
+          },
+          "routes": {
+            "calls": 239,
+            "process_cpu_s": 0.18082366400000183
+          },
+          "frontier": {
+            "calls": 238,
+            "process_cpu_s": 16.824782271000004
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 237,
+        "previous_target_preempted": 1,
+        "actual_frontier_arrivals": 236,
+        "retry_gained": 0,
+        "retry_zero_novelty": 58,
+        "all_zero_novelty": 135,
+        "distinct_failed_sites": 77,
+        "actual_revisits": [
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 66.75,
+            "reached_s": 70.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 159.15,
+            "reached_s": 160.8,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              9,
+              24
+            ],
+            "requested_s": 182.25,
+            "reached_s": 185.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              25
+            ],
+            "requested_s": 185.55,
+            "reached_s": 188.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 188.85,
+            "reached_s": 192.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              27
+            ],
+            "requested_s": 192.15,
+            "reached_s": 195.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              11,
+              22
+            ],
+            "requested_s": 241.65,
+            "reached_s": 244.95,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              12,
+              17
+            ],
+            "requested_s": 244.95,
+            "reached_s": 254.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              13,
+              16
+            ],
+            "requested_s": 254.85,
+            "reached_s": 258.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 258.15,
+            "reached_s": 261.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 261.45,
+            "reached_s": 263.1,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              19,
+              17
+            ],
+            "requested_s": 281.25,
+            "reached_s": 282.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              19
+            ],
+            "requested_s": 294.45,
+            "reached_s": 297.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              20
+            ],
+            "requested_s": 304.35,
+            "reached_s": 307.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              19
+            ],
+            "requested_s": 307.65,
+            "reached_s": 310.95,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              21
+            ],
+            "requested_s": 319.2,
+            "reached_s": 320.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              20
+            ],
+            "requested_s": 320.85,
+            "reached_s": 324.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              19
+            ],
+            "requested_s": 324.15,
+            "reached_s": 327.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              17
+            ],
+            "requested_s": 327.45,
+            "reached_s": 335.7,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              17
+            ],
+            "requested_s": 335.7,
+            "reached_s": 337.35,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              16
+            ],
+            "requested_s": 337.35,
+            "reached_s": 339.0,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              16
+            ],
+            "requested_s": 339.0,
+            "reached_s": 340.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              15
+            ],
+            "requested_s": 340.65,
+            "reached_s": 345.6,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 345.6,
+            "reached_s": 347.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 347.25,
+            "reached_s": 348.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              14
+            ],
+            "requested_s": 348.9,
+            "reached_s": 350.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              7
+            ],
+            "requested_s": 376.95,
+            "reached_s": 380.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              8
+            ],
+            "requested_s": 380.25,
+            "reached_s": 383.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              9
+            ],
+            "requested_s": 383.55,
+            "reached_s": 386.85,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              19,
+              10
+            ],
+            "requested_s": 386.85,
+            "reached_s": 390.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              18,
+              11
+            ],
+            "requested_s": 390.15,
+            "reached_s": 393.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              12
+            ],
+            "requested_s": 393.45,
+            "reached_s": 396.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              13
+            ],
+            "requested_s": 396.75,
+            "reached_s": 400.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              14
+            ],
+            "requested_s": 400.05,
+            "reached_s": 403.35,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              14
+            ],
+            "requested_s": 403.35,
+            "reached_s": 405.0,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              15
+            ],
+            "requested_s": 405.0,
+            "reached_s": 406.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              15
+            ],
+            "requested_s": 406.65,
+            "reached_s": 408.3,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              16
+            ],
+            "requested_s": 408.3,
+            "reached_s": 411.59999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              16,
+              17
+            ],
+            "requested_s": 411.59999999999997,
+            "reached_s": 413.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              17
+            ],
+            "requested_s": 413.25,
+            "reached_s": 414.9,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              17,
+              16
+            ],
+            "requested_s": 414.9,
+            "reached_s": 416.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              13,
+              16
+            ],
+            "requested_s": 416.55,
+            "reached_s": 423.15,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              12,
+              17
+            ],
+            "requested_s": 423.15,
+            "reached_s": 426.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              12,
+              21
+            ],
+            "requested_s": 426.45,
+            "reached_s": 433.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              11,
+              22
+            ],
+            "requested_s": 433.05,
+            "reached_s": 436.34999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              10,
+              23
+            ],
+            "requested_s": 436.34999999999997,
+            "reached_s": 439.65,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              9,
+              24
+            ],
+            "requested_s": 439.65,
+            "reached_s": 442.95,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              8,
+              25
+            ],
+            "requested_s": 442.95,
+            "reached_s": 446.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              7,
+              26
+            ],
+            "requested_s": 446.25,
+            "reached_s": 449.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              6,
+              27
+            ],
+            "requested_s": 449.55,
+            "reached_s": 452.84999999999997,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              13,
+              20
+            ],
+            "requested_s": 452.84999999999997,
+            "reached_s": 475.95,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              14,
+              19
+            ],
+            "requested_s": 475.95,
+            "reached_s": 479.25,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              15,
+              18
+            ],
+            "requested_s": 479.25,
+            "reached_s": 482.55,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              20,
+              19
+            ],
+            "requested_s": 482.55,
+            "reached_s": 492.45,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              21,
+              20
+            ],
+            "requested_s": 492.45,
+            "reached_s": 495.75,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              22,
+              21
+            ],
+            "requested_s": 495.75,
+            "reached_s": 499.05,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              9,
+              9
+            ],
+            "requested_s": 622.8,
+            "reached_s": 632.7,
+            "first_free": 0,
+            "first_wall": 0
+          },
+          {
+            "goal": [
+              10,
+              10
+            ],
+            "requested_s": 632.7,
+            "reached_s": 636.0,
+            "first_free": 0,
+            "first_wall": 0
+          }
+        ]
+      }
+    },
+    "view_signature": {
+      "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+      "arm": "frontier_return",
+      "terminal": "landed_motors_stopped",
+      "full_mission": true,
+      "exploration_begin_s": 2.4,
+      "explore_end_s": 546.9,
+      "controls_end_s": 560.1916666666666,
+      "path_3d_m": 101.46780226562429,
+      "explore_path_m": 98.00689621571445,
+      "additional_path_m": 0.0,
+      "frontier_end_s": 546.9,
+      "frontier_pose_prefix_sha256": "90ae9b7404d704d0cef0009d51f02e4e9f2f9dcf1351e32952945e455a156d83",
+      "frontier_scan_prefix_sha256": "47c879e1a9363baf92afc6abafd6e7c2a9b0fbd692ac3674f6150753ce31720b",
+      "dwell_s": 3.0,
+      "dwell_completed_s": 556.5,
+      "first_landing_floor_contact_s": 558.8416666666667,
+      "grounded_stopped_final_s": 560.1916666666666,
+      "final_h_error_m": 0.0010799701903989455,
+      "final_grounded_off": true,
+      "final_max_rotor_newtons": 7.36968822042683e-08,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": 0,
+      "full_without_60s_stall": true,
+      "exploration_progress": {
+        "max_s": 31.049999999999955,
+        "over_30_s": [
+          [
+            512.25,
+            543.3
+          ]
+        ],
+        "over_60_s": []
+      },
+      "home_progress": {
+        "max_s": 4.083333333333371,
+        "over_30_s": [],
+        "over_60_s": []
+      },
+      "sources": {
+        "summary": "502ed08f011cdfad946cef11a1a9aceeabf65de8821b13d56c0dbafba0879751",
+        "decisions": "0a7b3c554c9f142f670ce9b26177681b521005ad03bf260921610a03e84fcbd8",
+        "poses": "2e89817b43bcf9790949821fd9deac3f0e6724686806676b3af24a31ea5cb7da",
+        "scans": "4540937c6a1b98308330a29f70e6dcd31c5da9faf6c88751352b9c3488f06cc7",
+        "contacts": "8f6212646ac9d404a4eb7c8215bb7c7f6b3f0c97caffd37d8c87ad7a210e5364"
+      },
+      "starting_rooms": [
+        1
+      ],
+      "rooms_seen": 5,
+      "rooms_entered_from_outside": 5,
+      "other_rooms_entered": 4,
+      "first_entries": [
+        {
+          "region": 1,
+          "first_occupancy_s": 2.4,
+          "first_outside_to_inside_s": 164.64166666666665
+        },
+        {
+          "region": 2,
+          "first_occupancy_s": 379.51666666666665,
+          "first_outside_to_inside_s": 379.51666666666665
+        },
+        {
+          "region": 3,
+          "first_occupancy_s": 242.275,
+          "first_outside_to_inside_s": 242.275
+        },
+        {
+          "region": 4,
+          "first_occupancy_s": 264.10833333333335,
+          "first_outside_to_inside_s": 264.10833333333335
+        },
+        {
+          "region": 5,
+          "first_occupancy_s": 406.15,
+          "first_outside_to_inside_s": 406.15
+        }
+      ],
+      "reentered_start": true,
+      "free_observed": 581,
+      "free_denominator": 581,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 560.1916666666666,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "view_signature",
+        "rank": 33,
+        "house_id": "7bf067b72e9997c805e3d41a0fc33093",
+        "flight_process_cpu_s": 26.68380830199999,
+        "concurrent_wall_s": 26.81471738800019,
+        "operations": {
+          "map_update": {
+            "calls": 335,
+            "process_cpu_s": 0.05602103200078545
+          },
+          "routes": {
+            "calls": 178,
+            "process_cpu_s": 0.12648167299960278
+          },
+          "frontier": {
+            "calls": 177,
+            "process_cpu_s": 15.425080852999258
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 176,
+        "previous_target_preempted": 1,
+        "actual_frontier_arrivals": 175,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 72,
+        "distinct_failed_sites": 72,
+        "actual_revisits": []
+      }
+    }
+  },
+  "budget": {
+    "global_reset": {
+      "common_exploration_s": 544.5,
+      "common_exploration_m": 98.00689621571445,
+      "by_time": {
+        "global_reset": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 4,
+          "rooms_entered_from_outside": 4,
+          "other_rooms_entered": 3,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 240.61666666666667
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 206.29999999999998,
+              "first_outside_to_inside_s": 206.29999999999998
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 354.5416666666667,
+              "first_outside_to_inside_s": 354.5416666666667
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 372.9916666666667,
+              "first_outside_to_inside_s": 372.9916666666667
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": null,
+              "first_outside_to_inside_s": null
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      },
+      "by_3d_distance": {
+        "global_reset": {
+          "step": 64964,
+          "t_s": 541.3666666666667,
+          "actual_m": 98.00649300493554,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 4,
+          "rooms_entered_from_outside": 4,
+          "other_rooms_entered": 3,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 240.61666666666667
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 206.29999999999998,
+              "first_outside_to_inside_s": 206.29999999999998
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 354.5416666666667,
+              "first_outside_to_inside_s": 354.5416666666667
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 372.9916666666667,
+              "first_outside_to_inside_s": 372.9916666666667
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": null,
+              "first_outside_to_inside_s": null
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "step": 65628,
+          "t_s": 546.9,
+          "actual_m": 98.00689621571445,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      }
+    },
+    "permanent": {
+      "common_exploration_s": 544.5,
+      "common_exploration_m": 98.00689621571445,
+      "by_time": {
+        "permanent": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      },
+      "by_3d_distance": {
+        "permanent": {
+          "step": 65628,
+          "t_s": 546.9,
+          "actual_m": 98.00689621571445,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "step": 65628,
+          "t_s": 546.9,
+          "actual_m": 98.00689621571445,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      }
+    },
+    "radius": {
+      "common_exploration_s": 544.5,
+      "common_exploration_m": 98.00689621571445,
+      "by_time": {
+        "radius": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 4,
+          "rooms_entered_from_outside": 4,
+          "other_rooms_entered": 3,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 149.84166666666667
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 366.3333333333333,
+              "first_outside_to_inside_s": 366.3333333333333
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": null,
+              "first_outside_to_inside_s": null
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 287.1166666666667,
+              "first_outside_to_inside_s": 287.1166666666667
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 539.4666666666667,
+              "first_outside_to_inside_s": 539.4666666666667
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      },
+      "by_3d_distance": {
+        "radius": {
+          "step": 65242,
+          "t_s": 543.6833333333333,
+          "actual_m": 98.00634509560666,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 4,
+          "rooms_entered_from_outside": 4,
+          "other_rooms_entered": 3,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 149.84166666666667
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 366.3333333333333,
+              "first_outside_to_inside_s": 366.3333333333333
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": null,
+              "first_outside_to_inside_s": null
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 287.1166666666667,
+              "first_outside_to_inside_s": 287.1166666666667
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 539.4666666666667,
+              "first_outside_to_inside_s": 539.4666666666667
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        },
+        "view_signature": {
+          "step": 65628,
+          "t_s": 546.9,
+          "actual_m": 98.00689621571445,
+          "starting_rooms": [
+            1
+          ],
+          "rooms_seen": 5,
+          "rooms_entered_from_outside": 5,
+          "other_rooms_entered": 4,
+          "first_entries": [
+            {
+              "region": 1,
+              "first_occupancy_s": 2.4,
+              "first_outside_to_inside_s": 164.64166666666665
+            },
+            {
+              "region": 2,
+              "first_occupancy_s": 379.51666666666665,
+              "first_outside_to_inside_s": 379.51666666666665
+            },
+            {
+              "region": 3,
+              "first_occupancy_s": 242.275,
+              "first_outside_to_inside_s": 242.275
+            },
+            {
+              "region": 4,
+              "first_occupancy_s": 264.10833333333335,
+              "first_outside_to_inside_s": 264.10833333333335
+            },
+            {
+              "region": 5,
+              "first_occupancy_s": 406.15,
+              "first_outside_to_inside_s": 406.15
+            }
+          ],
+          "reentered_start": true,
+          "free_observed": 581,
+          "free_denominator": 581
+        }
+      }
+    }
+  },
+  "verified_common_prefix_against_global": {
+    "permanent": {
+      "checked_equal_xyz_samples": 883,
+      "first_decision_step": 882,
+      "first_decision": [
+        [
+          882,
+          "target",
+          [
+            7,
+            7
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        ],
+        [
+          882,
+          "target",
+          [
+            7,
+            9
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        ]
+      ]
+    },
+    "radius": {
+      "checked_equal_xyz_samples": 883,
+      "first_decision_step": 882,
+      "first_decision": [
+        [
+          882,
+          "target",
+          [
+            7,
+            7
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        ],
+        [
+          882,
+          "target",
+          [
+            7,
+            9
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        ]
+      ]
+    },
+    "view_signature": {
+      "checked_equal_xyz_samples": 883,
+      "first_decision_step": 882,
+      "first_decision": [
+        [
+          882,
+          "target",
+          [
+            7,
+            7
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        ],
+        [
+          882,
+          "target",
+          [
+            7,
+            9
+          ],
+          [
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        ]
+      ]
+    }
+  }
+}

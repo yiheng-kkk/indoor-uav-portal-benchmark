@@ -1,0 +1,98 @@
+{
+  "disk": {
+    "existing_kept_block": true,
+    "beyond_4_5_m_kept_block": true,
+    "wall_at_4_5_m_unblocked": true,
+    "free_inside_4_5_m_unblocked": true
+  },
+  "wall": {
+    "hidden_free": 130,
+    "observed_hidden_free": 0,
+    "modes_only_unchanged_gate": [
+      "global_reset",
+      "permanent",
+      "radius",
+      "view_signature"
+    ]
+  },
+  "archived_flight": {
+    "source_file_sha256": {
+      "decisions.jsonl": "6d49c1f24cb86c85f7e930be7833da3c11d30295517a304622bbba753879176d",
+      "observations.json": "abdbcba0de6f9d5576c201ce3a61bbea677e83ea3536d2afbe0ac80c81a9f3af"
+    },
+    "cases_by_raw_line": {
+      "31": {
+        "t_s": 15.6,
+        "old_target": [
+          7,
+          7
+        ],
+        "nearest_new_m": 5.0,
+        "failure_record_preserved": {
+          "global_reset": false,
+          "permanent": true,
+          "radius": true,
+          "view_signature": true
+        }
+      },
+      "153": {
+        "t_s": 58.5,
+        "raw_target": [
+          7,
+          7
+        ],
+        "output": {
+          "global_reset": [
+            7,
+            7
+          ],
+          "permanent": [
+            10,
+            10
+          ],
+          "radius": [
+            10,
+            10
+          ],
+          "view_signature": [
+            10,
+            10
+          ]
+        }
+      },
+      "648": {
+        "t_s": 273.0,
+        "raw_target": [
+          14,
+          17
+        ],
+        "output": {
+          "global_reset": [
+            14,
+            17
+          ],
+          "permanent": [
+            15,
+            16
+          ],
+          "radius": [
+            14,
+            17
+          ],
+          "view_signature": [
+            14,
+            17
+          ]
+        }
+      },
+      "651": {
+        "positive_original_actual_new_free_cell": [
+          18,
+          35
+        ],
+        "t_s": 274.65
+      }
+    }
+  },
+  "physical_flights_started": 0
+}

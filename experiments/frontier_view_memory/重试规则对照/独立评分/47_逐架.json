@@ -1,0 +1,349 @@
+{
+  "rank": 47,
+  "house_id": "97f9be48f910f001c40b90119d878f4d",
+  "variants": {
+    "global_reset": {
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "arm": "frontier_return",
+      "terminal": "waypoint_not_reached",
+      "full_mission": false,
+      "exploration_begin_s": null,
+      "explore_end_s": 3.683333333333333,
+      "controls_end_s": 3.683333333333333,
+      "path_3d_m": 1.1258973577661067,
+      "explore_path_m": null,
+      "additional_path_m": null,
+      "frontier_end_s": null,
+      "frontier_pose_prefix_sha256": "d7476d950da5a5c38d73cf5b9df05ee3f251c0932d9e918e6458233e63fcc930",
+      "frontier_scan_prefix_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+      "dwell_s": 0.0,
+      "dwell_completed_s": null,
+      "first_landing_floor_contact_s": null,
+      "grounded_stopped_final_s": null,
+      "final_h_error_m": 0.059318572280734096,
+      "final_grounded_off": false,
+      "final_max_rotor_newtons": 1.2749556673281275,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": null,
+      "full_without_60s_stall": false,
+      "exploration_progress": null,
+      "home_progress": null,
+      "sources": {
+        "summary": "0e5f483c920484b605280950cf1048434faefbdb81ebe1c08e6eb041cdf9c647",
+        "decisions": "b1577316483ea0cf67e667532ab88e2a7c07a967d7d966502c6eae33efd5ae5c",
+        "poses": "a5ffd71b6c4fe167a19eb18635f0563c45886b678d92e48fff7557e593afcc6a",
+        "scans": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "contacts": "218d9612bbc6ef5f4468ea9f24eae27e714e032414b6d6416781bb3ba0a8642b"
+      },
+      "starting_rooms": [],
+      "rooms_seen": 0,
+      "rooms_entered_from_outside": 0,
+      "other_rooms_entered": 0,
+      "first_entries": [],
+      "reentered_start": false,
+      "free_observed": 0,
+      "free_denominator": 634,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 1800.0,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "global_reset",
+        "rank": 47,
+        "house_id": "97f9be48f910f001c40b90119d878f4d",
+        "flight_process_cpu_s": 0.708925163999993,
+        "concurrent_wall_s": 0.709902417000194,
+        "operations": {
+          "map_update": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "routes": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "frontier": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 0,
+        "previous_target_preempted": 0,
+        "actual_frontier_arrivals": 0,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 0,
+        "distinct_failed_sites": 0,
+        "actual_revisits": []
+      }
+    },
+    "permanent": {
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "arm": "frontier_return",
+      "terminal": "waypoint_not_reached",
+      "full_mission": false,
+      "exploration_begin_s": null,
+      "explore_end_s": 3.683333333333333,
+      "controls_end_s": 3.683333333333333,
+      "path_3d_m": 1.1258973577661067,
+      "explore_path_m": null,
+      "additional_path_m": null,
+      "frontier_end_s": null,
+      "frontier_pose_prefix_sha256": "d7476d950da5a5c38d73cf5b9df05ee3f251c0932d9e918e6458233e63fcc930",
+      "frontier_scan_prefix_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+      "dwell_s": 0.0,
+      "dwell_completed_s": null,
+      "first_landing_floor_contact_s": null,
+      "grounded_stopped_final_s": null,
+      "final_h_error_m": 0.059318572280734096,
+      "final_grounded_off": false,
+      "final_max_rotor_newtons": 1.2749556673281275,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": null,
+      "full_without_60s_stall": false,
+      "exploration_progress": null,
+      "home_progress": null,
+      "sources": {
+        "summary": "0e5f483c920484b605280950cf1048434faefbdb81ebe1c08e6eb041cdf9c647",
+        "decisions": "b1577316483ea0cf67e667532ab88e2a7c07a967d7d966502c6eae33efd5ae5c",
+        "poses": "bc787f8a0ee566f979cacaa1b8505ed1347154505f3a7c5fd56d0ed293769355",
+        "scans": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "contacts": "5babf4fb1cde339128d4daea4b1154f2aaa18fb9bf3c5585bf43edde4532fc2d"
+      },
+      "starting_rooms": [],
+      "rooms_seen": 0,
+      "rooms_entered_from_outside": 0,
+      "other_rooms_entered": 0,
+      "first_entries": [],
+      "reentered_start": false,
+      "free_observed": 0,
+      "free_denominator": 634,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 1800.0,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "permanent",
+        "rank": 47,
+        "house_id": "97f9be48f910f001c40b90119d878f4d",
+        "flight_process_cpu_s": 0.12059720799993556,
+        "concurrent_wall_s": 0.12062220799998613,
+        "operations": {
+          "map_update": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "routes": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "frontier": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 0,
+        "previous_target_preempted": 0,
+        "actual_frontier_arrivals": 0,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 0,
+        "distinct_failed_sites": 0,
+        "actual_revisits": []
+      }
+    },
+    "radius": {
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "arm": "frontier_return",
+      "terminal": "waypoint_not_reached",
+      "full_mission": false,
+      "exploration_begin_s": null,
+      "explore_end_s": 3.683333333333333,
+      "controls_end_s": 3.683333333333333,
+      "path_3d_m": 1.1258973577661067,
+      "explore_path_m": null,
+      "additional_path_m": null,
+      "frontier_end_s": null,
+      "frontier_pose_prefix_sha256": "d7476d950da5a5c38d73cf5b9df05ee3f251c0932d9e918e6458233e63fcc930",
+      "frontier_scan_prefix_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+      "dwell_s": 0.0,
+      "dwell_completed_s": null,
+      "first_landing_floor_contact_s": null,
+      "grounded_stopped_final_s": null,
+      "final_h_error_m": 0.059318572280734096,
+      "final_grounded_off": false,
+      "final_max_rotor_newtons": 1.2749556673281275,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": null,
+      "full_without_60s_stall": false,
+      "exploration_progress": null,
+      "home_progress": null,
+      "sources": {
+        "summary": "0e5f483c920484b605280950cf1048434faefbdb81ebe1c08e6eb041cdf9c647",
+        "decisions": "b1577316483ea0cf67e667532ab88e2a7c07a967d7d966502c6eae33efd5ae5c",
+        "poses": "bc787f8a0ee566f979cacaa1b8505ed1347154505f3a7c5fd56d0ed293769355",
+        "scans": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "contacts": "5babf4fb1cde339128d4daea4b1154f2aaa18fb9bf3c5585bf43edde4532fc2d"
+      },
+      "starting_rooms": [],
+      "rooms_seen": 0,
+      "rooms_entered_from_outside": 0,
+      "other_rooms_entered": 0,
+      "first_entries": [],
+      "reentered_start": false,
+      "free_observed": 0,
+      "free_denominator": 634,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 1800.0,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "radius",
+        "rank": 47,
+        "house_id": "97f9be48f910f001c40b90119d878f4d",
+        "flight_process_cpu_s": 0.1765738340000098,
+        "concurrent_wall_s": 0.17664966699976503,
+        "operations": {
+          "map_update": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "routes": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "frontier": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 0,
+        "previous_target_preempted": 0,
+        "actual_frontier_arrivals": 0,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 0,
+        "distinct_failed_sites": 0,
+        "actual_revisits": []
+      }
+    },
+    "view_signature": {
+      "house_id": "97f9be48f910f001c40b90119d878f4d",
+      "arm": "frontier_return",
+      "terminal": "waypoint_not_reached",
+      "full_mission": false,
+      "exploration_begin_s": null,
+      "explore_end_s": 3.683333333333333,
+      "controls_end_s": 3.683333333333333,
+      "path_3d_m": 1.1258973577661067,
+      "explore_path_m": null,
+      "additional_path_m": null,
+      "frontier_end_s": null,
+      "frontier_pose_prefix_sha256": "d7476d950da5a5c38d73cf5b9df05ee3f251c0932d9e918e6458233e63fcc930",
+      "frontier_scan_prefix_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+      "dwell_s": 0.0,
+      "dwell_completed_s": null,
+      "first_landing_floor_contact_s": null,
+      "grounded_stopped_final_s": null,
+      "final_h_error_m": 0.059318572280734096,
+      "final_grounded_off": false,
+      "final_max_rotor_newtons": 1.2749556673281275,
+      "obstacle_contact_steps": 0,
+      "additional_rooms_first_seen_on_return": null,
+      "full_without_60s_stall": false,
+      "exploration_progress": null,
+      "home_progress": null,
+      "sources": {
+        "summary": "0e5f483c920484b605280950cf1048434faefbdb81ebe1c08e6eb041cdf9c647",
+        "decisions": "b1577316483ea0cf67e667532ab88e2a7c07a967d7d966502c6eae33efd5ae5c",
+        "poses": "bc787f8a0ee566f979cacaa1b8505ed1347154505f3a7c5fd56d0ed293769355",
+        "scans": "c442d6a17233819898c7c7d07ab369805b479b8cf243c637f54830c440a92193",
+        "contacts": "5babf4fb1cde339128d4daea4b1154f2aaa18fb9bf3c5585bf43edde4532fc2d"
+      },
+      "starting_rooms": [],
+      "rooms_seen": 0,
+      "rooms_entered_from_outside": 0,
+      "other_rooms_entered": 0,
+      "first_entries": [],
+      "reentered_start": false,
+      "free_observed": 0,
+      "free_denominator": 634,
+      "full_without_30s_gap": false,
+      "penalized_duration_s": 1800.0,
+      "frontier_exhausted_with_unvisited_rooms": false,
+      "missed_regions": [],
+      "available": true,
+      "timing": {
+        "mode": "view_signature",
+        "rank": 47,
+        "house_id": "97f9be48f910f001c40b90119d878f4d",
+        "flight_process_cpu_s": 0.09258075100001406,
+        "concurrent_wall_s": 0.09270270900015021,
+        "operations": {
+          "map_update": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "routes": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          },
+          "frontier": {
+            "calls": 0,
+            "process_cpu_s": 0.0
+          }
+        }
+      },
+      "behavior": {
+        "frontier_target_requests": 0,
+        "previous_target_preempted": 0,
+        "actual_frontier_arrivals": 0,
+        "retry_gained": 0,
+        "retry_zero_novelty": 0,
+        "all_zero_novelty": 0,
+        "distinct_failed_sites": 0,
+        "actual_revisits": []
+      }
+    }
+  },
+  "budget": {
+    "global_reset": {
+      "common_exploration_s": null,
+      "common_exploration_m": null
+    },
+    "permanent": {
+      "common_exploration_s": null,
+      "common_exploration_m": null
+    },
+    "radius": {
+      "common_exploration_s": null,
+      "common_exploration_m": null
+    }
+  },
+  "verified_common_prefix_against_global": {
+    "permanent": {
+      "checked_equal_xyz_samples": 443,
+      "first_decision_step": null,
+      "first_decision": null
+    },
+    "radius": {
+      "checked_equal_xyz_samples": 443,
+      "first_decision_step": null,
+      "first_decision": null
+    },
+    "view_signature": {
+      "checked_equal_xyz_samples": 443,
+      "first_decision_step": null,
+      "first_decision": null
+    }
+  }
+}

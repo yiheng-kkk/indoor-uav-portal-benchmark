@@ -1,0 +1,23 @@
+{
+  "sealed_runs": 96,
+  "raw_files_sha256": 576,
+  "all_source_pins_verified": true,
+  "terminal": {
+    "global_reset|mission_budget_reached": 15,
+    "permanent|landed_motors_stopped": 20,
+    "radius|mission_budget_reached": 7,
+    "view_signature|landed_motors_stopped": 19,
+    "permanent|mission_budget_reached": 2,
+    "view_signature|mission_budget_reached": 3,
+    "radius|landed_motors_stopped": 15,
+    "global_reset|landed_motors_stopped": 7,
+    "global_reset|waypoint_not_reached": 2,
+    "permanent|waypoint_not_reached": 2,
+    "radius|waypoint_not_reached": 2,
+    "view_signature|waypoint_not_reached": 2
+  },
+  "primary_independent_scipy_p": 1.0,
+  "primary_gain": 0,
+  "primary_loss": 1,
+  "paired_result_sha256": "5a1f7fb20cd572a52f6757595e960f94e9ba66a74901f10333009dee1334af04"
+}
