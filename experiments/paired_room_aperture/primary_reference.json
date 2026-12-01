@@ -1,0 +1,39 @@
+{
+  "aperture_decision_sha256": "660cd1c8940d66ce9b99b480ce7b335c403e92173f935520798cec307cfca7cc",
+  "aperture_motion_references": 480,
+  "equal_envelope_disagreements": {
+    "expanded": 0,
+    "nominal": 0
+  },
+  "mission_endpoints": {
+    "crossing": {
+      "first_row_closure": 36,
+      "flights": 36,
+      "home_landing_verified": 36,
+      "physical_obstacle_contact": 0,
+      "three_row_closure": 30
+    },
+    "depth": {
+      "first_row_closure": 36,
+      "flights": 36,
+      "home_landing_verified": 36,
+      "physical_obstacle_contact": 0,
+      "three_row_closure": 36
+    }
+  },
+  "perturbed": {
+    "expanded": {
+      "admitted": 109,
+      "admitted_with_contact": 0,
+      "no_contact": 116,
+      "rejected_without_contact": 7
+    },
+    "nominal": {
+      "admitted": 141,
+      "admitted_with_contact": 26,
+      "no_contact": 116,
+      "rejected_without_contact": 1
+    }
+  },
+  "visit_decision_sha256": "a865de36524c083b642b90bb8a2ef391f8a7ddec2c419fb5aa217dc0ea5f33c2"
+}

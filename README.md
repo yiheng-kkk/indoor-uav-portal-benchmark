@@ -90,3 +90,7 @@ takeoff. Seeds 8–13 repeat the diagnostic cases and seeds 14–25 are held
 out. The last 90 runs exercise the full mission with both checks enabled.
 Closed-aperture cases are scored as controlled refusals. A refusal has no
 touchdown claim. The native Gazebo/PX4 flight archive is separate.
+
+## Room-entry and aperture ablations
+
+See [the paired room-entry and aperture experiments](experiments/paired_room_aperture/) for the 72 matched rigid-body flights, 240 window geometries, and per-decision reference checks.
