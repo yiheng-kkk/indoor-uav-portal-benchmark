@@ -1,0 +1,67 @@
+--- a/run_houseexpo.py
++++ b/run_houseexpo.py
+@@ -105,8 +105,9 @@
+         self.free_at_step = {}
+         self.wall_at_step = {}
+         self.safe = set()
+-        self.tried = set()
++        self.tried = {}
+         self.scan_possible = {}
++        self.signature_cache = {}
+ 
+     def update(self, measured_free, measured_wall, step):
+         free, walls = self.free_at_step, self.wall_at_step
+@@ -116,8 +117,8 @@
+         free.update(dict.fromkeys(delta_free, step))
+         walls.update(dict.fromkeys(delta_wall, step))
+         if delta_free or delta_wall:
+-            self.tried.clear()
+             self.scan_possible.clear()
++            self.signature_cache.clear()
+         new_centers = {add(cell, dxdy) for cell in delta_free for dxdy in NINE}
+         self.safe.update(cell for cell in new_centers
+                          if all(add(cell, delta) in free for delta in NINE))
+@@ -152,10 +153,31 @@
+             self.scan_possible[cell] = False
+         return self.scan_possible[cell]
+ 
++    def unknown_signature(self, cell):
++        """First still-unknown cells seen by the nominal beams of this viewpoint."""
++        if cell not in self.signature_cache:
++            visible = set()
++            for ray in POTENTIAL_RAYS:
++                for offset in ray:
++                    probe = add(cell, offset)
++                    if probe not in self.free_at_step:
++                        if probe not in self.wall_at_step:
++                            visible.add(probe)
++                        break
++            self.signature_cache[cell] = frozenset(visible)
++        return self.signature_cache[cell]
++
++    def mark_frontier_without_gain(self, cell):
++        self.tried[cell] = self.unknown_signature(cell)
++
+     def frontier(self, steps, allowance):
+-        ordered = sorted((cost, cell) for cell, cost in steps.items()
+-                         if 0 < cost <= allowance and cell not in self.tried)
+-        return next((cell for _, cell in ordered if self.sees_unknown(cell)), None)
++        ordered = sorted((cost, cell) for cell, cost in steps.items() if 0 < cost <= allowance)
++        for _, cell in ordered:
++            if not self.sees_unknown(cell):
++                continue
++            if cell not in self.tried or self.unknown_signature(cell) != self.tried[cell]:
++                return cell
++        return None
+ 
+ 
+ def route_to(goal, parents):
+@@ -303,7 +325,7 @@
+             counts = viewed.update(free, walls, plant.i)
+             emit("scan", new_free=counts[0], new_wall=counts[1], at_actual_xy=plant.prior[:2].tolist())
+             if not any(counts) and arrived:
+-                viewed.tried.add(current)
++                viewed.mark_frontier_without_gain(current)
+             return any(counts)
+ 
+         def navigate(goal, parents, phase, reason, *, score=None, pool=None):
