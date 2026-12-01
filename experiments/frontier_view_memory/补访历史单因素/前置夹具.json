@@ -1,0 +1,171 @@
+{
+  "recorded_flights_started": 0,
+  "same_input_historical_difference": {
+    "retain": {
+      "goal": [
+        7,
+        12
+      ],
+      "gate": {
+        "event": "history_gate",
+        "step": 36,
+        "mode": "retain",
+        "reset_applied": false,
+        "actual_xy": [
+          2.0,
+          2.25
+        ],
+        "height_band_eligible": true,
+        "active_samples_before": 3,
+        "active_samples_after": 3,
+        "unchanged_map_revision": 1
+      },
+      "snapshot": 127,
+      "native": {
+        "event": "select",
+        "step": 36,
+        "current": [
+          8,
+          9
+        ],
+        "native_sorted": [],
+        "baseline_first_eligible_in_same_history": null,
+        "baseline_first_previously_failed": false,
+        "selected": null,
+        "selected_cluster_rank": null,
+        "selected_previously_failed": false,
+        "blocked_cluster_sites": [],
+        "none_reason": "upstream_no_frontier"
+      },
+      "sample_records": 3
+    },
+    "reset": {
+      "goal": [
+        5,
+        8
+      ],
+      "gate": {
+        "event": "history_gate",
+        "step": 36,
+        "mode": "reset",
+        "reset_applied": true,
+        "actual_xy": [
+          2.0,
+          2.25
+        ],
+        "height_band_eligible": true,
+        "active_samples_before": 3,
+        "active_samples_after": 1,
+        "unchanged_map_revision": 1
+      },
+      "snapshot": 136,
+      "native": {
+        "event": "select",
+        "step": 36,
+        "current": [
+          8,
+          9
+        ],
+        "native_sorted": [],
+        "baseline_first_eligible_in_same_history": null,
+        "baseline_first_previously_failed": false,
+        "selected": null,
+        "selected_cluster_rank": null,
+        "selected_previously_failed": false,
+        "blocked_cluster_sites": [],
+        "none_reason": "upstream_no_frontier"
+      },
+      "sample_records": 3
+    }
+  },
+  "wall_and_corner": {
+    "wall_blocks_euclidean_radius": true,
+    "closed_corner_touch_blocks": true
+  },
+  "real_upstream_reopening_replay": {
+    "source_rank": 72,
+    "source_hashes": {
+      "footprint.jsonl.gz": "3e1d71db11c58684083aaa4a4ebb9bab70c3a017a319096870cc5c06fa9e6706",
+      "native_plans.jsonl.gz": "924bdd7ecc170bc8f143c8be05e313cf4d740090b61de78cdb954317fcdbf063",
+      "observations.json": "dea8531457dc9fd4c53f0f68fe0fc970bdb6237e137f2f9e6fdfaa76eb97e8b2"
+    },
+    "modes": {
+      "retain": {
+        "history_gate": [
+          {
+            "event": "history_gate",
+            "step": 63846,
+            "mode": "retain",
+            "reset_applied": false,
+            "actual_xy": [
+              4.7784920815165375,
+              11.009061616674249
+            ],
+            "height_band_eligible": true,
+            "active_samples_before": 2,
+            "active_samples_after": 2,
+            "unchanged_map_revision": 1
+          }
+        ],
+        "replayed_native_returns": [
+          {
+            "step": 63846,
+            "native_cluster_count": 0,
+            "sample_count_before": 2,
+            "sample_count_after": 2
+          },
+          {
+            "step": 118494,
+            "native_cluster_count": 1,
+            "sample_count_before": 3,
+            "sample_count_after": 3
+          },
+          {
+            "step": 121662,
+            "native_cluster_count": 0,
+            "sample_count_before": 4,
+            "sample_count_after": 4
+          }
+        ]
+      },
+      "reset": {
+        "history_gate": [
+          {
+            "event": "history_gate",
+            "step": 63846,
+            "mode": "reset",
+            "reset_applied": true,
+            "actual_xy": [
+              4.7784920815165375,
+              11.009061616674249
+            ],
+            "height_band_eligible": true,
+            "active_samples_before": 2,
+            "active_samples_after": 1,
+            "unchanged_map_revision": 1
+          }
+        ],
+        "replayed_native_returns": [
+          {
+            "step": 63846,
+            "native_cluster_count": 0,
+            "sample_count_before": 2,
+            "sample_count_after": 1
+          },
+          {
+            "step": 118494,
+            "native_cluster_count": 1,
+            "sample_count_before": 2,
+            "sample_count_after": 2
+          },
+          {
+            "step": 121662,
+            "native_cluster_count": 0,
+            "sample_count_before": 3,
+            "sample_count_after": 3
+          }
+        ]
+      }
+    }
+  }
+}

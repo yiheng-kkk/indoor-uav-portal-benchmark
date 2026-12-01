@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-01T21:33:31.716582+00:00",
+  "approval_required": true,
+  "workers": 1,
+  "n_houses": 12,
+  "n_slots": 24,
+  "rank_range": [
+    85,
+    96
+  ],
+  "sha256": {
+    "登记.md": "28f68ecb301d9f9d6c0f5bc0252ebc0b9f8a314f05204157eef4f16d769a74e9",
+    "户型选择清单.json": "3c2bd6ac59e7bd1e5105bb26a76db531ba97ddd40489b6725a5d7c312c3e1e85",
+    "前置夹具.json": "11aee8cb95621a9c7f2f32bdf6271bca317f354f2316ca7637db3ed0eb6143ca",
+    "重开原件快照.json": "37d045f483b9cdc4ad04a0fcda215462cbba5202ea6073c2e1f75e4fc69c0f9e",
+    "libhouseexpo_frontiers.so": "0af5666845c434d11842c981fc1b82e327dbd3dba14e387ebd66dcac45125d6d",
+    "bridge_policy.py": "b5571fd82ebe91f601e9e119691a5efc701bd0f666f6c22778c6e7454f736b2c",
+    "extract_reopen_fixture.py": "b36f07f112e18c72fd9020304caaf42bb9e8bb46269c5d638ce1d364bc8899f4",
+    "footprint.py": "e86d314f2f000be1825faeefe574896279de2e1626e0e2aa148d9c3fd4c6cee1",
+    "history_gate.py": "d9df972e14f776e856fbcd73dab5927752f545cca87b128cfb8ca78f8c6ec8b3",
+    "run_footprint.py": "66dac4a168e5694589f6fa3aab46aa3b3a16ef10f231d76699f69d1b16fd9f4c",
+    "run_history.py": "711f4300a4b9cdda6a98a94c1b0831fce9a6b2ccda706fa99bbcec9c265cd1d0",
+    "score_external.py": "bde36c363ad4d728854374867dd218e1649358d5399b1c3b11f390fa3b7ee48c",
+    "score_footprint.py": "b572318486c701e6963ff5bc216ce32bc63d927391bc817242e971f522c07258",
+    "score_history.py": "f3a93e77c4b88430a9d722f6aed6f96316269f3f21a92db37103b09b9f3f8247",
+    "select_history_houses.py": "e3ab51ed9a6607b4849ce615f806b84795a5cdf8c8093f0445f5f48cb673bbe0",
+    "select_plans.py": "7875f2d60157c58d309d8db0ec317362f90c23bec5eb227daea056931bd78ebb",
+    "test_history_gate.py": "36d8035b22be7b40051c7ecb2d21845f952ec20ae2491aeed1f398aaf1ac9e11",
+    "执行源/benchmark.py": "0fcc16242af4f88b6f87be70950abe8afaca2db92c476de6ddaad966aadeb67f",
+    "执行源/rigid_room.py": "0e731cea33748fdc0268a4f79659e86920803a1a806390fc24e44d9da2c704ca",
+    "执行源/view_signature.py": "b6c2c34851a2abd1aa763d55b8eaf03b28112c9fd52a5ccb3521cd880887b25b"
+  }
+}

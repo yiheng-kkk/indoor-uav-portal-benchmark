@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T21:36:33.563177+00:00",
+  "registration_sha256": "f190ac69d5ffab4129b104094b54d9a3cb8c6a7e73ed7eff547197ecd64b8161",
+  "authorized_runs": 24,
+  "workers": 1,
+  "selection_sha256": "3c2bd6ac59e7bd1e5105bb26a76db531ba97ddd40489b6725a5d7c312c3e1e85",
+  "ranks": [
+    85,
+    96
+  ],
+  "modes": [
+    "retain",
+    "reset"
+  ],
+  "primary": "paired 120 Hz penalized mission duration in 12 assigned plans, exact two-sided sign test of unequal pairs",
+  "independent_lock_retained_utc": "2026-12-01T21:34:54.017293+00:00",
+  "review": "independent preflight review passed, same active nearest policy, single first-exhaustion history intervention"
+}
