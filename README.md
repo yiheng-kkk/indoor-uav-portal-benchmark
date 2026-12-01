@@ -94,3 +94,7 @@ touchdown claim. The native Gazebo/PX4 flight archive is separate.
 ## Room-entry and aperture ablations
 
 See [the paired room-entry and aperture experiments](experiments/paired_room_aperture/) for the 72 matched rigid-body flights, 240 window geometries, and per-decision reference checks.
+
+The [room-depth and door-width experiments](experiments/room_depth_width/)
+provide compact reference rows and reproducible geometry for the 96-attempt
+factorial and 48-attempt transfer study.

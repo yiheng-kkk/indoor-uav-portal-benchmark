@@ -1,0 +1,160 @@
+{
+  "shared_source_release": "16542be9252448408a0498076206b60c39df7955",
+  "runtime_reference": {
+    "python": "3.10",
+    "numpy": "1.21.5",
+    "pybullet": "3.2.7"
+  },
+  "common": {
+    "grid_m": 0.5,
+    "corridor_grid": [
+      [
+        16,
+        2
+      ],
+      [
+        20,
+        27
+      ]
+    ],
+    "room_bands": [
+      [
+        3,
+        9,
+        -1
+      ],
+      [
+        11,
+        17,
+        -1
+      ],
+      [
+        19,
+        25,
+        -1
+      ],
+      [
+        3,
+        11,
+        1
+      ],
+      [
+        15,
+        24,
+        1
+      ]
+    ],
+    "sensor_radius_grid": 9,
+    "ray_drop_probability": 0,
+    "target_depth_grid": 3,
+    "exploration_edge_budget": 800,
+    "complete_home_dwell_s": 3.0,
+    "body_radius_m": 0.165,
+    "body_half_height_m": 0.045,
+    "physics_rate_hz": 120,
+    "trajectory_sample_rate_hz": 10,
+    "interior_partitions": 0,
+    "door_sill_or_lintel": false
+  },
+  "cohorts": {
+    "factorial": {
+      "seeds": [
+        2026120211,
+        2026120212,
+        2026120213,
+        2026120214,
+        2026120215,
+        2026120216,
+        2026120217,
+        2026120218,
+        2026120219,
+        2026120220,
+        2026120221,
+        2026120222
+      ],
+      "attempts": 96,
+      "source_geometry_sha256": "664b2fc561e4ec612654bb3150b6334b3df25d36c0e5261e575cc67260178ec1",
+      "bootstrap": {
+        "seed_block_bootstrap_reps": 20000,
+        "seed": 2026120277,
+        "interval_is_exploratory": true,
+        "skip_interval_for_constant_block_contrast": true
+      },
+      "depth_base_cells": [
+        5,
+        7
+      ],
+      "deep_additional_cells": 4,
+      "door_widths_grid": {
+        "narrow": 3,
+        "wide": 5
+      },
+      "home_cell": [
+        18,
+        3
+      ],
+      "wind_phase_seed": 2026120201
+    },
+    "transfer": {
+      "seeds": [
+        2026120223,
+        2026120224,
+        2026120225,
+        2026120226,
+        2026120227,
+        2026120228,
+        2026120229,
+        2026120230,
+        2026120231,
+        2026120232,
+        2026120233,
+        2026120234
+      ],
+      "attempts": 48,
+      "source_geometry_sha256": "c67df18974726e9c7009641afe864b49c3fdd4ae9817fd43f10b8002091c7183",
+      "bootstrap": {
+        "seed_block_bootstrap_reps": 20000,
+        "seed": 2026120278,
+        "interval_is_exploratory": true,
+        "skip_interval_for_constant_block_contrast": true
+      },
+      "depth_base_cells": [
+        5,
+        7
+      ],
+      "deep_additional_cells": 4,
+      "door_widths_grid": {
+        "mixed": [
+          3,
+          5
+        ]
+      },
+      "home_cells": [
+        [
+          18,
+          3
+        ],
+        [
+          18,
+          26
+        ]
+      ],
+      "wind_phase_seed": "same as block seed",
+      "home_allocation": "alternate south and north by zero-based seed index",
+      "mixed_width_allocation": "choose 2 + ((index // 2) % 2) narrow doors",
+      "door_centres": "uniformly drawn from integer positions keeping the opening within each room band"
+    }
+  },
+  "release_code_sha256": {
+    "benchmark.py": "0fcc16242af4f88b6f87be70950abe8afaca2db92c476de6ddaad966aadeb67f",
+    "entry_confirmation_ablation.py": "c6d26ae057f4f4e75e2183a9c5148725ce90fbf677d74ee78022e224190ffb9b",
+    "online_aperture_experiment.py": "9e81adc2d896096e78b112ed8ecdbaaa85b6d27a83f5e85158827d65708c2ed8",
+    "online_aperture_rigid_trials.py": "7a253a7bce59ddf42ec64cf07e292966dd7b327fa3b48a65f3b7079ba53a4d3d",
+    "rigid_room.py": "0e731cea33748fdc0268a4f79659e86920803a1a806390fc24e44d9da2c704ca",
+    "room_depth_sensitivity.py": "b5b4b2c5607a987b6de5ae1f3ec24f8f7a958826b8553b37776d767487086a4a",
+    "room_depth_width_factorial.py": "060c08a73e287e0d8242962b7b00f49cf423c5d38922c6290fdef86bd97b7888",
+    "room_depth_width_effects.py": "b5a973eac394a14671030cf82fb37234bf2cbabcb17a3d36f95ae1728481cc7d",
+    "room_depth_width_transfer.py": "8edc5f225c5550feea19a384e735d15635d91ac56f2bc105fd076e0c52192848"
+  },
+  "reference_csv_sha256": "bf1793a4bb4c03f8f9ede9d5ae0c118e4959a3e42f3e8911b71f1f078991746d"
+}
