@@ -1,0 +1,591 @@
+{
+  "posthoc": true,
+  "protocol_sha256": "2042ee212fcb60bf638f92aaf27f3e438453bdbbae0c87e32422838ae5480fc3",
+  "implementation_sha256": "c64f7871a712561067f379aafe0011338a725df6db65a9ffa004803bdd78243b",
+  "summary": {
+    "time_average_pct_difference_pp": {
+      "n": 22,
+      "positive": 3,
+      "negative": 9,
+      "tied": 10,
+      "min": -8.244680851063833,
+      "median": 0.0,
+      "max": 2.651913507412928,
+      "mean": -0.9502209400731109
+    },
+    "distance_average_pct_difference_pp": {
+      "n": 22,
+      "positive": 3,
+      "negative": 10,
+      "tied": 9,
+      "min": -8.253409552913766,
+      "median": 0.0,
+      "max": 2.567010942566526,
+      "mean": -0.9513755105342567
+    }
+  },
+  "cases": [
+    {
+      "rank": 25,
+      "house": "46e56b0b899a2f66b67f774311a6ff2a",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 80.02379468585347,
+          "distance_average_pct": 79.9738270124425,
+          "step_log_sha256": "5c6f3fe7a7e830f4da5c12ac7029088bc15fe6dbcdfe8188874b6a619be67869",
+          "first_observations_sha256": "0506be11104f89269c2fa3157b88cb5370ed6ad8f0a1b6e632c719e9ed0f3d5f"
+        },
+        "view_signature": {
+          "time_average_pct": 79.92444782569989,
+          "distance_average_pct": 79.87734338989046,
+          "step_log_sha256": "1c88f9f2680c1cd2b3273bafef23853e74c2d3c8311bbb2992171e4471dadf6f",
+          "first_observations_sha256": "aca3d21fb86e8878444ce56c5db1d966f837a0a3c214632d1db188c70f7d8e55"
+        }
+      },
+      "status": "scored",
+      "time_s": 1316.6999999999998,
+      "distance_m": 238.0270504576964,
+      "reference_cells": 1858,
+      "geometry_sha256": "eda58087ffefe6fb3d7c627a2cc8ab18c4dc71ae3d1f16e3f2e47eacd83c4e3f",
+      "time_average_pct_difference_pp": -0.09934686015358807,
+      "distance_average_pct_difference_pp": -0.0964836225520429
+    },
+    {
+      "rank": 26,
+      "house": "7d0a9fca10d553dcded6e6b3ecf90c17",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 73.81304863210775,
+          "distance_average_pct": 73.79328245622779,
+          "step_log_sha256": "c1020b72bcd1b23df923d19fb94991b3a235e01f5d8a352eef957d094a6fa694",
+          "first_observations_sha256": "38ba56486870eceb1ea1a958115c871a236178186c400d549fe6fa65d5749fef"
+        },
+        "view_signature": {
+          "time_average_pct": 73.81304863210775,
+          "distance_average_pct": 73.79300817583034,
+          "step_log_sha256": "b82f43762f6ebfcdbb03d3a5d108e097c84c69fe2f5aefd232041edaabf12486",
+          "first_observations_sha256": "e47a21bd048438f889fb00d1e2856441f3c0ba6f97f1ab088ab596c0b6d91500"
+        }
+      },
+      "status": "scored",
+      "time_s": 1524.6,
+      "distance_m": 275.0197091701786,
+      "reference_cells": 1658,
+      "geometry_sha256": "0533d6a6c68e32e7badee6b03742773c91594a2e92ed88a423602a768da959a4",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": -0.00027428039744847865
+    },
+    {
+      "rank": 27,
+      "house": "92d9a8ce472dfc8a2a514206bc07877d",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 77.93612334588353,
+          "distance_average_pct": 77.77625806596009,
+          "step_log_sha256": "16469d98ff2c649fcf090a63ba6e3ed9302ec70c3599c680a9c975d70da77c4a",
+          "first_observations_sha256": "e8be1ea45805f4c6ce17729b0fe1f443d9bc7a2620a15d7c3468bb355df49f0e"
+        },
+        "view_signature": {
+          "time_average_pct": 73.29001864605154,
+          "distance_average_pct": 73.17888811107134,
+          "step_log_sha256": "4f602bf024ad78edfc658ee38379c946ca5625b7245d9b002b8189fe3fafacc3",
+          "first_observations_sha256": "ad9a638396dc18db9eb5a07e5b52c97960ff369119e456eee44c69315fcade2d"
+        }
+      },
+      "status": "scored",
+      "time_s": 1797.6,
+      "distance_m": 321.09748792998704,
+      "reference_cells": 2756,
+      "geometry_sha256": "21a76f35aac413ad3f568bcf78c665d251e96ebce14d7918f0f5b3bbc3161317",
+      "time_average_pct_difference_pp": -4.646104699831994,
+      "distance_average_pct_difference_pp": -4.597369954888748
+    },
+    {
+      "rank": 28,
+      "house": "5d1b792fbb83be8f7b20ec1b1f5e7ceb",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 88.49261986934549,
+          "distance_average_pct": 88.4676317487787,
+          "step_log_sha256": "4f6bdb5d0f41f2bec50db19868e256070bb40482e51fbd1727a49fc95c04d45b",
+          "first_observations_sha256": "e92f7da60d14dffa331d0ea6c0004e89807634fc5cf7e505a61ef4273ffdedbb"
+        },
+        "view_signature": {
+          "time_average_pct": 88.4899235794404,
+          "distance_average_pct": 88.46426546717706,
+          "step_log_sha256": "b6a8b47d0d4aa67f71efbda709f6dd566117bb6c820ab8fd0a5a0b28f167dd91",
+          "first_observations_sha256": "8936fdd99192a7743bf49044664805609c56eb33fa2cbf5384705d6a08fa8222"
+        }
+      },
+      "status": "scored",
+      "time_s": 877.8,
+      "distance_m": 158.77181163551668,
+      "reference_cells": 976,
+      "geometry_sha256": "84b45633323e9bd5d81ecff282971a0a09c1ea686bcfae7902eb25bb56d5ed47",
+      "time_average_pct_difference_pp": -0.0026962899050886335,
+      "distance_average_pct_difference_pp": -0.003366281601643095
+    },
+    {
+      "rank": 29,
+      "house": "e4e1f27aca8f2c09f451bec4315a607a",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 82.71956643545263,
+          "distance_average_pct": 82.64235284969855,
+          "step_log_sha256": "2bda7d8a13c4562e86d11d6a6ca25573048e1f98281181bdc9dcb855a66f08b5",
+          "first_observations_sha256": "fc088543a7a7ae408949ef4c25b3b9605eaeb6c5924107274bf05a1135d7e183"
+        },
+        "view_signature": {
+          "time_average_pct": 76.93726911617289,
+          "distance_average_pct": 76.88350854406222,
+          "step_log_sha256": "2b50cee7a44747d7b4503dbecf82e9e527e546b65bd78d168e5bd2ec68f5d275",
+          "first_observations_sha256": "0f14c277be845b8b1970da3ec25029f76dd1a907b4953b58c68aba5921da63fd"
+        }
+      },
+      "status": "scored",
+      "time_s": 975.15,
+      "distance_m": 176.54410283896857,
+      "reference_cells": 1217,
+      "geometry_sha256": "b34411c3f823074f0e990c099f6e03a839c74a7a7e0aeeb9a4c31490da2a5a64",
+      "time_average_pct_difference_pp": -5.782297319279749,
+      "distance_average_pct_difference_pp": -5.75884430563633
+    },
+    {
+      "rank": 30,
+      "house": "fe7bcc6a266b4aff2c1deebd53d79bcd",
+      "arms": {},
+      "status": "no_common_exploration"
+    },
+    {
+      "rank": 31,
+      "house": "ce22c4dd6cadf685f39dac4182bcc7c3",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 86.42816833279588,
+          "distance_average_pct": 86.40539692464662,
+          "step_log_sha256": "4e73abb652694ce054d2f6a7180806a35bd60d826a47a0736e2381830b22fb3c",
+          "first_observations_sha256": "7cde59e47a17250581071cef8450723ac32d1d7ac210f5119b1f9f17b86630e8"
+        },
+        "view_signature": {
+          "time_average_pct": 86.04301031925185,
+          "distance_average_pct": 86.02503224875919,
+          "step_log_sha256": "efba2dc4265894ad60c18a9896b300398b941650bad487669fba148afb59edb5",
+          "first_observations_sha256": "9f1fcaee4bb9cf29f67df41a8be5b6941d265ad41e3a39c8ea4eb7b8dce50097"
+        }
+      },
+      "status": "scored",
+      "time_s": 730.95,
+      "distance_m": 131.7168629943525,
+      "reference_cells": 1120,
+      "geometry_sha256": "636d3ae9f95e1db24e0457c1890e9a445c7ac21ce4d2f8d10c9a20b5d2a8d076",
+      "time_average_pct_difference_pp": -0.3851580135440287,
+      "distance_average_pct_difference_pp": -0.38036467588743506
+    },
+    {
+      "rank": 32,
+      "house": "56018796d38f6561d692cb9fad004454",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 83.66519397203896,
+          "distance_average_pct": 83.62956224694823,
+          "step_log_sha256": "7a64a88a49f973b6526312476bbc7b4c6b5357ee9ebbdb05448ebace6401a3ab",
+          "first_observations_sha256": "a41163efe6eed62088169cc5803863a812c36e8e7e60a178f7e3af4a3586c3dd"
+        },
+        "view_signature": {
+          "time_average_pct": 80.52663963364199,
+          "distance_average_pct": 80.47851232422977,
+          "step_log_sha256": "316909aa55ad100047625a3b1418903142b033e98a4401411750d5ab9c2ded04",
+          "first_observations_sha256": "0f58914aa86ed4f8478c9d7da9f68b2f958abbb49e4547c073a259a07e2ef4d6"
+        }
+      },
+      "status": "scored",
+      "time_s": 613.8000000000001,
+      "distance_m": 111.12471220630839,
+      "reference_cells": 533,
+      "geometry_sha256": "d279a984458216507299f0a04cbd9c61b80af8ad38d0cb97c8ce9ed391481e42",
+      "time_average_pct_difference_pp": -3.138554338396972,
+      "distance_average_pct_difference_pp": -3.1510499227184567
+    },
+    {
+      "rank": 33,
+      "house": "7bf067b72e9997c805e3d41a0fc33093",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 94.49434100036508,
+          "distance_average_pct": 94.52181032632058,
+          "step_log_sha256": "0a7b3c554c9f142f670ce9b26177681b521005ad03bf260921610a03e84fcbd8",
+          "first_observations_sha256": "4540937c6a1b98308330a29f70e6dcd31c5da9faf6c88751352b9c3488f06cc7"
+        },
+        "view_signature": {
+          "time_average_pct": 94.49434100036508,
+          "distance_average_pct": 94.52181032632058,
+          "step_log_sha256": "0a7b3c554c9f142f670ce9b26177681b521005ad03bf260921610a03e84fcbd8",
+          "first_observations_sha256": "4540937c6a1b98308330a29f70e6dcd31c5da9faf6c88751352b9c3488f06cc7"
+        }
+      },
+      "status": "scored",
+      "time_s": 544.5,
+      "distance_m": 98.00689621571445,
+      "reference_cells": 581,
+      "geometry_sha256": "c96a6894186ad108469f6d4fbce4517a53b5344cf5bdc7b4cce4dc9494c47dd0",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 34,
+      "house": "ee50aab79c752dc247f0206881650222",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 82.7215614809131,
+          "distance_average_pct": 82.68009462250188,
+          "step_log_sha256": "73ffea57bdb02ff8ec17f92d081027f9fa8ca5e2b8e646ba1e8351702e8b2680",
+          "first_observations_sha256": "38c0417223ff38b47be35bbae41ea2a6aa097bf18f5442d8223da8614c0fa172"
+        },
+        "view_signature": {
+          "time_average_pct": 82.7215614809131,
+          "distance_average_pct": 82.68009462250188,
+          "step_log_sha256": "73ffea57bdb02ff8ec17f92d081027f9fa8ca5e2b8e646ba1e8351702e8b2680",
+          "first_observations_sha256": "38c0417223ff38b47be35bbae41ea2a6aa097bf18f5442d8223da8614c0fa172"
+        }
+      },
+      "status": "scored",
+      "time_s": 1323.3,
+      "distance_m": 238.7513609133252,
+      "reference_cells": 1560,
+      "geometry_sha256": "26edfc077d9c5389341e358c2b44e267fcaeb2af71267f075a8ed84b8192c1a1",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 35,
+      "house": "88000492d16107bf5d8290d2476c77a9",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 90.38430148334047,
+          "distance_average_pct": 90.34149513028105,
+          "step_log_sha256": "c8e12ee24b19b011965594f07d9477c99a89da04fbefcffaf646aa78b5ceed2f",
+          "first_observations_sha256": "77cf4fc6e43d509d2e8aba51ff3acbb05de76edfc500db9b2c7f46507f98c4fb"
+        },
+        "view_signature": {
+          "time_average_pct": 90.38430148334047,
+          "distance_average_pct": 90.34149513028105,
+          "step_log_sha256": "c8e12ee24b19b011965594f07d9477c99a89da04fbefcffaf646aa78b5ceed2f",
+          "first_observations_sha256": "77cf4fc6e43d509d2e8aba51ff3acbb05de76edfc500db9b2c7f46507f98c4fb"
+        }
+      },
+      "status": "scored",
+      "time_s": 613.8000000000001,
+      "distance_m": 110.98993595571926,
+      "reference_cells": 527,
+      "geometry_sha256": "b0010847a898a2d44248cada2a94fa0fe01ccff2b6dd549d096cd3a4097e2a64",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 36,
+      "house": "e8e96836851b30fd4ae1e6ae129ca9de",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 87.3168477440773,
+          "distance_average_pct": 87.28811713170906,
+          "step_log_sha256": "e62015bd2e4153bd82a31a5e3fab77a15e85df6ffa8162f22843ffef323340c4",
+          "first_observations_sha256": "a923ffbdac7a8a2b326459829c614023d186299cb954c9fe0ae20e30c712c55c"
+        },
+        "view_signature": {
+          "time_average_pct": 79.07216689301346,
+          "distance_average_pct": 79.03470757879529,
+          "step_log_sha256": "d68cc34202f7ff33da1358749ef6c4f69af9c9ee438a8815b63b3d2bec2c76e6",
+          "first_observations_sha256": "fef7fd71886e8b7d2b3e9d3a53b7bb945457c394d7aef9c6b1797b01b3ffe1c1"
+        }
+      },
+      "status": "scored",
+      "time_s": 930.5999999999999,
+      "distance_m": 168.47542842428211,
+      "reference_cells": 940,
+      "geometry_sha256": "caf5cacf02c3528b089aed3b5b2ab98d208fdb5688d08cfd9d19f479dfab9cbd",
+      "time_average_pct_difference_pp": -8.244680851063833,
+      "distance_average_pct_difference_pp": -8.253409552913766
+    },
+    {
+      "rank": 37,
+      "house": "a0bfabc1b93391ace7fe24d550f12f2f",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 68.72098071350273,
+          "distance_average_pct": 68.63603950454932,
+          "step_log_sha256": "77eb8c3310ded013594cef42fbea38c646fbd1d3cf489a6da96aa05c0c99cbb0",
+          "first_observations_sha256": "a0ba4aee23d7be174d4c93e0a464eedd95aa0a9af3843bd890911ced374de5b4"
+        },
+        "view_signature": {
+          "time_average_pct": 69.28145044878822,
+          "distance_average_pct": 69.20232657629013,
+          "step_log_sha256": "c4555ed8f4238bbb9ede8f74d59e0e615fb8f153d12c35a80cd6a3b8f14a636c",
+          "first_observations_sha256": "290f8a213aeb588288b5122f1c46f95bf91254ccb51d456db185ac34db42a665"
+        }
+      },
+      "status": "scored",
+      "time_s": 1641.7499999999998,
+      "distance_m": 296.8092584832622,
+      "reference_cells": 1852,
+      "geometry_sha256": "b3d57357ba72b46e3adbf927a76d7e019be82554a54809c099953b9c521d1c7b",
+      "time_average_pct_difference_pp": 0.5604697352854942,
+      "distance_average_pct_difference_pp": 0.5662870717408168
+    },
+    {
+      "rank": 38,
+      "house": "62289b2db447d38d6cdeb5f50b536e4c",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 82.18649647426801,
+          "distance_average_pct": 82.21889146518193,
+          "step_log_sha256": "6d3bc33a64c5da2632daf56a41987fd845dfde796d4e356f7f000e5cb2be59ee",
+          "first_observations_sha256": "2ceae1f21539ca25adddd16826ae51171963b882a9642f756a43f8b47daa10d0"
+        },
+        "view_signature": {
+          "time_average_pct": 82.18649647426801,
+          "distance_average_pct": 82.21889146518193,
+          "step_log_sha256": "6d3bc33a64c5da2632daf56a41987fd845dfde796d4e356f7f000e5cb2be59ee",
+          "first_observations_sha256": "2ceae1f21539ca25adddd16826ae51171963b882a9642f756a43f8b47daa10d0"
+        }
+      },
+      "status": "scored",
+      "time_s": 1333.1999999999998,
+      "distance_m": 238.90090147644747,
+      "reference_cells": 1779,
+      "geometry_sha256": "e920762e949cb385ae9800cf68d128e3b087f5710c35c49a268499639d060493",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 39,
+      "house": "549405741bb3b137b8087300531bc3a0",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 77.40699245980937,
+          "distance_average_pct": 77.40556426268391,
+          "step_log_sha256": "d1c2bd9c3581ec5fbffb8c79f85f4b803ddde9182beb82662551d31d503f3ad4",
+          "first_observations_sha256": "0afb43ca4b7e1674b76fd93dd9de98caa2bcb9d9604ceb44f7d3edb3327ad04d"
+        },
+        "view_signature": {
+          "time_average_pct": 77.40699245980937,
+          "distance_average_pct": 77.40556426268391,
+          "step_log_sha256": "d1c2bd9c3581ec5fbffb8c79f85f4b803ddde9182beb82662551d31d503f3ad4",
+          "first_observations_sha256": "0afb43ca4b7e1674b76fd93dd9de98caa2bcb9d9604ceb44f7d3edb3327ad04d"
+        }
+      },
+      "status": "scored",
+      "time_s": 1306.8,
+      "distance_m": 234.5873064686634,
+      "reference_cells": 1846,
+      "geometry_sha256": "099b7e5e9265b315bbeeeaf7931d337c469f424b05655cd1208d80090c72138e",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 40,
+      "house": "cf463be1ac40504870932aa571c838de",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 62.789954110783455,
+          "distance_average_pct": 62.782524298760045,
+          "step_log_sha256": "94a86865caa6be2bf19a65aa279e7e62f8a59502d2df5c6ac23c129af96fa4f9",
+          "first_observations_sha256": "55a2be3ab5583816b505a48bfbd2792de5b26ffef56e009f71073aea965c6821"
+        },
+        "view_signature": {
+          "time_average_pct": 62.789954110783455,
+          "distance_average_pct": 62.782524298760045,
+          "step_log_sha256": "94a86865caa6be2bf19a65aa279e7e62f8a59502d2df5c6ac23c129af96fa4f9",
+          "first_observations_sha256": "55a2be3ab5583816b505a48bfbd2792de5b26ffef56e009f71073aea965c6821"
+        }
+      },
+      "status": "scored",
+      "time_s": 1797.225,
+      "distance_m": 320.945295084718,
+      "reference_cells": 3252,
+      "geometry_sha256": "f5e47fcb3dff602e27208c9ec008948e35775af42731c6ee005c104fbd2e225c",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 41,
+      "house": "a2472808cb6509c2320ffced0b8e86c2",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 71.21244849210171,
+          "distance_average_pct": 71.05906856358054,
+          "step_log_sha256": "307e3659b59c94ba2fda4d39311d1871f8cc6ae4fb77f483f405114de43c9397",
+          "first_observations_sha256": "25968b3a0c92877173ada3b3f557cdacc0a5a0f13c781bcbe3b29efce735192a"
+        },
+        "view_signature": {
+          "time_average_pct": 69.48212365787565,
+          "distance_average_pct": 69.348378983645,
+          "step_log_sha256": "ca7bf89955a5c0c7d56df0247530141fa79da7e2a2f3df64ecb0001480a82d73",
+          "first_observations_sha256": "d10e3e8a95ced317e9f236f076d794f634a6f394e6110304409721fced2e3006"
+        }
+      },
+      "status": "scored",
+      "time_s": 1707.7499999999998,
+      "distance_m": 307.8682481412732,
+      "reference_cells": 1986,
+      "geometry_sha256": "684725d751eacd7c30ffab1cb0c961b7e6ca74cb70f814e68952db7cfa3dfbc0",
+      "time_average_pct_difference_pp": -1.7303248342260673,
+      "distance_average_pct_difference_pp": -1.7106895799355328
+    },
+    {
+      "rank": 42,
+      "house": "536db71f56a6dd15d446a235a86f525f",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 84.21107408257815,
+          "distance_average_pct": 84.21473875212158,
+          "step_log_sha256": "34b77ddb46763f90cb7a8356e310a70f5a9881a359d67fe2046802537f29e402",
+          "first_observations_sha256": "af1a446bd68146b49312fdd3c383d95faffa743f84517b69bd3987f886460072"
+        },
+        "view_signature": {
+          "time_average_pct": 84.21107408257815,
+          "distance_average_pct": 84.21473875212158,
+          "step_log_sha256": "34b77ddb46763f90cb7a8356e310a70f5a9881a359d67fe2046802537f29e402",
+          "first_observations_sha256": "af1a446bd68146b49312fdd3c383d95faffa743f84517b69bd3987f886460072"
+        }
+      },
+      "status": "scored",
+      "time_s": 1057.6499999999999,
+      "distance_m": 191.12673057220346,
+      "reference_cells": 1454,
+      "geometry_sha256": "3b06275039758bcf5ca255afb8550c2b9e15b9076a364d5e1e69f1a0b89cc1b0",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 43,
+      "house": "3b33d5b6677a12f23e99ffbaac744a91",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 74.73932950289847,
+          "distance_average_pct": 74.6646671488107,
+          "step_log_sha256": "0bbed580b2a09471f251a38352c4c63af745f68511f8f4c61b1c355a20df366d",
+          "first_observations_sha256": "fc6c89731ffa4fe95b3e7a9189152ae50efdcbb5c9c0f9a35e6c28ecddf9c2a3"
+        },
+        "view_signature": {
+          "time_average_pct": 77.3912430103114,
+          "distance_average_pct": 77.23167809137722,
+          "step_log_sha256": "497fe3ebb9a27b47fcf1989a233a53a178eb5d8c495c0a62090bbc7feb6eb715",
+          "first_observations_sha256": "296c7f3f026c2b1d99007cad2627dbd2c9650b9820263c96fdf7c1d3ff394813"
+        }
+      },
+      "status": "scored",
+      "time_s": 666.6,
+      "distance_m": 120.78694082033437,
+      "reference_cells": 772,
+      "geometry_sha256": "3732d064f6782cc835b54b3dbf3762e34b8d75ccd9f9c66acae132c318e88748",
+      "time_average_pct_difference_pp": 2.651913507412928,
+      "distance_average_pct_difference_pp": 2.567010942566526
+    },
+    {
+      "rank": 44,
+      "house": "ba6335e732bc98f260b8548848d6e5de",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 91.67234528814198,
+          "distance_average_pct": 91.69283885406496,
+          "step_log_sha256": "15ed653471a5ccc44a14cec6b95d39ef4226c1567f9858b0ef9f99af82edc432",
+          "first_observations_sha256": "43ce9c6c3a6116263234a98bf2d17ccc46dfaa177e55374450d46cfa08bf462f"
+        },
+        "view_signature": {
+          "time_average_pct": 91.83851048885066,
+          "distance_average_pct": 91.84217530801486,
+          "step_log_sha256": "47c30995d387f81c725e8b8afc19d587aead6c4a8cab9becf1762b07acd14a4e",
+          "first_observations_sha256": "949d6a8f75c45284cbeaece06becdeccd0b1f1ca958a8cad24f4e7392fc87a3d"
+        }
+      },
+      "status": "scored",
+      "time_s": 597.3000000000001,
+      "distance_m": 108.25684339688954,
+      "reference_cells": 527,
+      "geometry_sha256": "a3d34f65cb26bc904c4dc985e312255c3c46a85302fcffd7ed7acef3bde40f23",
+      "time_average_pct_difference_pp": 0.1661652007086758,
+      "distance_average_pct_difference_pp": 0.1493364539498998
+    },
+    {
+      "rank": 45,
+      "house": "dc1724dab3694aa1c05a67c5d97f0491",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 75.65055454822529,
+          "distance_average_pct": 75.62027924035178,
+          "step_log_sha256": "af54476781ebdbab9c050912259ed9d2b18c9708dd74c21ab0d934d5334235d5",
+          "first_observations_sha256": "1ac999286850cb4ed48f1ba853fa78871457cac712a3a6d040db1aa829563353"
+        },
+        "view_signature": {
+          "time_average_pct": 75.65055454822529,
+          "distance_average_pct": 75.62027924035178,
+          "step_log_sha256": "af54476781ebdbab9c050912259ed9d2b18c9708dd74c21ab0d934d5334235d5",
+          "first_observations_sha256": "1ac999286850cb4ed48f1ba853fa78871457cac712a3a6d040db1aa829563353"
+        }
+      },
+      "status": "scored",
+      "time_s": 1554.3,
+      "distance_m": 278.6364898340209,
+      "reference_cells": 2055,
+      "geometry_sha256": "7cbd1c21c61de50041c5368ef0200caa407ad2e41eeabe8789c9bc8e49cc3580",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 46,
+      "house": "1a5e3db01e4584b1fdaf91c6e59d6097",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 80.7453464311192,
+          "distance_average_pct": 80.64389958351006,
+          "step_log_sha256": "9af556ea2b823d4f71dfa8120ec756accb71d6cdbb5c0770badee0987ba05b6f",
+          "first_observations_sha256": "cd3a2e71858ee8addda626b66eea3fff47e27e8e05204c2e44d450ca01c5cbdd"
+        },
+        "view_signature": {
+          "time_average_pct": 80.7453464311192,
+          "distance_average_pct": 80.64389958351006,
+          "step_log_sha256": "7988a6a0cf4b44ac0e0263374abec9420cc272f43b6c80e3a45f9264789fae0c",
+          "first_observations_sha256": "cd3a2e71858ee8addda626b66eea3fff47e27e8e05204c2e44d450ca01c5cbdd"
+        }
+      },
+      "status": "scored",
+      "time_s": 1524.6,
+      "distance_m": 274.0237393678269,
+      "reference_cells": 1954,
+      "geometry_sha256": "0fb0319066b6cdab00c8100c58b7656a5afcd56aa2804022e0dddda9609e59fc",
+      "time_average_pct_difference_pp": 0.0,
+      "distance_average_pct_difference_pp": 0.0
+    },
+    {
+      "rank": 47,
+      "house": "97f9be48f910f001c40b90119d878f4d",
+      "arms": {},
+      "status": "no_common_exploration"
+    },
+    {
+      "rank": 48,
+      "house": "bbbff00394a3bef24b456434a7f0ba8d",
+      "arms": {
+        "permanent": {
+          "time_average_pct": 66.59930336971499,
+          "distance_average_pct": 66.66554279608671,
+          "step_log_sha256": "e64bfbb2d205020c4560bfba5ad17961a9c6ce87c95e5fbc7dab253cc7513765",
+          "first_observations_sha256": "8dbd845e122e098c43ce62fd38af60f5ed1edd7201beceb98e25f62b72f9066c"
+        },
+        "view_signature": {
+          "time_average_pct": 66.34505745110077,
+          "distance_average_pct": 66.40449927260723,
+          "step_log_sha256": "1820f038784bb30e49550f10b6244943be8857902a06e2847208e9867fb227ff",
+          "first_observations_sha256": "b92aeb66cdd763bef57f77baf01e3a74bf90735d87e5167c09c9c19b395ec76e"
+        }
+      },
+      "status": "scored",
+      "time_s": 1447.05,
+      "distance_m": 261.3174650679894,
+      "reference_cells": 1937,
+      "geometry_sha256": "f2a6d70eccddc46022f09e84bff4b362c5c12f4ac2c4e3f4edba63f3d5fb5a74",
+      "time_average_pct_difference_pp": -0.25424591861421675,
+      "distance_average_pct_difference_pp": -0.26104352347948634
+    }
+  ]
+}
