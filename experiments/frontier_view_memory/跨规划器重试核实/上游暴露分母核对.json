@@ -1,0 +1,1826 @@
+{
+  "aggregate_upstream": {
+    "dispatched_frontier_targets": 784,
+    "used_top_upstream_cluster": 784,
+    "adapted_endpoint_differs_from_selected_upstream_centroid": 782,
+    "preempted_before_actual_arrival_by_new_scan": 767,
+    "actual_frontier_arrivals": 17,
+    "actual_arrivals_with_novel_observations": 17
+  },
+  "houses": [
+    {
+      "rank": 49,
+      "house_id": "6aff93ca9990b756e789c28c63b555a0",
+      "counts": {
+        "dispatched_frontier_targets": 131,
+        "used_top_upstream_cluster": 131,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 131,
+        "preempted_before_actual_arrival_by_new_scan": 128,
+        "actual_frontier_arrivals": 3,
+        "actual_arrivals_with_novel_observations": 3
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 88,
+        "target_row": {
+          "event": "target",
+          "t_s": 30.95,
+          "step": 3714,
+          "cell": [
+            15,
+            22
+          ],
+          "path_3d_m": 6.12236250485214,
+          "path_xy_m": 5.120065961917794,
+          "goal": [
+            27,
+            25
+          ],
+          "route": [
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              23
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              17,
+              23
+            ],
+            [
+              18,
+              23
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              20,
+              23
+            ],
+            [
+              21,
+              23
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              23
+            ],
+            [
+              25,
+              23
+            ],
+            [
+              26,
+              23
+            ],
+            [
+              26,
+              24
+            ],
+            [
+              27,
+              24
+            ],
+            [
+              27,
+              25
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 9,
+          "cost": -2.24924480962665,
+          "centroid_m": [
+            6.555555555555555,
+            6.277777777777778
+          ],
+          "initial_m": [
+            6.25,
+            6.5
+          ],
+          "middle_m": [
+            6.5,
+            6.75
+          ],
+          "min_distance_m": 3.020761493398643,
+          "members": [
+            [
+              25,
+              26
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              28,
+              29
+            ],
+            [
+              29,
+              29
+            ],
+            [
+              30,
+              29
+            ],
+            [
+              31,
+              29
+            ],
+            [
+              32,
+              28
+            ],
+            [
+              33,
+              27
+            ]
+          ],
+          "centroid_cell": [
+            26,
+            25
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 50,
+      "house_id": "e7824e894768034bff41d4ddd302bf09",
+      "counts": {
+        "dispatched_frontier_targets": 29,
+        "used_top_upstream_cluster": 29,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 29,
+        "preempted_before_actual_arrival_by_new_scan": 29
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 13,
+        "target_row": {
+          "event": "target",
+          "t_s": 5.7,
+          "step": 684,
+          "cell": [
+            8,
+            10
+          ],
+          "path_3d_m": 1.6434439590209362,
+          "path_xy_m": 0.6450244279771329,
+          "goal": [
+            17,
+            19
+          ],
+          "route": [
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              8,
+              14
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              8,
+              17
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              8,
+              19
+            ],
+            [
+              9,
+              19
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              11,
+              19
+            ],
+            [
+              12,
+              19
+            ],
+            [
+              13,
+              19
+            ],
+            [
+              14,
+              19
+            ],
+            [
+              15,
+              19
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              17,
+              19
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 13,
+          "cost": -3.2492370902740166,
+          "centroid_m": [
+            4.615384615384615,
+            5.019230769230769
+          ],
+          "initial_m": [
+            4.25,
+            4.25
+          ],
+          "middle_m": [
+            4.5,
+            4.25
+          ],
+          "min_distance_m": 3.0516389039334255,
+          "members": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              21,
+              20
+            ],
+            [
+              22,
+              21
+            ],
+            [
+              23,
+              22
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              21,
+              24
+            ],
+            [
+              20,
+              25
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              17,
+              23
+            ]
+          ],
+          "centroid_cell": [
+            18,
+            20
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": true,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 51,
+      "house_id": "8c332592008264f70b213dee9cc99d43",
+      "counts": {
+        "dispatched_frontier_targets": 63,
+        "used_top_upstream_cluster": 63,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 63,
+        "preempted_before_actual_arrival_by_new_scan": 61,
+        "actual_frontier_arrivals": 2,
+        "actual_arrivals_with_novel_observations": 2
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 8,
+        "target_row": {
+          "event": "target",
+          "t_s": 4.05,
+          "step": 486,
+          "cell": [
+            6,
+            9
+          ],
+          "path_3d_m": 1.3996874519406475,
+          "path_xy_m": 0.39646113073639544,
+          "goal": [
+            6,
+            12
+          ],
+          "route": [
+            [
+              6,
+              9
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              6,
+              12
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 4,
+          "cost": -0.9995807372542188,
+          "centroid_m": [
+            1.8125,
+            3.0
+          ],
+          "initial_m": [
+            2.25,
+            3.5
+          ],
+          "middle_m": [
+            2.25,
+            3.75
+          ],
+          "min_distance_m": 1.6770509831248424,
+          "members": [
+            [
+              9,
+              14
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              17
+            ]
+          ],
+          "centroid_cell": [
+            7,
+            12
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 52,
+      "house_id": "2c90cf9d9e89fc535799651a8cff0e47",
+      "counts": {
+        "dispatched_frontier_targets": 90,
+        "used_top_upstream_cluster": 90,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 90,
+        "preempted_before_actual_arrival_by_new_scan": 90
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 86,
+        "target_row": {
+          "event": "target",
+          "t_s": 30.45,
+          "step": 3654,
+          "cell": [
+            10,
+            23
+          ],
+          "path_3d_m": 6.0784610414007405,
+          "path_xy_m": 5.0753635607868075,
+          "goal": [
+            15,
+            30
+          ],
+          "route": [
+            [
+              10,
+              23
+            ],
+            [
+              11,
+              23
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              13,
+              23
+            ],
+            [
+              13,
+              24
+            ],
+            [
+              13,
+              25
+            ],
+            [
+              13,
+              26
+            ],
+            [
+              13,
+              27
+            ],
+            [
+              14,
+              27
+            ],
+            [
+              14,
+              28
+            ],
+            [
+              14,
+              29
+            ],
+            [
+              15,
+              29
+            ],
+            [
+              15,
+              30
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 15,
+          "cost": -3.749742305898399,
+          "centroid_m": [
+            3.533333333333333,
+            7.55
+          ],
+          "initial_m": [
+            2.75,
+            6.5
+          ],
+          "middle_m": [
+            2.75,
+            6.75
+          ],
+          "min_distance_m": 1.0307764064044151,
+          "members": [
+            [
+              11,
+              26
+            ],
+            [
+              11,
+              27
+            ],
+            [
+              11,
+              28
+            ],
+            [
+              12,
+              29
+            ],
+            [
+              12,
+              30
+            ],
+            [
+              13,
+              31
+            ],
+            [
+              13,
+              32
+            ],
+            [
+              14,
+              33
+            ],
+            [
+              15,
+              34
+            ],
+            [
+              16,
+              34
+            ],
+            [
+              17,
+              35
+            ],
+            [
+              18,
+              35
+            ],
+            [
+              19,
+              35
+            ],
+            [
+              20,
+              35
+            ],
+            [
+              21,
+              35
+            ]
+          ],
+          "centroid_cell": [
+            14,
+            30
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 53,
+      "house_id": "e6668bda782f3dde4875e4f22ccc778a",
+      "counts": {},
+      "first_inadmissible_centroid_published_with_safe_projection": null
+    },
+    {
+      "rank": 54,
+      "house_id": "d866c8a9136002a4beedebbbf9888466",
+      "counts": {
+        "dispatched_frontier_targets": 21,
+        "used_top_upstream_cluster": 21,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 21,
+        "preempted_before_actual_arrival_by_new_scan": 17,
+        "actual_frontier_arrivals": 4,
+        "actual_arrivals_with_novel_observations": 4
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 78,
+        "target_row": {
+          "event": "target",
+          "t_s": 28.425,
+          "step": 3411,
+          "cell": [
+            9,
+            22
+          ],
+          "path_3d_m": 5.538970489043284,
+          "path_xy_m": 4.540554311383784,
+          "goal": [
+            18,
+            10
+          ],
+          "route": [
+            [
+              9,
+              22
+            ],
+            [
+              9,
+              21
+            ],
+            [
+              9,
+              20
+            ],
+            [
+              9,
+              19
+            ],
+            [
+              9,
+              18
+            ],
+            [
+              9,
+              17
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              9,
+              12
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              12,
+              10
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              14,
+              10
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              17,
+              10
+            ],
+            [
+              18,
+              10
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 4,
+          "cost": -0.9987176072169573,
+          "centroid_m": [
+            4.5,
+            1.3125
+          ],
+          "initial_m": [
+            5.5,
+            1.75
+          ],
+          "middle_m": [
+            5.75,
+            1.75
+          ],
+          "min_distance_m": 5.129571132170798,
+          "members": [
+            [
+              22,
+              7
+            ],
+            [
+              23,
+              7
+            ],
+            [
+              24,
+              7
+            ],
+            [
+              25,
+              7
+            ]
+          ],
+          "centroid_cell": [
+            18,
+            5
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 55,
+      "house_id": "ddc5404d2b216a4009e43664eb020f3a",
+      "counts": {},
+      "first_inadmissible_centroid_published_with_safe_projection": null
+    },
+    {
+      "rank": 56,
+      "house_id": "e8f0ee0dde6c005f508ee47596e3ea79",
+      "counts": {
+        "dispatched_frontier_targets": 146,
+        "used_top_upstream_cluster": 146,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 146,
+        "preempted_before_actual_arrival_by_new_scan": 144,
+        "actual_frontier_arrivals": 2,
+        "actual_arrivals_with_novel_observations": 2
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 3,
+        "target_row": {
+          "event": "target",
+          "t_s": 2.4,
+          "step": 288,
+          "cell": [
+            8,
+            8
+          ],
+          "path_3d_m": 1.0883781062453368,
+          "path_xy_m": 0.08500158054060755,
+          "goal": [
+            17,
+            14
+          ],
+          "route": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              8,
+              13
+            ],
+            [
+              8,
+              14
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              14
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              14
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 16,
+          "cost": -3.9993268543991083,
+          "centroid_m": [
+            5.078125,
+            3.84375
+          ],
+          "initial_m": [
+            4.75,
+            3.25
+          ],
+          "middle_m": [
+            4.5,
+            3.0
+          ],
+          "min_distance_m": 2.692582403567252,
+          "members": [
+            [
+              19,
+              13
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              21,
+              14
+            ],
+            [
+              22,
+              14
+            ],
+            [
+              23,
+              15
+            ],
+            [
+              24,
+              15
+            ],
+            [
+              25,
+              16
+            ],
+            [
+              25,
+              17
+            ],
+            [
+              24,
+              18
+            ],
+            [
+              23,
+              19
+            ],
+            [
+              22,
+              20
+            ],
+            [
+              21,
+              19
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              18,
+              17
+            ]
+          ],
+          "centroid_cell": [
+            20,
+            15
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": true,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 57,
+      "house_id": "f0c433d95162f508e9849bb189d461af",
+      "counts": {
+        "dispatched_frontier_targets": 69,
+        "used_top_upstream_cluster": 69,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 69,
+        "preempted_before_actual_arrival_by_new_scan": 66,
+        "actual_frontier_arrivals": 3,
+        "actual_arrivals_with_novel_observations": 3
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 155,
+        "target_row": {
+          "event": "target",
+          "t_s": 58.5,
+          "step": 7020,
+          "cell": [
+            17,
+            17
+          ],
+          "path_3d_m": 11.200885238700112,
+          "path_xy_m": 10.203015768374037,
+          "goal": [
+            32,
+            17
+          ],
+          "route": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              19,
+              17
+            ],
+            [
+              20,
+              17
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              22,
+              17
+            ],
+            [
+              23,
+              17
+            ],
+            [
+              24,
+              17
+            ],
+            [
+              25,
+              17
+            ],
+            [
+              26,
+              17
+            ],
+            [
+              27,
+              17
+            ],
+            [
+              28,
+              17
+            ],
+            [
+              29,
+              17
+            ],
+            [
+              30,
+              17
+            ],
+            [
+              31,
+              17
+            ],
+            [
+              32,
+              17
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 26,
+          "cost": -6.499407072938719,
+          "centroid_m": [
+            7.990384615384615,
+            4.0673076923076925
+          ],
+          "initial_m": [
+            6.25,
+            5.0
+          ],
+          "middle_m": [
+            6.5,
+            5.0
+          ],
+          "min_distance_m": 2.3717082451262845,
+          "members": [
+            [
+              25,
+              20
+            ],
+            [
+              26,
+              20
+            ],
+            [
+              27,
+              21
+            ],
+            [
+              28,
+              21
+            ],
+            [
+              29,
+              22
+            ],
+            [
+              30,
+              22
+            ],
+            [
+              31,
+              22
+            ],
+            [
+              32,
+              21
+            ],
+            [
+              33,
+              21
+            ],
+            [
+              34,
+              21
+            ],
+            [
+              35,
+              21
+            ],
+            [
+              36,
+              20
+            ],
+            [
+              36,
+              19
+            ],
+            [
+              36,
+              18
+            ],
+            [
+              36,
+              17
+            ],
+            [
+              36,
+              16
+            ],
+            [
+              35,
+              15
+            ],
+            [
+              35,
+              14
+            ],
+            [
+              34,
+              14
+            ],
+            [
+              36,
+              13
+            ],
+            [
+              33,
+              14
+            ],
+            [
+              36,
+              12
+            ],
+            [
+              35,
+              11
+            ],
+            [
+              35,
+              10
+            ],
+            [
+              34,
+              9
+            ],
+            [
+              33,
+              9
+            ]
+          ],
+          "centroid_cell": [
+            32,
+            16
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 58,
+      "house_id": "41d40b742a7e861717da7553f147fcfb",
+      "counts": {
+        "dispatched_frontier_targets": 42,
+        "used_top_upstream_cluster": 42,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 41,
+        "preempted_before_actual_arrival_by_new_scan": 42
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 83,
+        "target_row": {
+          "event": "target",
+          "t_s": 30.0,
+          "step": 3600,
+          "cell": [
+            8,
+            24
+          ],
+          "path_3d_m": 5.7977618962955955,
+          "path_xy_m": 4.7990683443895295,
+          "goal": [
+            24,
+            26
+          ],
+          "route": [
+            [
+              8,
+              24
+            ],
+            [
+              8,
+              25
+            ],
+            [
+              8,
+              26
+            ],
+            [
+              9,
+              26
+            ],
+            [
+              10,
+              26
+            ],
+            [
+              11,
+              26
+            ],
+            [
+              12,
+              26
+            ],
+            [
+              13,
+              26
+            ],
+            [
+              14,
+              26
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              16,
+              26
+            ],
+            [
+              17,
+              26
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              19,
+              26
+            ],
+            [
+              20,
+              26
+            ],
+            [
+              21,
+              26
+            ],
+            [
+              22,
+              26
+            ],
+            [
+              23,
+              26
+            ],
+            [
+              24,
+              26
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 10,
+          "cost": -2.498875,
+          "centroid_m": [
+            5.925,
+            6.3
+          ],
+          "initial_m": [
+            6.25,
+            6.0
+          ],
+          "middle_m": [
+            6.5,
+            6.0
+          ],
+          "min_distance_m": 4.5,
+          "members": [
+            [
+              25,
+              24
+            ],
+            [
+              26,
+              24
+            ],
+            [
+              27,
+              25
+            ],
+            [
+              27,
+              26
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              26,
+              29
+            ],
+            [
+              26,
+              30
+            ],
+            [
+              26,
+              31
+            ],
+            [
+              25,
+              32
+            ]
+          ],
+          "centroid_cell": [
+            24,
+            25
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 59,
+      "house_id": "89d06075f57c3891f2fce4c760b54d72",
+      "counts": {
+        "dispatched_frontier_targets": 68,
+        "used_top_upstream_cluster": 68,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 68,
+        "preempted_before_actual_arrival_by_new_scan": 65,
+        "actual_frontier_arrivals": 3,
+        "actual_arrivals_with_novel_observations": 3
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 203,
+        "target_row": {
+          "event": "target",
+          "t_s": 75.26666666666667,
+          "step": 9032,
+          "cell": [
+            19,
+            17
+          ],
+          "path_3d_m": 14.038939599147604,
+          "path_xy_m": 13.034661336844463,
+          "goal": [
+            17,
+            32
+          ],
+          "route": [
+            [
+              19,
+              17
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              19,
+              25
+            ],
+            [
+              19,
+              26
+            ],
+            [
+              18,
+              26
+            ],
+            [
+              18,
+              27
+            ],
+            [
+              17,
+              27
+            ],
+            [
+              17,
+              28
+            ],
+            [
+              17,
+              29
+            ],
+            [
+              17,
+              30
+            ],
+            [
+              17,
+              31
+            ],
+            [
+              17,
+              32
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 21,
+          "cost": -5.2493844463873875,
+          "centroid_m": [
+            4.035714285714286,
+            7.904761904761905
+          ],
+          "initial_m": [
+            4.0,
+            6.25
+          ],
+          "middle_m": [
+            3.75,
+            6.5
+          ],
+          "min_distance_m": 2.462214450449026,
+          "members": [
+            [
+              16,
+              25
+            ],
+            [
+              15,
+              26
+            ],
+            [
+              14,
+              27
+            ],
+            [
+              14,
+              28
+            ],
+            [
+              14,
+              29
+            ],
+            [
+              14,
+              30
+            ],
+            [
+              15,
+              31
+            ],
+            [
+              15,
+              32
+            ],
+            [
+              15,
+              33
+            ],
+            [
+              14,
+              34
+            ],
+            [
+              14,
+              35
+            ],
+            [
+              15,
+              36
+            ],
+            [
+              16,
+              36
+            ],
+            [
+              17,
+              36
+            ],
+            [
+              18,
+              36
+            ],
+            [
+              19,
+              36
+            ],
+            [
+              20,
+              36
+            ],
+            [
+              21,
+              36
+            ],
+            [
+              22,
+              36
+            ],
+            [
+              23,
+              36
+            ],
+            [
+              24,
+              35
+            ]
+          ],
+          "centroid_cell": [
+            16,
+            32
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    },
+    {
+      "rank": 60,
+      "house_id": "245e39e14274b328f8b022950dac0a9f",
+      "counts": {
+        "dispatched_frontier_targets": 125,
+        "used_top_upstream_cluster": 125,
+        "adapted_endpoint_differs_from_selected_upstream_centroid": 124,
+        "preempted_before_actual_arrival_by_new_scan": 125
+      },
+      "first_inadmissible_centroid_published_with_safe_projection": {
+        "line": 364,
+        "target_row": {
+          "event": "target",
+          "t_s": 122.85,
+          "step": 14742,
+          "cell": [
+            30,
+            45
+          ],
+          "path_3d_m": 22.555838279308183,
+          "path_xy_m": 21.554773359946513,
+          "goal": [
+            41,
+            41
+          ],
+          "route": [
+            [
+              30,
+              45
+            ],
+            [
+              30,
+              44
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              31,
+              43
+            ],
+            [
+              32,
+              43
+            ],
+            [
+              33,
+              43
+            ],
+            [
+              34,
+              43
+            ],
+            [
+              35,
+              43
+            ],
+            [
+              36,
+              43
+            ],
+            [
+              37,
+              43
+            ],
+            [
+              38,
+              43
+            ],
+            [
+              39,
+              43
+            ],
+            [
+              40,
+              43
+            ],
+            [
+              40,
+              42
+            ],
+            [
+              41,
+              42
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "phase": "frontier",
+          "reason": "frontier",
+          "goal_trace_distance_m": null,
+          "eligible_uniform_or_farthest": null
+        },
+        "selected_upstream_cluster": {
+          "rank": 0,
+          "size": 13,
+          "cost": -3.249271131013144,
+          "centroid_m": [
+            10.326923076923077,
+            8.826923076923077
+          ],
+          "initial_m": [
+            9.75,
+            10.0
+          ],
+          "middle_m": [
+            10.0,
+            9.75
+          ],
+          "min_distance_m": 2.9154759474226504,
+          "members": [
+            [
+              39,
+              40
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              41,
+              39
+            ],
+            [
+              42,
+              38
+            ],
+            [
+              43,
+              38
+            ],
+            [
+              44,
+              37
+            ],
+            [
+              45,
+              37
+            ],
+            [
+              46,
+              37
+            ],
+            [
+              47,
+              37
+            ],
+            [
+              48,
+              38
+            ],
+            [
+              48,
+              39
+            ],
+            [
+              47,
+              40
+            ],
+            [
+              46,
+              40
+            ]
+          ],
+          "centroid_cell": [
+            41,
+            35
+          ],
+          "centroid_cell_known_free": false,
+          "centroid_cell_reachable_safe": false,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      }
+    }
+  ]
+}

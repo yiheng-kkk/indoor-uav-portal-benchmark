@@ -1,0 +1,220 @@
+{
+  "execution_architecture": "compiled upstream, in-process",
+  "kernel_shared_object_sha256": "0af5666845c434d11842c981fc1b82e327dbd3dba14e387ebd66dcac45125d6d",
+  "native_sorting": [
+    {
+      "size": 4,
+      "cost": -0.9996813112804005,
+      "centroid_m": [
+        0.9375,
+        0.125
+      ],
+      "initial_m": [
+        1.25,
+        0.0
+      ],
+      "middle_m": [
+        1.25,
+        -0.25
+      ],
+      "min_distance_m": 1.2747548783981961,
+      "members": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          -1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "size": 2,
+      "cost": -0.49968131128040044,
+      "centroid_m": [
+        -0.625,
+        0.125
+      ],
+      "initial_m": [
+        -1.25,
+        0.0
+      ],
+      "middle_m": [
+        -1.25,
+        0.25
+      ],
+      "min_distance_m": 1.2747548783981961,
+      "members": [
+        [
+          -5,
+          0
+        ],
+        [
+          -5,
+          1
+        ]
+      ]
+    }
+  ],
+  "successful_projection": {
+    "common_start": [
+      8,
+      10
+    ],
+    "original_target": [
+      25,
+      9
+    ],
+    "same_input_after_controlled_no_gain": {
+      "upstream_bridge": [
+        25,
+        9
+      ],
+      "permanent": [
+        25,
+        10
+      ],
+      "view_signature": [
+        25,
+        10
+      ]
+    },
+    "next_actual_ideal_scan_at_projected_position_new_free_wall": [
+      221,
+      35
+    ],
+    "first_native_rank": 0,
+    "raw_cluster_count": 1,
+    "first_projected": {
+      "event": "select",
+      "step": 1,
+      "current": [
+        8,
+        10
+      ],
+      "native_sorted": [
+        {
+          "rank": 0,
+          "size": 15,
+          "cost": -3.7488509514805717,
+          "centroid_m": [
+            6.166666666666667,
+            2.3333333333333335
+          ],
+          "initial_m": [
+            6.75,
+            2.5
+          ],
+          "middle_m": [
+            6.25,
+            0.75
+          ],
+          "min_distance_m": 4.596194077712559,
+          "members": [
+            [
+              27,
+              10
+            ],
+            [
+              27,
+              9
+            ],
+            [
+              27,
+              11
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              27,
+              12
+            ],
+            [
+              27,
+              7
+            ],
+            [
+              27,
+              13
+            ],
+            [
+              27,
+              6
+            ],
+            [
+              27,
+              14
+            ],
+            [
+              26,
+              5
+            ],
+            [
+              26,
+              15
+            ],
+            [
+              26,
+              4
+            ],
+            [
+              26,
+              16
+            ],
+            [
+              25,
+              3
+            ],
+            [
+              25,
+              17
+            ]
+          ],
+          "centroid_cell": [
+            25,
+            9
+          ],
+          "centroid_cell_known_free": true,
+          "centroid_cell_reachable_safe": true,
+          "centroid_cell_is_current": false,
+          "current_position_can_see_cluster": false,
+          "centroid_exact_grid_center": false
+        }
+      ],
+      "baseline_first_eligible_in_same_history": [
+        25,
+        9
+      ],
+      "baseline_first_previously_failed": false,
+      "selected": [
+        25,
+        9
+      ],
+      "selected_cluster_rank": 0,
+      "selected_previously_failed": false,
+      "blocked_cluster_sites": [],
+      "none_reason": null
+    }
+  },
+  "verified_occlusion": {
+    "cells_hidden_by_observed_walls": 81,
+    "returned_frontiers": 0,
+    "modes_output": {
+      "upstream_bridge": "upstream_no_frontier",
+      "permanent": "upstream_no_frontier",
+      "view_signature": "upstream_no_frontier"
+    }
+  },
+  "physical_flights_started": 0
+}

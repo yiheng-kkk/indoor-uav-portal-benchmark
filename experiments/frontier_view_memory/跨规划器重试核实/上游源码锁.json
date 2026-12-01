@@ -1,0 +1,85 @@
+{
+  "files": [
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "explore/src/frontier_search.cpp",
+      "local": "upstream/m_explore/explore/src/frontier_search.cpp",
+      "git_blob": "c873a9c30e2f6a1b3792e95e92fb3f4ae0e8969c",
+      "sha256": "59742f80c12fc349a132a7dab0baac02c206b839db3f89c83152a81f8e8058e2"
+    },
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "explore/include/explore/frontier_search.h",
+      "local": "upstream/m_explore/explore/include/explore/frontier_search.h",
+      "git_blob": "e0e228e6b22b4113a107adb7d0bd24a71492350d",
+      "sha256": "a318a4c9fe0a88b49ebd38fc4225c69562efd2d61022950e5857d86f29143540"
+    },
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "explore/include/explore/costmap_tools.h",
+      "local": "upstream/m_explore/explore/include/explore/costmap_tools.h",
+      "git_blob": "887caa857f0934cbb4a84d94861e44228ea7a792",
+      "sha256": "7c771a8713616e2fdf2f5e7cbd6005d7d6640797818ef9c72816048096d26daa"
+    },
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "explore/src/explore.cpp",
+      "local": "upstream/m_explore/explore/src/explore.cpp",
+      "git_blob": "a577fd87b0ec95cbbec30c36b4617c297cb44c05",
+      "sha256": "f7ad4eb0cdf31af651dd67fb140699eeeccd58676299c7726eacca0d7d66a6c4"
+    },
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "explore/package.xml",
+      "local": "upstream/m_explore/explore/package.xml",
+      "git_blob": "d7d882cfa2207dda6a365176558d45f1f158abc1",
+      "sha256": "017317731eef52fdf5000fa3d21a3f40aecdaa31a1bc1f2421b47fab599f3b9c"
+    },
+    {
+      "repo": "hrnr/m-explore",
+      "commit": "712bdd41027b645c9c876a4c0071478f090825ea",
+      "path": "README.md",
+      "local": "upstream/m_explore/README.md",
+      "git_blob": "b886c13f13744c96945b17830b78f6216db53f45",
+      "sha256": "8fe3fb6b061321caa1edbb102a56cccaf8ac7d41f7e8906a29ff2a874964ae79"
+    },
+    {
+      "repo": "ros-planning/navigation",
+      "commit": "f44bb1fc2810399165115cc98b530fe4b9397c18",
+      "path": "costmap_2d/src/costmap_2d.cpp",
+      "local": "upstream/navigation/costmap_2d/src/costmap_2d.cpp",
+      "git_blob": "3d50327b1fdf9cf486288cb0e01be54e4a9e86c6",
+      "sha256": "10d0c4116076e1f423ba89c8b11158f3edac7b72cfedc270a536a16dad4bd58d"
+    },
+    {
+      "repo": "ros-planning/navigation",
+      "commit": "f44bb1fc2810399165115cc98b530fe4b9397c18",
+      "path": "costmap_2d/include/costmap_2d/costmap_2d.h",
+      "local": "upstream/navigation/costmap_2d/include/costmap_2d/costmap_2d.h",
+      "git_blob": "38658e840dcc57dfdf29eddf676085acebf9c15b",
+      "sha256": "ce28d5b873fe9f09aa63c46769bba28dd3014fc55d59382c74e49c769ea1f158"
+    },
+    {
+      "repo": "ros-planning/navigation",
+      "commit": "f44bb1fc2810399165115cc98b530fe4b9397c18",
+      "path": "costmap_2d/include/costmap_2d/cost_values.h",
+      "local": "upstream/navigation/costmap_2d/include/costmap_2d/cost_values.h",
+      "git_blob": "7f042ff48bf3df83502c20e462d256b1f5d21631",
+      "sha256": "cb92aa8adf7b463f537ae26e74b26b92944cef39f5bb42401d6b179d8ba087a5"
+    },
+    {
+      "repo": "ros-planning/navigation",
+      "commit": "f44bb1fc2810399165115cc98b530fe4b9397c18",
+      "path": "costmap_2d/package.xml",
+      "local": "upstream/navigation/costmap_2d/package.xml",
+      "git_blob": "e83c37c42fa053aa30d07407b8b4eae1acf6924b",
+      "sha256": "0a2283024f9334c7057b20941b5b109a833ce03ef87717d36c24aa2e1a5ae523"
+    }
+  ],
+  "source": "GitHub contents API; byte-preserved with upstream BSD headers"
+}

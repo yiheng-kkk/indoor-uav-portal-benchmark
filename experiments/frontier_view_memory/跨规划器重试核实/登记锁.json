@@ -1,0 +1,37 @@
+{
+  "proposed_utc": "2026-12-01T20:34:38.189439+00:00",
+  "requires_approval_before_run": true,
+  "planned_slots": 36,
+  "workers": 1,
+  "rank_range": [
+    49,
+    60
+  ],
+  "sha256": {
+    "bridge_policy.py": "b5571fd82ebe91f601e9e119691a5efc701bd0f666f6c22778c6e7454f736b2c",
+    "run_bridge.py": "ff8e544586ddbf164fb67546ce9ff2f7b5797c601d33fa428932873cbbc88720",
+    "score_bridge.py": "e61362da92d409cf5444ca7bdb73a4eb47ea7d9763d56e059a2de86146abacfc",
+    "登记.md": "50ce640291ca20a6e142697eb344ad67b43f2edf5ef727d927437d0ff250b9a5",
+    "select_bridge_houses.py": "c6ffff2cb0abce3e46ebe760e4db4ccee900146072c192de2569e2a4c1f20313",
+    "户型选择清单.json": "9af24833bd8e12582bef18276a8f601c56bd947c5d3883c5f3f51c7f71eca780",
+    "前置夹具.json": "6ea6f45229b3fd4cf03e6e7b0b405068e3122d67e0a3cf48f5ff87f8efa8af8c",
+    "上游源码锁.json": "d0078de48966bd92c4f95eabb661ef9ad9a58d4d0db81106f6aaba9273b2ecd7",
+    "frontier_bridge.cpp": "65f69a91859002aa9ef61823a80001e4ba201bb7bf5065d09a559d54f0001c1d",
+    "test_bridge.py": "c7e2aeea049fc8ba9fdacbdd56059a8be23ce2db65d1aa05c5bd99484b61f422",
+    "build_bridge.sh": "31f08b76965003bd622ea846e3fbe1b069e006de2e0319c20bbc089b0180ddb2",
+    "libhouseexpo_frontiers.so": "0af5666845c434d11842c981fc1b82e327dbd3dba14e387ebd66dcac45125d6d",
+    "compat/boost/thread.hpp": "f1b6225dbf3269801e159bbc4fdecdf4b0fd317c88bbb0da08da72b240f18390",
+    "compat/compile_prerequisites.h": "281827400a5ebafa7a475e17207f6dd399527f3350ff816661d2876d7f58073f",
+    "compat/geometry_msgs/Point.h": "75ed91ea3b1dce88d5b358c79c1f06e8477ea5e0f43096d762c8d06e12d7faa1",
+    "compat/geometry_msgs/PointStamped.h": "64a8c4b990f8516726f40a479d40d113d9216b9d086b49d4c0cb8f1e93aaf64c",
+    "compat/geometry_msgs/PolygonStamped.h": "3ac3fb1dc4dfc0ea742f1c79bb7917ead8031a5dd277d4aed878cf2f3a3cf841",
+    "compat/ros/ros.h": "188a1b491c04bea082b88deb8f5d72cbe9cc856a6a6da21ef6586b905fec5629",
+    "执行源/benchmark.py": "0fcc16242af4f88b6f87be70950abe8afaca2db92c476de6ddaad966aadeb67f",
+    "执行源/rigid_room.py": "0e731cea33748fdc0268a4f79659e86920803a1a806390fc24e44d9da2c704ca",
+    "执行源/view_signature.py": "b6c2c34851a2abd1aa763d55b8eaf03b28112c9fd52a5ccb3521cd880887b25b"
+  },
+  "scoring_dependencies": {
+    "score_external.py": "bde36c363ad4d728854374867dd218e1649358d5399b1c3b11f390fa3b7ee48c",
+    "select_plans.py": "7875f2d60157c58d309d8db0ec317362f90c23bec5eb227daea056931bd78ebb"
+  }
+}

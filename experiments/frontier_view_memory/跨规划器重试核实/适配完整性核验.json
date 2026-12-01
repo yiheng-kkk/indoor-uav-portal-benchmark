@@ -1,0 +1,206 @@
+{
+  "complete_records": 36,
+  "checksummed_files": 252,
+  "cases": [
+    {
+      "rank": 49,
+      "house_id": "6aff93ca9990b756e789c28c63b555a0",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 50,
+      "house_id": "e7824e894768034bff41d4ddd302bf09",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 51,
+      "house_id": "8c332592008264f70b213dee9cc99d43",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 52,
+      "house_id": "2c90cf9d9e89fc535799651a8cff0e47",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 53,
+      "house_id": "e6668bda782f3dde4875e4f22ccc778a",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 54,
+      "house_id": "d866c8a9136002a4beedebbbf9888466",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 55,
+      "house_id": "ddc5404d2b216a4009e43664eb020f3a",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 56,
+      "house_id": "e8f0ee0dde6c005f508ee47596e3ea79",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 57,
+      "house_id": "f0c433d95162f508e9849bb189d461af",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 58,
+      "house_id": "41d40b742a7e861717da7553f147fcfb",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 59,
+      "house_id": "89d06075f57c3891f2fce4c760b54d72",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    },
+    {
+      "rank": 60,
+      "house_id": "245e39e14274b328f8b022950dac0a9f",
+      "compared_to_upstream": {
+        "permanent": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        },
+        "view_signature": {
+          "first_choice_difference": null,
+          "full_physical_history_identical": true,
+          "common_prefix_verified": true
+        }
+      }
+    }
+  ],
+  "comparison_summary": {
+    "permanent": {
+      "identical": 12
+    },
+    "view_signature": {
+      "identical": 12
+    }
+  }
+}
